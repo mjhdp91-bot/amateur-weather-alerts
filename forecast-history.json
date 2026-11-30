@@ -27,6 +27,3838 @@
   },
   "issues": [
     {
+      "forecastId": "20261125T1135Z",
+      "issuedAt": "2026-11-25T11:35:00Z",
+      "validThrough": "2026-11-28T11:35:00Z",
+      "headline": "Rain and strong wind arrive for Thanksgiving. Central Kentucky may see wet snow late Thursday, and an official Wind Advisory covers the Upstate.",
+      "sourceFile": "forecast.json",
+      "lockedOriginal": true,
+      "originalForecast": {
+        "schemaVersion": 1,
+        "forecastId": "20261125T1135Z",
+        "issuedAt": "2026-11-25T11:35:00Z",
+        "validThrough": "2026-11-28T11:35:00Z",
+        "timezone": "America/New_York",
+        "headline": "Rain and strong wind arrive for Thanksgiving. Central Kentucky may see wet snow late Thursday, and an official Wind Advisory covers the Upstate.",
+        "disclaimer": "Independent amateur analysis. This is not an official forecast or warning. Follow the National Weather Service and local authorities during hazardous weather.",
+        "refresh": {
+          "seconds": 300,
+          "cachePolicy": "no-store",
+          "workflow": "Update and commit forecast.json once. GitHub Actions automatically locks the prior issue in forecast-history.json. Then verify the GitHub Pages URL; every Google Sites embed reads the same file and refreshes automatically."
+        },
+        "regions": {
+          "kentucky": {
+            "name": "Central Kentucky",
+            "subtitle": "Danville primary · Lexington comparison",
+            "theme": "blue",
+            "summary": "A largely dry Wednesday afternoon gives way to a soaking rain late tonight through Thanksgiving. The upper low then brings colder air and wet flakes at times around Danville late Thursday into early Friday. Wind stays gusty Friday as showers taper, followed by a late freeze.",
+            "currentConditions": "At 6:15 AM EST, Danville airport reported 34°F, a 32°F dew point, light rain, five-mile visibility and a light east wind. Lexington reported 36°F and overcast skies at 5:54 AM. Radar showed intermittent inland bands with the main rain shield still developing.",
+            "days": [
+              {
+                "date": "2026-11-25",
+                "label": "Wednesday / Wednesday night",
+                "highF": "50–55",
+                "lowF": "38–46",
+                "precipitation": "Up to 30% early, 10% or less late morning and afternoon, then 95–100% overnight.",
+                "weatherRegime": "stratiform-precipitation",
+                "hazard": "Wet roads return this evening, with reduced visibility in steadier rain overnight.",
+                "forecast": "Early light showers ease this morning and leave a mainly dry travel window through late afternoon. Clouds may briefly break. Northeast wind 6–14 mph with gusts of 20–30 mph late. The main rain arrives about 7–11 PM and turns widespread around midnight to 2 AM, with about 0.5–0.75 inch possible by dawn. Most likely high 53°F, following-night low 42°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      6,
+                      14
+                    ],
+                    "gustRangeMph": [
+                      20,
+                      30
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.12,
+                    "minimumVisibilityRangeMiles": [
+                      1,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "partly-cloudy",
+                      "mostly-cloudy",
+                      "overcast"
+                    ]
+                  },
+                  "thunderProbability": 0.02,
+                  "hazards": [
+                    "heavy-rain"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.12,
+                    "wind": 0.08,
+                    "thunder": 0.02,
+                    "heavy-rain": 0.35,
+                    "heat": 0,
+                    "freeze": 0.01
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": [
+                      "afternoon"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-25T11:35:00Z",
+                      "end": "2026-11-25T13:00:00Z",
+                      "probability": 0.3,
+                      "toleranceHours": 1
+                    },
+                    {
+                      "event": "rain",
+                      "start": "2026-11-26T01:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.97,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.84,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-11-25T11:30:02Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722"
+                  }
+                }
+              },
+              {
+                "date": "2026-11-26",
+                "label": "Thanksgiving / Thursday night",
+                "highF": "43–48",
+                "lowF": "29–37",
+                "precipitation": "Near 100%. Periods of rain, with wet flakes likely at times late Thursday or overnight around Danville.",
+                "weatherRegime": "stratiform-precipitation",
+                "hazard": "Little or no accumulation is the leading outcome around Danville. A heavier band could leave a thin slushy coating on grass or elevated surfaces and isolated slick spots on bridges.",
+                "forecast": "Expect a cold, wet Thanksgiving. Wet flakes are likely at times in the wraparound rain near Danville late Thursday into early Friday, most likely from about 8 PM to 5 AM. Lexington is more marginal, and earlier flakes are possible to the southwest. East wind turns southwest or west as the low passes, with late gusts around 25–35 mph and isolated gusts near 40 mph. About 1–2 inches of liquid is expected from Wednesday night into Friday morning, locally over 2 inches in a persistent band. Most likely high 46°F, following-night low 33°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      7,
+                      18
+                    ],
+                    "gustRangeMph": [
+                      25,
+                      35
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.2,
+                    "minimumVisibilityRangeMiles": [
+                      0.5,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "overcast"
+                    ]
+                  },
+                  "thunderProbability": 0.03,
+                  "hazards": [
+                    "wind",
+                    "heavy-rain",
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.2,
+                    "wind": 0.55,
+                    "thunder": 0.03,
+                    "heavy-rain": 0.64,
+                    "heat": 0,
+                    "freeze": 0.4
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": [
+                      "evening",
+                      "night"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-26T11:00:00Z",
+                      "end": "2026-11-27T11:00:00Z",
+                      "probability": 0.99,
+                      "toleranceHours": 2
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-26T23:00:00Z",
+                      "end": "2026-11-27T11:00:00Z",
+                      "probability": 0.55,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.75,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-11-25T11:30:02Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722"
+                  }
+                }
+              },
+              {
+                "date": "2026-11-27",
+                "label": "Friday / early Saturday",
+                "highF": "38–44",
+                "lowF": "25–33",
+                "precipitation": "90–100% early, falling to 30–40% by late afternoon and below 15% after evening.",
+                "weatherRegime": "post-frontal-showers",
+                "hazard": "Brief reduced visibility and isolated slick spots are possible early where Thursday night’s band left slush. Gusts and a late freeze are the other concerns.",
+                "forecast": "Rain is likely early, with wet flakes still possible in heavier bands near daybreak. The chance of wet flakes drops as the precipitation lightens, with scattered rain showers tapering by about 7 PM. West wind 12–20 mph, gusting 25–35 mph. Wind chills may be in the 20s early. Winds ease heading into Saturday morning and temperatures fall back below freezing in much of the area. Most likely high 41°F, following-night low 29°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      12,
+                      20
+                    ],
+                    "gustRangeMph": [
+                      25,
+                      35
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.1,
+                    "minimumVisibilityRangeMiles": [
+                      1,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "overcast",
+                      "mostly-cloudy",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "wind",
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.1,
+                    "wind": 0.52,
+                    "thunder": 0.01,
+                    "heavy-rain": 0.12,
+                    "heat": 0,
+                    "freeze": 0.79
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon"
+                    ],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": [
+                      "morning",
+                      "afternoon"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-27T11:00:00Z",
+                      "end": "2026-11-27T23:00:00Z",
+                      "probability": 0.9,
+                      "toleranceHours": 4
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-27T11:00:00Z",
+                      "end": "2026-11-27T23:00:00Z",
+                      "probability": 0.52,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.78,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-11-25T11:30:02Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722"
+                  }
+                }
+              }
+            ],
+            "bottomLine": "Wednesday afternoon is the driest travel window before the main rain. Expect 1–2 inches of liquid, locally more, from Wednesday night into Friday morning. Wet flakes are likely at times near Danville late Thursday and early Friday, with little or no accumulation most likely. Friday turns drier by evening.",
+            "confidence": "High in the overnight and Thanksgiving rain. Medium in the timing and placement of the wet-snow band and lower for any accumulation.",
+            "verificationStations": [
+              "KDVK",
+              "KLEX"
+            ],
+            "radarLinks": [
+              {
+                "label": "NWS KLVX radar",
+                "url": "https://radar.weather.gov/station/KLVX/standard"
+              },
+              {
+                "label": "NWS KJKL radar",
+                "url": "https://radar.weather.gov/station/KJKL/standard"
+              }
+            ]
+          },
+          "upstate": {
+            "name": "Upstate South Carolina",
+            "subtitle": "Clemson primary · Central/Pickens County comparison",
+            "theme": "orange",
+            "summary": "A cool northeast wedge holds today as rain and gusts strengthen. An official Wind Advisory covers Clemson and Central from noon Wednesday to 10 AM Thursday. The rain tapers around midday or early afternoon Thanksgiving. West winds pick up again after a brief lull and remain gusty Friday.",
+            "currentConditions": "Clemson airport reported light rain, 45°F, a 26°F dew point and an east-northeast gust of 33 mph at 5:54 AM EST. Pickens reported 45°F, a 22°F dew point and ten-mile visibility at 6:15 AM. The early light rain preceded the developing main shield.",
+            "days": [
+              {
+                "date": "2026-11-25",
+                "label": "Wednesday / Wednesday night",
+                "highF": "46–51",
+                "lowF": "40–50",
+                "precipitation": "65–75% during the day and 90–100% overnight.",
+                "weatherRegime": "cold-air-damming",
+                "hazard": "Strong gusts can move unsecured objects, break small limbs and cause isolated outages. Expect wet roads and occasional ponding in heavier rain.",
+                "forecast": "A few light showers are possible this morning. Rain fills in between about 11 AM and 3 PM and becomes steadier by evening as moist air rises over the cool wedge. Northeast wind 12–22 mph with gusts of 30–45 mph. Patchy fog and low visibility are possible late and overnight, especially in heavier showers. Most likely high 49°F, following-night low 45°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      12,
+                      22
+                    ],
+                    "gustRangeMph": [
+                      30,
+                      45
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.33,
+                    "minimumVisibilityRangeMiles": [
+                      0.5,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "overcast"
+                    ]
+                  },
+                  "thunderProbability": 0.04,
+                  "hazards": [
+                    "wind",
+                    "heavy-rain",
+                    "fog"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.33,
+                    "wind": 0.84,
+                    "thunder": 0.04,
+                    "heavy-rain": 0.45,
+                    "heat": 0,
+                    "freeze": 0
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "wind": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-25T16:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.94,
+                      "toleranceHours": 4
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-25T17:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.84,
+                      "toleranceHours": 3
+                    },
+                    {
+                      "event": "fog",
+                      "start": "2026-11-25T20:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.33,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.84,
+                  "officialAlerts": {
+                    "status": "active",
+                    "checkedAt": "2026-11-25T11:30:03Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": [
+                      "urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+                    ]
+                  }
+                }
+              },
+              {
+                "date": "2026-11-26",
+                "label": "Thanksgiving / Thursday night",
+                "highF": "52–57",
+                "lowF": "30–40",
+                "precipitation": "60–70% early, dropping below 20% by midafternoon.",
+                "weatherRegime": "wedge-erosion",
+                "hazard": "The advisory lasts through 10 AM. Reduced visibility and ponding are possible early, and gusty wind may return after the morning lull.",
+                "forecast": "Expect rain and patchy fog early, with rain tapering through midday or early afternoon as the low lifts away. A morning lull and turn toward the west are followed by renewed gusts of 25–35 mph in the afternoon or evening. Some late warming is possible as the cool wedge breaks. Most locations can expect about 0.5–1.25 inches for the event, with isolated 1.5–2 inch totals possible if a rain band persists. Most likely high 55°F, following-night low 35°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      8,
+                      20
+                    ],
+                    "gustRangeMph": [
+                      25,
+                      40
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.29,
+                    "minimumVisibilityRangeMiles": [
+                      0.5,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "overcast",
+                      "mostly-cloudy",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.02,
+                  "hazards": [
+                    "wind",
+                    "fog",
+                    "heavy-rain"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.29,
+                    "wind": 0.57,
+                    "thunder": 0.02,
+                    "heavy-rain": 0.28,
+                    "heat": 0,
+                    "freeze": 0.25
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "morning"
+                    ],
+                    "wind": [
+                      "morning",
+                      "afternoon",
+                      "evening"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-26T11:00:00Z",
+                      "end": "2026-11-26T19:00:00Z",
+                      "probability": 0.68,
+                      "toleranceHours": 3
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-26T11:00:00Z",
+                      "end": "2026-11-26T15:00:00Z",
+                      "probability": 0.55,
+                      "toleranceHours": 2
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-26T19:00:00Z",
+                      "end": "2026-11-27T02:00:00Z",
+                      "probability": 0.4,
+                      "toleranceHours": 3
+                    },
+                    {
+                      "event": "fog",
+                      "start": "2026-11-26T11:00:00Z",
+                      "end": "2026-11-26T15:00:00Z",
+                      "probability": 0.29,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.78,
+                  "officialAlerts": {
+                    "status": "active",
+                    "checkedAt": "2026-11-25T11:30:03Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": [
+                      "urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+                    ]
+                  }
+                }
+              },
+              {
+                "date": "2026-11-27",
+                "label": "Friday / early Saturday",
+                "highF": "47–52",
+                "lowF": "28–38",
+                "precipitation": "5% or less.",
+                "weatherRegime": "post-frontal-high-pressure",
+                "hazard": "Breezy through much of Friday with a localized freeze possible late Friday night. The issued Wind Advisory ends Thursday morning.",
+                "forecast": "Partly sunny and dry. West-southwest wind 12–18 mph with gusts of 25–35 mph. Winds ease Friday night and sheltered spots could reach freezing by early Saturday. Exposed locations may stay a few degrees warmer where wind holds up. Most likely high 50°F, following-night low 33°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      12,
+                      18
+                    ],
+                    "gustRangeMph": [
+                      25,
+                      35
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.07,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "mostly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "wind",
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.07,
+                    "wind": 0.34,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.52
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": [
+                      "morning",
+                      "afternoon"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "wind",
+                      "start": "2026-11-27T14:00:00Z",
+                      "end": "2026-11-27T23:00:00Z",
+                      "probability": 0.34,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.85,
+                  "officialAlerts": {
+                    "status": "active",
+                    "checkedAt": "2026-11-25T11:30:03Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": [
+                      "urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+                    ]
+                  }
+                }
+              }
+            ],
+            "bottomLine": "The windiest period runs Wednesday afternoon into early Thanksgiving. Rain is most widespread Wednesday night and early Thursday. Around 0.5–1.25 inches are expected across most of the corridor, with isolated 1.5–2 inches possible under a persistent band. Friday is dry and breezy.",
+            "confidence": "High in Wednesday rain and gusty wind. Medium in the onset of sustained rain, the local maximum and Thursday’s wind shift. High in Friday’s drying.",
+            "verificationStations": [
+              "KCEU",
+              "KLQK"
+            ],
+            "radarLinks": [
+              {
+                "label": "NWS KGSP radar",
+                "url": "https://radar.weather.gov/station/KGSP/standard"
+              },
+              {
+                "label": "NWS KCAE radar",
+                "url": "https://radar.weather.gov/station/KCAE/standard"
+              }
+            ]
+          }
+        },
+        "modelStatus": [
+          {
+            "model": "HRRR",
+            "run": "2026-11-25T10:00:00Z",
+            "status": "Checked the available short-range 2 m temperature and wind fields and the 09Z BUFKIT profiles."
+          },
+          {
+            "model": "RAP",
+            "run": "2026-11-25T09:00:00Z",
+            "status": "Used short-range profiles and available point fields for the early temperature, wind and rainfall evolution."
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used model fields and profiles for temperature, rain timing and wraparound trends. Later surface frames did not all return usable data."
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used regional Canadian fields for the cooler/wetter Kentucky branch and the Upstate temperature and rain comparison."
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "status": "Used global Canadian guidance to assess the upper-low track, surface temperatures and precipitation."
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "status": "Used temperature and storm-track/precipitation fields. Available precipitation frames were limited."
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used COD fields and fresh BUFKIT profiles to assess the storm totals, timing and low-level temperatures."
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-11-25T00:00:00Z",
+            "status": "Used AI guidance as an additional check on storm rainfall and the departure of the rain shield."
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used AI guidance as a check on the rain shield and temperature trends."
+          },
+          {
+            "model": "CFSv2",
+            "run": "2026-11-25T00:00:00Z",
+            "status": "Reviewed available 850-mb pattern fields for context."
+          },
+          {
+            "model": "GEFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used mean guidance and individual-member spread for rain, wind and snow."
+          },
+          {
+            "model": "REFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used available near-term regional ensemble fields to check timing and spread."
+          },
+          {
+            "model": "AIFS-ENS",
+            "run": "2026-11-25T00:00:00Z",
+            "status": "Used mean guidance and individual-member spread for precipitation and wintry scenarios."
+          },
+          {
+            "model": "AIGEFS",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Used mean guidance and individual-member spread for precipitation and wintry scenarios."
+          },
+          {
+            "model": "ECENS",
+            "run": "Nov 25 individual-member package checked 11:29Z",
+            "status": "Used for precipitation, gust and snow spread."
+          },
+          {
+            "model": "GEPS",
+            "run": "Nov 25 individual-member package checked 11:29Z",
+            "status": "Used for precipitation and snow spread."
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-11-25T06:00:00Z",
+            "status": "Reviewed Recast Systems’ NAM-style product. Its wetter and cooler solution informed the upper-end scenario."
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "Nov 25 point grids updated 10:44–11:06Z",
+            "status": "Used as the official local reference for temperature, rain probabilities and wind."
+          }
+        ],
+        "modelBenchmarks": [
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T11:06:10.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 54,
+            "lowF": 41,
+            "precipitationProbability": 1
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-11-25T10:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 53
+          },
+          {
+            "model": "RAP",
+            "run": "2026-11-25T09:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 53,
+            "lowF": 45
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 53,
+            "lowF": 44
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 54,
+            "lowF": 44
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 52,
+            "lowF": 44
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 53,
+            "lowF": 43
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 51,
+            "lowF": 43
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T11:06:10.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 47,
+            "lowF": 31,
+            "precipitationProbability": 1
+          },
+          {
+            "model": "RAP",
+            "run": "2026-11-25T09:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 47,
+            "lowF": 36
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 46,
+            "lowF": 38
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 47,
+            "lowF": 35
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 47,
+            "lowF": 34
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 44,
+            "lowF": 34
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 43,
+            "lowF": 36
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T11:06:10.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-showers",
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 43,
+            "lowF": 27,
+            "precipitationProbability": 0.98
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-showers",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 38,
+            "lowF": 30
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-showers",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 38,
+            "lowF": 35
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-showers",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 38
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-showers",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 40,
+            "lowF": 31
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T10:44:26.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 50,
+            "lowF": 45,
+            "precipitationProbability": 0.93
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-11-25T10:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 49
+          },
+          {
+            "model": "RAP",
+            "run": "2026-11-25T09:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 46,
+            "lowF": 45
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 49,
+            "lowF": 46
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 49,
+            "lowF": 48
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 46,
+            "lowF": 46
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 47,
+            "lowF": 47
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-25",
+            "leadTimeHours": 24,
+            "weatherRegime": "cold-air-damming",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 47,
+            "lowF": 46
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T10:44:26.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 57,
+            "lowF": 34,
+            "precipitationProbability": 0.56
+          },
+          {
+            "model": "RAP",
+            "run": "2026-11-25T09:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 55,
+            "lowF": 38
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 52,
+            "lowF": 39
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 54,
+            "lowF": 39
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 54,
+            "lowF": 37
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 55,
+            "lowF": 41
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-26",
+            "leadTimeHours": 48,
+            "weatherRegime": "wedge-erosion",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 51,
+            "lowF": 39
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-11-25T10:44:26.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-high-pressure",
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official daytime and following-night station-area forecast. Probability is the higher of the day and following-night point probabilities.",
+            "highF": 52,
+            "lowF": 32,
+            "precipitationProbability": 0
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-high-pressure",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 49,
+            "lowF": 42
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-high-pressure",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 48,
+            "lowF": 41
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-11-25T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-high-pressure",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 46
+          },
+          {
+            "model": "GFS",
+            "run": "2026-11-25T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-11-27",
+            "leadTimeHours": 72,
+            "weatherRegime": "post-frontal-high-pressure",
+            "sourceUrl": "https://weather.cod.edu/forecast/",
+            "note": "Closest COD grid-point temperature extrema sampled by local day and following night. A field with incomplete coverage is omitted.",
+            "highF": 48,
+            "lowF": 36
+          }
+        ],
+        "modelBenchmarkExclusions": [
+          {
+            "model": "AIFS",
+            "reason": "The six-hour snapshots leave too few samples for comparable extrema."
+          },
+          {
+            "model": "AIGFS",
+            "reason": "The six-hour snapshots leave too few samples for comparable extrema."
+          },
+          {
+            "model": "CFSv2",
+            "reason": "Only broad-pattern 850-mb fields were used."
+          },
+          {
+            "model": "GEFS",
+            "reason": "Used as an ensemble for spread and mean precipitation."
+          },
+          {
+            "model": "REFS",
+            "reason": "Used as a regional ensemble for spread and timing."
+          },
+          {
+            "model": "AIFS-ENS",
+            "reason": "Used as an ensemble for spread and mean precipitation."
+          },
+          {
+            "model": "AIGEFS",
+            "reason": "Used as an ensemble for spread and mean precipitation."
+          },
+          {
+            "model": "ECENS",
+            "reason": "Used as an ensemble for spread and scenario probabilities."
+          },
+          {
+            "model": "GEPS",
+            "reason": "Used as an ensemble for spread and scenario probabilities."
+          },
+          {
+            "model": "WOOF-NAM",
+            "reason": "Supplementary GFS-initialized high-end check with no separately retained scoreable sequence."
+          },
+          {
+            "model": "NAM",
+            "reason": "NOAA operational guidance retired November 3, 2026."
+          },
+          {
+            "model": "NAM Nest",
+            "reason": "NOAA operational guidance retired November 3, 2026."
+          },
+          {
+            "model": "SREF",
+            "reason": "NOAA operational guidance retired November 3, 2026."
+          },
+          {
+            "model": "HREF",
+            "reason": "NOAA operational guidance retired November 3, 2026."
+          },
+          {
+            "model": "HiResW",
+            "reason": "NOAA operational guidance retired November 3, 2026."
+          }
+        ],
+        "modelImages": [
+          {
+            "model": "RRFS",
+            "field": "accumulated precipitation",
+            "run": "2026-11-25T06:00:00Z",
+            "valid": "2026-11-28T09:00:00Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/RRFS/2026112506/MA/RRFSMA_prec_precacc_075.png",
+            "note": "Late-period accumulated liquid precipitation."
+          },
+          {
+            "model": "GFS",
+            "field": "surface temperature",
+            "run": "2026-11-25T06:00:00Z",
+            "valid": "2026-11-26T18:00:00Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/GFS/2026112506/MA/GFSMA_sfc_temp_036.png",
+            "note": "Thanksgiving afternoon surface temperature."
+          },
+          {
+            "model": "ECMWF IFS",
+            "field": "surface temperature",
+            "run": "2026-11-25T00:00:00Z",
+            "valid": "2026-11-26T12:00:00Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026112500/MA/ECMWFMA_sfc_temp_036.png",
+            "note": "Thanksgiving morning surface temperature."
+          },
+          {
+            "model": "WOOF-NAM",
+            "field": "accumulated precipitation",
+            "run": "2026-11-25T06:00:00Z",
+            "valid": "2026-11-27T06:00:00Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/NAM/2026112506/MA/NAMMA_prec_precacc_048.png",
+            "note": "Supplementary Recast Systems wetter scenario."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Danville airport METAR",
+            "timestamp": "2026-11-25T11:15:00Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK,KLEX,KCEU,KLQK,KGSP&format=raw"
+          },
+          {
+            "label": "Lexington airport METAR",
+            "timestamp": "2026-11-25T10:54:00Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK,KLEX,KCEU,KLQK,KGSP&format=raw"
+          },
+          {
+            "label": "Clemson airport METAR",
+            "timestamp": "2026-11-25T10:54:00Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK,KLEX,KCEU,KLQK,KGSP&format=raw"
+          },
+          {
+            "label": "Pickens airport METAR",
+            "timestamp": "2026-11-25T11:15:00Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK,KLEX,KCEU,KLQK,KGSP&format=raw"
+          },
+          {
+            "label": "Greenville-Spartanburg airport METAR",
+            "timestamp": "2026-11-25T10:53:00Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK,KLEX,KCEU,KLQK,KGSP&format=raw"
+          },
+          {
+            "label": "Danville NWS point forecast",
+            "timestamp": "2026-11-25T11:20:53.000Z",
+            "url": "https://api.weather.gov/gridpoints/LMK/86,53/forecast"
+          },
+          {
+            "label": "Clemson NWS point forecast",
+            "timestamp": "2026-11-25T11:29:43.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/49,34/forecast"
+          },
+          {
+            "label": "Central NWS point forecast",
+            "timestamp": "2026-11-25T11:29:43.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/51,36/forecast"
+          },
+          {
+            "label": "Danville NWS alert check",
+            "timestamp": "2026-11-25T11:30:02Z",
+            "url": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722"
+          },
+          {
+            "label": "Clemson NWS alert check",
+            "timestamp": "2026-11-25T11:30:03Z",
+            "url": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374"
+          },
+          {
+            "label": "Central NWS alert check",
+            "timestamp": "2026-11-25T11:30:04Z",
+            "url": "https://api.weather.gov/alerts/active?point=34.7245,-82.7813"
+          },
+          {
+            "label": "NWS Greenville-Spartanburg Wind Advisory",
+            "timestamp": "2026-11-25T06:08:00.000Z",
+            "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+          },
+          {
+            "label": "NWS Louisville area forecast discussion",
+            "timestamp": "2026-11-25T11:28:00Z",
+            "url": "https://api.weather.gov/products/9a374fa5-80ad-49c4-bdbc-68b80612443f"
+          },
+          {
+            "label": "NWS Greenville-Spartanburg area forecast discussion",
+            "timestamp": "2026-11-25T08:07:00Z",
+            "url": "https://api.weather.gov/products/1c8f2a18-e0e3-4273-8180-bf7b1e81d198"
+          },
+          {
+            "label": "Chris Bailey November 25 Kentucky Weather Center",
+            "timestamp": "2026-11-25T06:28:12Z",
+            "url": "https://kyweathercenter.com/?p=79745"
+          },
+          {
+            "label": "Chris Bailey snow-threat graphic attached to November 25 post",
+            "timestamp": "2026-11-25T06:28:12Z",
+            "url": "https://kyweathercenter.com/wp-content/uploads/2026/11/3-MAP.jpg"
+          },
+          {
+            "label": "College of DuPage model scan",
+            "timestamp": "2026-11-25T11:30:22Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "College of DuPage Ohio Valley radar",
+            "timestamp": "2026-11-25T11:25:00Z",
+            "url": "https://weather.cod.edu/wxdata/satellite_r/subregional/OH_RV/overlays/radar/OH_RV-radar.20261125112500.gif"
+          },
+          {
+            "label": "College of DuPage Southeast radar",
+            "timestamp": "2026-11-25T11:25:00Z",
+            "url": "https://weather.cod.edu/wxdata/satellite_r/regional/southeast/radar/southeast.radar.20261125.112500.gif"
+          },
+          {
+            "label": "GOES-19 Southeast infrared",
+            "timestamp": "2026-11-25T11:26:17Z",
+            "url": "https://weather.cod.edu/wxdata/satellite/regional/southeast/13/southeast.13.20261125.112617.jpg"
+          },
+          {
+            "label": "BUFKIT profiles verified locally",
+            "timestamp": "2026-11-25T11:31:00Z",
+            "url": "https://meteor.geol.iastate.edu/data/bufkit/"
+          },
+          {
+            "label": "Ensemble point-member comparison",
+            "timestamp": "2026-11-25T11:29:34Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble"
+          },
+          {
+            "label": "Recast WOOF-NAM supplementary COD chart",
+            "timestamp": "2026-11-25T06:00:00Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/NAM/2026112506/MA/NAMMA_prec_precacc_048.png"
+          },
+          {
+            "label": "WPC short-range discussion",
+            "timestamp": "2026-11-25T08:16:00Z",
+            "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd&os=io."
+          },
+          {
+            "label": "Forecast accuracy summary",
+            "timestamp": "2026-11-24T23:28:28.489Z",
+            "url": "https://raw.githubusercontent.com/mjhdp91-bot/amateur-weather-alerts/main/forecast-accuracy.json"
+          }
+        ],
+        "analysisLinks": [
+          {
+            "label": "Chris Bailey’s November 25 forecast",
+            "url": "https://kyweathercenter.com/?p=79745"
+          },
+          {
+            "label": "Kentucky snow-threat graphic",
+            "url": "https://kyweathercenter.com/wp-content/uploads/2026/11/3-MAP.jpg"
+          },
+          {
+            "label": "NWS Louisville discussion",
+            "url": "https://api.weather.gov/products/9a374fa5-80ad-49c4-bdbc-68b80612443f"
+          },
+          {
+            "label": "NWS Greenville-Spartanburg discussion",
+            "url": "https://api.weather.gov/products/1c8f2a18-e0e3-4273-8180-bf7b1e81d198"
+          },
+          {
+            "label": "College of DuPage model guidance",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "WPC short-range discussion",
+            "url": "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdspd&os=io."
+          }
+        ],
+        "sourceNotes": [
+          "Chris Bailey’s November 25 analysis and snow-threat graphic place Danville in the likely-flakes area and emphasize heavier snow west and southwest. His graphic provides no local accumulation total.",
+          "The Louisville area discussion places the colder core farther south while its Danville point forecast includes a late Thursday and early Friday mix. KLEX BUFKIT wet-bulb temperatures around 2–3°C during precipitation favor melting. The independent forecast carries flakes with little or no accumulation most likely and a conditional thin grassy coating.",
+          "The official point-alert check found no active Danville alert. The Upstate alert returned the same issuance for Clemson and Central with northeast winds 10–20 mph and gusts up to 40–45 mph from noon Wednesday through 10 AM Thursday. The Friday card describes the same issuance snapshot and its prior expiry.",
+          "Upstate official point data and current model guidance support a midday to early-afternoon Thanksgiving rain taper and lower corridor totals than the prior issue. Deterministic accumulation guidance clustered around 0.3–0.9 inch, with local profiles and broader ensembles allowing more. Recast’s wetter 06Z WOOF-NAM outcome is a low-confidence upper-end check.",
+          "The WPC short-range outlook places the Slight Risk of excessive rain nearer the coast. Local NWS guidance assesses the Upstate flash-flood risk as low, with a heavier narrow band possible.",
+          "Generated November 25 in the workspace, fresh BUFKIT profiles include GFS/RRFS 06Z and HRRR/RAP 09Z for KLEX, KSME, KGSP and KAND. Nearby stations inform adjustment and timing while KDVK/KLEX and KCEU/KLQK remain the verification stations.",
+          "NOAA retired the operational NAM and nests. RRFS and REFS replace that guidance. The NAM-labeled COD chart used here is the separate Recast WOOF-NAM, initialized by GFS.",
+          "College of DuPage point products, GOES and radar were checked alongside GEFS, ECENS, GEPS, AIGEFS and AIFS member spread. The raw Danville GRIB refresh had no validated output at the source cutoff and was excluded.",
+          "At 6:25–6:26 AM EST radar and infrared showed patchy inland echoes and a developing coastal shield. Airport reports independently confirmed early light rain at Danville and Clemson.",
+          "The current accuracy summary was used for station overnight corrections, empirical range widths and the regime-specific forecast review. Tempest was excluded from Upstate analysis and verification.",
+          "Daily low temperatures refer to the following night. The third cards cover through the early Saturday 72-hour endpoint."
+        ],
+        "accuracyFeedback": {
+          "source": "forecast-accuracy.json",
+          "summaryGeneratedAt": "2026-11-24T23:28:28.489Z",
+          "consultedForecastIds": [
+            "20260924T1205Z",
+            "20260925T1320Z",
+            "20260926T1101Z",
+            "20260928T1153Z",
+            "20260929T1140Z",
+            "20260930T1140Z",
+            "20261002T1025Z",
+            "20261003T1707Z",
+            "20261004T1409Z",
+            "20261005T1300Z",
+            "20261006T1255Z",
+            "20261007T1325Z",
+            "20261008T1248Z",
+            "20261009T1147Z",
+            "20261010T1200Z",
+            "20261011T1250Z",
+            "20261012T1145Z",
+            "20261013T1250Z",
+            "20261014T1115Z",
+            "20261015T1118Z",
+            "20261016T1527Z",
+            "20261017T1025Z",
+            "20261018T1116Z",
+            "20261019T1033Z",
+            "20261020T1046Z",
+            "20261021T1030Z",
+            "20261022T1230Z",
+            "20261022T1332Z",
+            "20261023T0910Z",
+            "20261023T1750Z",
+            "20261024T1255Z",
+            "20261025T1121Z",
+            "20261026T1057Z",
+            "20261027T1157Z",
+            "20261028T1512Z",
+            "20261029T1040Z",
+            "20261030T1210Z",
+            "20261031T1200Z",
+            "20261101T1247Z",
+            "20261102T1550Z",
+            "20261103T1306Z",
+            "20261104T1509Z",
+            "20261105T1204Z",
+            "20261106T1334Z",
+            "20261107T1337Z",
+            "20261108T2029Z",
+            "20261109T1429Z",
+            "20261110T1253Z",
+            "20261111T1311Z",
+            "20261112T1244Z",
+            "20261113T1246Z",
+            "20261115T1505Z",
+            "20261117T1348Z",
+            "20261119T1132Z",
+            "20261120T1341Z",
+            "20261121T1318Z",
+            "20261122T1324Z",
+            "20261123T1455Z"
+          ],
+          "appliedAdjustments": [
+            {
+              "region": "kentucky",
+              "decision": "Used the empirical temperature widths and the Danville overnight correction. Treated the overnight Kentucky snow band as a separate timing and impact question.",
+              "reason": "The archive shows a persistent cold bias at KDVK. Current profiles remain marginal for surface accumulation during the band."
+            },
+            {
+              "region": "upstate",
+              "decision": "Used the empirical range widths, applied separate Clemson and Pickens low corrections and tied lower visibility to rain and patchy fog.",
+              "reason": "The stations have opposite overnight biases. Prior fog verification favors timing and conditional visibility language."
+            }
+          ],
+          "stationBiasCorrections": [
+            {
+              "region": "kentucky",
+              "station": "KDVK",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": -1.5,
+              "reason": "Adjusted the mixed station-guidance lows toward the colder Danville verification history."
+            },
+            {
+              "region": "upstate",
+              "station": "KCEU",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": 1.5,
+              "reason": "Used the documented station-specific correction in choosing the corridor low and allowing colder sheltered sites."
+            },
+            {
+              "region": "upstate",
+              "station": "KLQK",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": -3,
+              "reason": "Used the documented station-specific correction in choosing the corridor low and allowing colder sheltered sites."
+            }
+          ],
+          "temperatureRangeDecisions": [
+            {
+              "region": "kentucky",
+              "leadTimeHours": 24,
+              "decision": "applied",
+              "highWidthF": 5,
+              "lowWidthF": 8,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 48,
+              "decision": "applied",
+              "highWidthF": 5,
+              "lowWidthF": 8,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 72,
+              "decision": "applied",
+              "highWidthF": 6,
+              "lowWidthF": 8,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 24,
+              "decision": "applied",
+              "highWidthF": 5,
+              "lowWidthF": 10,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 48,
+              "decision": "applied",
+              "highWidthF": 5,
+              "lowWidthF": 10,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 72,
+              "decision": "applied",
+              "highWidthF": 5,
+              "lowWidthF": 10,
+              "reason": "Current empirical regional widths, centered near the local station blend."
+            }
+          ],
+          "modelWeighting": [
+            {
+              "region": "kentucky",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "weights": [
+                {
+                  "model": "HRRR",
+                  "weight": 0.2
+                },
+                {
+                  "model": "RAP",
+                  "weight": 0.15
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.25
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.4
+                }
+              ],
+              "decision": "overridden",
+              "reason": "The airport reports, short-range runs and point forecast agree on a dry break, with the higher-resolution guidance used to distinguish first drops from steady overnight rain. This issue-specific blend uses currently available guidance."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 48,
+              "weatherRegime": "stratiform-precipitation",
+              "weights": [
+                {
+                  "model": "GFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GEM-GDPS",
+                  "weight": 0.25
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.25
+                }
+              ],
+              "decision": "overridden",
+              "reason": "The Canadian upper-low depiction is consistent with Chris Bailey’s analysis. The remaining model and point guidance constrain the timing and near-surface melting risk. This issue-specific blend uses currently available guidance."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-showers",
+              "weights": [
+                {
+                  "model": "GEM-GDPS",
+                  "weight": 0.25
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.45
+                }
+              ],
+              "decision": "overridden",
+              "reason": "Wraparound timing follows the point guidance and regional model agreement, with station history informing the following-night low. This issue-specific blend uses currently available guidance."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "weights": [
+                {
+                  "model": "HRRR",
+                  "weight": 0.1
+                },
+                {
+                  "model": "RAP",
+                  "weight": 0.1
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.45
+                }
+              ],
+              "decision": "overridden",
+              "reason": "Airport gusts, the official point forecast and the latest high-resolution profiles anchor the strength of the wedge and the period of heaviest rain. This issue-specific blend uses currently available guidance."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 48,
+              "weatherRegime": "wedge-erosion",
+              "weights": [
+                {
+                  "model": "RRFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.5
+                }
+              ],
+              "decision": "overridden",
+              "reason": "The local NWS guidance and fresh model fields support an earlier exit and weigh the temperature response to wedge erosion. This issue-specific blend uses currently available guidance."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "weights": [
+                {
+                  "model": "GFS",
+                  "weight": 0.2
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.15
+                },
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.5
+                }
+              ],
+              "decision": "overridden",
+              "reason": "Local point guidance anchors clearing and lower sheltered minimums. Shorter-range lower temperature solutions temper the afternoon high. This issue-specific blend uses currently available guidance."
+            }
+          ],
+          "learningDecisions": [
+            {
+              "region": "kentucky",
+              "category": "fog",
+              "decision": "Kept fog conditional within periods of lower visibility.",
+              "reason": "Airport reports and the Louisville aviation forecast favor restrictions in rain, with limited evidence for widespread standalone fog."
+            },
+            {
+              "region": "kentucky",
+              "category": "wind",
+              "decision": "Placed the main gust increase Thursday evening through Friday.",
+              "reason": "The pressure gradient strengthens behind the departing low, and the 30–35 mph regional guidance supports the upper portion of the forecast range."
+            },
+            {
+              "region": "kentucky",
+              "category": "hazards",
+              "decision": "Included a conditional slushy coating and isolated slick bridges with a separate overnight freeze signal.",
+              "reason": "Bailey highlights the local chance of flakes. Warm wet-bulb readings and disagreement about band placement limit accumulation confidence."
+            },
+            {
+              "region": "kentucky",
+              "category": "timing",
+              "decision": "Distinguished first evening showers from the widespread overnight rain and late-Thursday wet flakes.",
+              "reason": "Point and BUFKIT guidance show later measurable rain than the prior issue and a delayed local cooling transition."
+            },
+            {
+              "region": "upstate",
+              "category": "fog",
+              "decision": "Carried patchy fog in established rain and early Thursday, with bounded visibility windows.",
+              "reason": "Current dew points are dry, but the official point and aviation forecasts signal lowering clouds and visibility as the wedge saturates."
+            },
+            {
+              "region": "upstate",
+              "category": "wind",
+              "decision": "Raised Wednesday’s official advisory in the forecast and retained a distinct second wind period Thursday afternoon into Friday.",
+              "reason": "The latest point alert and ensemble gust spread support 30–45 mph peak gusts followed by a lapse and wind shift."
+            },
+            {
+              "region": "upstate",
+              "category": "hazards",
+              "decision": "Emphasized unsecured objects, isolated outages and localized ponding with a low thunder threat.",
+              "reason": "Shallow mixing and a stable wedge favor wind and stratiform rainfall. A narrow heavier band remains possible."
+            },
+            {
+              "region": "upstate",
+              "category": "timing",
+              "decision": "Moved the Thanksgiving taper to midday or early afternoon and added a morning wind lull.",
+              "reason": "Current point, short-range and discussion guidance support an earlier southwest-to-northeast exit."
+            }
+          ]
+        },
+        "intermediateUpdatePolicy": {
+          "evaluationCadenceHours": 6,
+          "temperatureDeviationF": 4,
+          "precipitationProbabilityChange": 0.25,
+          "timingShiftHours": 3,
+          "hazardProbabilityChange": 0.25,
+          "newOfficialAlert": true
+        },
+        "verification": {
+          "historyUrl": "forecast-history.json",
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "checkpoints": [
+            {
+              "hours": 24,
+              "due": "2026-11-26T11:35:00Z",
+              "status": "pending"
+            },
+            {
+              "hours": 48,
+              "due": "2026-11-27T11:35:00Z",
+              "status": "pending"
+            },
+            {
+              "hours": 72,
+              "due": "2026-11-28T11:35:00Z",
+              "status": "pending"
+            }
+          ]
+        }
+      },
+      "centralKentucky": {
+        "days": [
+          {
+            "date": "2026-11-25",
+            "highF": "50–55",
+            "lowF": "38–46",
+            "precipitation": "Up to 30% early, 10% or less late morning and afternoon, then 95–100% overnight."
+          },
+          {
+            "date": "2026-11-26",
+            "highF": "43–48",
+            "lowF": "29–37",
+            "precipitation": "Near 100%. Periods of rain, with wet flakes likely at times late Thursday or overnight around Danville."
+          },
+          {
+            "date": "2026-11-27",
+            "highF": "38–44",
+            "lowF": "25–33",
+            "precipitation": "90–100% early, falling to 30–40% by late afternoon and below 15% after evening."
+          }
+        ]
+      },
+      "upstateSouthCarolina": {
+        "days": [
+          {
+            "date": "2026-11-25",
+            "highF": "46–51",
+            "lowF": "40–50",
+            "precipitation": "65–75% during the day and 90–100% overnight."
+          },
+          {
+            "date": "2026-11-26",
+            "highF": "52–57",
+            "lowF": "30–40",
+            "precipitation": "60–70% early, dropping below 20% by midafternoon."
+          },
+          {
+            "date": "2026-11-27",
+            "highF": "47–52",
+            "lowF": "28–38",
+            "precipitation": "5% or less."
+          }
+        ]
+      },
+      "verification": {
+        "24h": {
+          "forecastId": "20261125T1135Z",
+          "checkpointHours": 24,
+          "due": "2026-11-26T11:35:00Z",
+          "status": "verified",
+          "scoringVersion": 3,
+          "verifiedAt": "2026-11-26T22:59:01.803Z",
+          "window": {
+            "start": "2026-11-25T11:35:00.000Z",
+            "end": "2026-11-26T11:35:00.000Z"
+          },
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "overallAssessment": "2/4 station highs and 2/4 station lows fell inside the issued ranges; precipitation occurred in 2/2 regions; expanded categorical accuracy was 89.4%.",
+          "regions": {
+            "kentucky": {
+              "forecastDay": {
+                "date": "2026-11-25",
+                "highF": "50–55",
+                "lowF": "38–46",
+                "precipitation": "Up to 30% early, 10% or less late morning and afternoon, then 95–100% overnight.",
+                "hazard": "Wet roads return this evening, with reduced visibility in steadier rain overnight.",
+                "forecast": "Early light showers ease this morning and leave a mainly dry travel window through late afternoon. Clouds may briefly break. Northeast wind 6–14 mph with gusts of 20–30 mph late. The main rain arrives about 7–11 PM and turns widespread around midnight to 2 AM, with about 0.5–0.75 inch possible by dawn. Most likely high 53°F, following-night low 42°F."
+              },
+              "weatherRegime": "stratiform-precipitation",
+              "stationScores": {
+                "KDVK": {
+                  "observed": {
+                    "observationCount": 17,
+                    "temperatureObservationCount": 17,
+                    "firstObservedAt": "2026-11-25T11:35:00+00:00",
+                    "lastObservedAt": "2026-11-25T17:35:00+00:00",
+                    "highF": 44.6,
+                    "lowF": 33.8,
+                    "maximumSustainedWindMph": 9.2,
+                    "maximumGustMph": null,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 7,
+                    "rainReports": 2,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 0,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 1,
+                      "overcast": 9
+                    },
+                    "predominantSkyCondition": "overcast",
+                    "eventPeriods": {
+                      "rain": [
+                        "morning"
+                      ],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [
+                        "2026-11-25T11:35:00+00:00",
+                        "2026-11-25T12:15:00+00:00"
+                      ],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      50,
+                      55
+                    ],
+                    "forecastMidpointF": 52.5,
+                    "observedF": 44.6,
+                    "errorF": -7.9,
+                    "absoluteErrorF": 7.9,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      38,
+                      46
+                    ],
+                    "forecastMidpointF": 42,
+                    "observedF": 33.8,
+                    "errorF": -8.2,
+                    "absoluteErrorF": 8.2,
+                    "withinRange": false,
+                    "rangeWidthF": 8
+                  }
+                },
+                "KLEX": {
+                  "observed": {
+                    "observationCount": 185,
+                    "temperatureObservationCount": 185,
+                    "firstObservedAt": "2026-11-25T11:40:00+00:00",
+                    "lastObservedAt": "2026-11-26T11:30:00+00:00",
+                    "highF": 48.9,
+                    "lowF": 35.1,
+                    "maximumSustainedWindMph": 18.4,
+                    "maximumGustMph": 20.8,
+                    "maximumHourlyPrecipitationIn": 0.189,
+                    "minimumVisibilityMi": 2.5,
+                    "rainReports": 51,
+                    "thunderReports": 0,
+                    "fogReports": 19,
+                    "skyConditionCounts": {
+                      "clear": 8,
+                      "mostly-clear": 4,
+                      "partly-cloudy": 2,
+                      "mostly-cloudy": 13,
+                      "overcast": 99
+                    },
+                    "predominantSkyCondition": "overcast",
+                    "eventPeriods": {
+                      "rain": [
+                        "morning",
+                        "night"
+                      ],
+                      "thunder": [],
+                      "fog": [
+                        "morning",
+                        "night"
+                      ],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [
+                        "2026-11-25T13:30:00+00:00",
+                        "2026-11-25T13:35:00+00:00",
+                        "2026-11-25T13:40:00+00:00",
+                        "2026-11-26T05:45:00+00:00",
+                        "2026-11-26T05:50:00+00:00",
+                        "2026-11-26T05:54:00+00:00",
+                        "2026-11-26T05:55:00+00:00",
+                        "2026-11-26T06:10:00+00:00",
+                        "2026-11-26T06:15:00+00:00",
+                        "2026-11-26T06:30:00+00:00",
+                        "2026-11-26T06:54:00+00:00",
+                        "2026-11-26T06:55:00+00:00",
+                        "2026-11-26T07:25:00+00:00",
+                        "2026-11-26T07:30:00+00:00",
+                        "2026-11-26T07:40:00+00:00",
+                        "2026-11-26T07:45:00+00:00",
+                        "2026-11-26T07:47:00+00:00",
+                        "2026-11-26T07:50:00+00:00",
+                        "2026-11-26T07:54:00+00:00",
+                        "2026-11-26T07:55:00+00:00",
+                        "2026-11-26T08:00:00+00:00",
+                        "2026-11-26T08:05:00+00:00",
+                        "2026-11-26T08:40:00+00:00",
+                        "2026-11-26T08:45:00+00:00",
+                        "2026-11-26T09:00:00+00:00",
+                        "2026-11-26T09:05:00+00:00",
+                        "2026-11-26T09:10:00+00:00",
+                        "2026-11-26T09:15:00+00:00",
+                        "2026-11-26T09:20:00+00:00",
+                        "2026-11-26T09:25:00+00:00",
+                        "2026-11-26T09:30:00+00:00",
+                        "2026-11-26T09:35:00+00:00",
+                        "2026-11-26T09:54:00+00:00",
+                        "2026-11-26T09:55:00+00:00",
+                        "2026-11-26T09:59:00+00:00",
+                        "2026-11-26T10:10:00+00:00",
+                        "2026-11-26T10:15:00+00:00",
+                        "2026-11-26T10:20:00+00:00",
+                        "2026-11-26T10:25:00+00:00",
+                        "2026-11-26T10:30:00+00:00",
+                        "2026-11-26T10:35:00+00:00",
+                        "2026-11-26T10:40:00+00:00",
+                        "2026-11-26T10:45:00+00:00",
+                        "2026-11-26T11:10:00+00:00",
+                        "2026-11-26T11:12:00+00:00",
+                        "2026-11-26T11:15:00+00:00",
+                        "2026-11-26T11:20:00+00:00",
+                        "2026-11-26T11:22:00+00:00",
+                        "2026-11-26T11:25:00+00:00",
+                        "2026-11-26T11:28:00+00:00",
+                        "2026-11-26T11:30:00+00:00"
+                      ],
+                      "thunder": [],
+                      "fog": [
+                        "2026-11-26T09:54:00+00:00",
+                        "2026-11-26T09:55:00+00:00",
+                        "2026-11-26T09:59:00+00:00",
+                        "2026-11-26T10:10:00+00:00",
+                        "2026-11-26T10:15:00+00:00",
+                        "2026-11-26T10:20:00+00:00",
+                        "2026-11-26T10:25:00+00:00",
+                        "2026-11-26T10:30:00+00:00",
+                        "2026-11-26T10:35:00+00:00",
+                        "2026-11-26T10:40:00+00:00",
+                        "2026-11-26T10:45:00+00:00",
+                        "2026-11-26T11:10:00+00:00",
+                        "2026-11-26T11:12:00+00:00",
+                        "2026-11-26T11:15:00+00:00",
+                        "2026-11-26T11:20:00+00:00",
+                        "2026-11-26T11:22:00+00:00",
+                        "2026-11-26T11:25:00+00:00",
+                        "2026-11-26T11:28:00+00:00",
+                        "2026-11-26T11:30:00+00:00"
+                      ],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      50,
+                      55
+                    ],
+                    "forecastMidpointF": 52.5,
+                    "observedF": 48.9,
+                    "errorF": -3.6,
+                    "absoluteErrorF": 3.6,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      38,
+                      46
+                    ],
+                    "forecastMidpointF": 42,
+                    "observedF": 35.1,
+                    "errorF": -6.9,
+                    "absoluteErrorF": 6.9,
+                    "withinRange": false,
+                    "rangeWidthF": 8
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.975,
+                "observed": true,
+                "brierScore": 0.0006
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      6,
+                      14
+                    ],
+                    "gustRangeMph": [
+                      20,
+                      30
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.12,
+                    "minimumVisibilityRangeMiles": [
+                      1,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "partly-cloudy",
+                      "mostly-cloudy",
+                      "overcast"
+                    ]
+                  },
+                  "thunderProbability": 0.02,
+                  "hazards": [
+                    "heavy-rain"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.12,
+                    "wind": 0.08,
+                    "thunder": 0.02,
+                    "heavy-rain": 0.35,
+                    "heat": 0,
+                    "freeze": 0.01
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": [
+                      "afternoon"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-25T11:35:00Z",
+                      "end": "2026-11-25T13:00:00Z",
+                      "probability": 0.3,
+                      "toleranceHours": 1
+                    },
+                    {
+                      "event": "rain",
+                      "start": "2026-11-26T01:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.97,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.84,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-11-25T11:30:02Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 18.4,
+                  "maximumGustMph": 20.8,
+                  "maximumHourlyPrecipitationIn": 0.189,
+                  "minimumVisibilityMi": 2.5,
+                  "highF": 48.9,
+                  "lowF": 33.8,
+                  "rain": true,
+                  "thunder": false,
+                  "fog": true,
+                  "predominantSkyCondition": "overcast",
+                  "skyConditionCounts": {
+                    "clear": 8,
+                    "mostly-clear": 4,
+                    "partly-cloudy": 2,
+                    "mostly-cloudy": 14,
+                    "overcast": 108
+                  },
+                  "eventPeriods": {
+                    "rain": [
+                      "morning",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "morning",
+                      "night"
+                    ],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [
+                      "2026-11-25T11:35:00+00:00",
+                      "2026-11-25T12:15:00+00:00",
+                      "2026-11-25T13:30:00+00:00",
+                      "2026-11-25T13:35:00+00:00",
+                      "2026-11-25T13:40:00+00:00",
+                      "2026-11-26T05:45:00+00:00",
+                      "2026-11-26T05:50:00+00:00",
+                      "2026-11-26T05:54:00+00:00",
+                      "2026-11-26T05:55:00+00:00",
+                      "2026-11-26T06:10:00+00:00",
+                      "2026-11-26T06:15:00+00:00",
+                      "2026-11-26T06:30:00+00:00",
+                      "2026-11-26T06:54:00+00:00",
+                      "2026-11-26T06:55:00+00:00",
+                      "2026-11-26T07:25:00+00:00",
+                      "2026-11-26T07:30:00+00:00",
+                      "2026-11-26T07:40:00+00:00",
+                      "2026-11-26T07:45:00+00:00",
+                      "2026-11-26T07:47:00+00:00",
+                      "2026-11-26T07:50:00+00:00",
+                      "2026-11-26T07:54:00+00:00",
+                      "2026-11-26T07:55:00+00:00",
+                      "2026-11-26T08:00:00+00:00",
+                      "2026-11-26T08:05:00+00:00",
+                      "2026-11-26T08:40:00+00:00",
+                      "2026-11-26T08:45:00+00:00",
+                      "2026-11-26T09:00:00+00:00",
+                      "2026-11-26T09:05:00+00:00",
+                      "2026-11-26T09:10:00+00:00",
+                      "2026-11-26T09:15:00+00:00",
+                      "2026-11-26T09:20:00+00:00",
+                      "2026-11-26T09:25:00+00:00",
+                      "2026-11-26T09:30:00+00:00",
+                      "2026-11-26T09:35:00+00:00",
+                      "2026-11-26T09:54:00+00:00",
+                      "2026-11-26T09:55:00+00:00",
+                      "2026-11-26T09:59:00+00:00",
+                      "2026-11-26T10:10:00+00:00",
+                      "2026-11-26T10:15:00+00:00",
+                      "2026-11-26T10:20:00+00:00",
+                      "2026-11-26T10:25:00+00:00",
+                      "2026-11-26T10:30:00+00:00",
+                      "2026-11-26T10:35:00+00:00",
+                      "2026-11-26T10:40:00+00:00",
+                      "2026-11-26T10:45:00+00:00",
+                      "2026-11-26T11:10:00+00:00",
+                      "2026-11-26T11:12:00+00:00",
+                      "2026-11-26T11:15:00+00:00",
+                      "2026-11-26T11:20:00+00:00",
+                      "2026-11-26T11:22:00+00:00",
+                      "2026-11-26T11:25:00+00:00",
+                      "2026-11-26T11:28:00+00:00",
+                      "2026-11-26T11:30:00+00:00"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "2026-11-26T09:54:00+00:00",
+                      "2026-11-26T09:55:00+00:00",
+                      "2026-11-26T09:59:00+00:00",
+                      "2026-11-26T10:10:00+00:00",
+                      "2026-11-26T10:15:00+00:00",
+                      "2026-11-26T10:20:00+00:00",
+                      "2026-11-26T10:25:00+00:00",
+                      "2026-11-26T10:30:00+00:00",
+                      "2026-11-26T10:35:00+00:00",
+                      "2026-11-26T10:40:00+00:00",
+                      "2026-11-26T10:45:00+00:00",
+                      "2026-11-26T11:10:00+00:00",
+                      "2026-11-26T11:12:00+00:00",
+                      "2026-11-26T11:15:00+00:00",
+                      "2026-11-26T11:20:00+00:00",
+                      "2026-11-26T11:22:00+00:00",
+                      "2026-11-26T11:25:00+00:00",
+                      "2026-11-26T11:28:00+00:00",
+                      "2026-11-26T11:30:00+00:00"
+                    ],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.78,
+                    "maximumSustainedWindMph": 18.4,
+                    "maximumGustMph": 20.8
+                  },
+                  "visibilityFog": {
+                    "score": 0.6128,
+                    "forecastProbability": 0.12,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      1,
+                      10
+                    ],
+                    "observed": true,
+                    "minimumVisibilityMi": 2.5
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "partly-cloudy",
+                      "mostly-cloudy",
+                      "overcast"
+                    ],
+                    "observedCategory": "overcast"
+                  },
+                  "thunder": {
+                    "score": 0.9996,
+                    "forecastProbability": 0.02,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.8494,
+                    "forecast": [
+                      "heavy-rain"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.12,
+                      "wind": 0.08,
+                      "thunder": 0.02,
+                      "heavy-rain": 0.35,
+                      "heat": 0,
+                      "freeze": 0.01
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "fog"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": 0.7546,
+                    "events": [
+                      {
+                        "event": "rain",
+                        "forecastWindow": {
+                          "start": "2026-11-25T11:35:00Z",
+                          "end": "2026-11-25T13:00:00Z",
+                          "probability": 0.3,
+                          "toleranceHours": 1
+                        },
+                        "observedTimestamps": [
+                          "2026-11-25T11:35:00.000Z",
+                          "2026-11-25T12:15:00.000Z",
+                          "2026-11-25T13:30:00.000Z",
+                          "2026-11-25T13:35:00.000Z",
+                          "2026-11-25T13:40:00.000Z",
+                          "2026-11-26T05:45:00.000Z",
+                          "2026-11-26T05:50:00.000Z",
+                          "2026-11-26T05:54:00.000Z",
+                          "2026-11-26T05:55:00.000Z",
+                          "2026-11-26T06:10:00.000Z",
+                          "2026-11-26T06:15:00.000Z",
+                          "2026-11-26T06:30:00.000Z",
+                          "2026-11-26T06:54:00.000Z",
+                          "2026-11-26T06:55:00.000Z",
+                          "2026-11-26T07:25:00.000Z",
+                          "2026-11-26T07:30:00.000Z",
+                          "2026-11-26T07:40:00.000Z",
+                          "2026-11-26T07:45:00.000Z",
+                          "2026-11-26T07:47:00.000Z",
+                          "2026-11-26T07:50:00.000Z",
+                          "2026-11-26T07:54:00.000Z",
+                          "2026-11-26T07:55:00.000Z",
+                          "2026-11-26T08:00:00.000Z",
+                          "2026-11-26T08:05:00.000Z",
+                          "2026-11-26T08:40:00.000Z",
+                          "2026-11-26T08:45:00.000Z",
+                          "2026-11-26T09:00:00.000Z",
+                          "2026-11-26T09:05:00.000Z",
+                          "2026-11-26T09:10:00.000Z",
+                          "2026-11-26T09:15:00.000Z",
+                          "2026-11-26T09:20:00.000Z",
+                          "2026-11-26T09:25:00.000Z",
+                          "2026-11-26T09:30:00.000Z",
+                          "2026-11-26T09:35:00.000Z",
+                          "2026-11-26T09:54:00.000Z",
+                          "2026-11-26T09:55:00.000Z",
+                          "2026-11-26T09:59:00.000Z",
+                          "2026-11-26T10:10:00.000Z",
+                          "2026-11-26T10:15:00.000Z",
+                          "2026-11-26T10:20:00.000Z",
+                          "2026-11-26T10:25:00.000Z",
+                          "2026-11-26T10:30:00.000Z",
+                          "2026-11-26T10:35:00.000Z",
+                          "2026-11-26T10:40:00.000Z",
+                          "2026-11-26T10:45:00.000Z",
+                          "2026-11-26T11:10:00.000Z",
+                          "2026-11-26T11:12:00.000Z",
+                          "2026-11-26T11:15:00.000Z",
+                          "2026-11-26T11:20:00.000Z",
+                          "2026-11-26T11:22:00.000Z",
+                          "2026-11-26T11:25:00.000Z",
+                          "2026-11-26T11:28:00.000Z",
+                          "2026-11-26T11:30:00.000Z"
+                        ],
+                        "score": 0.51
+                      },
+                      {
+                        "event": "rain",
+                        "forecastWindow": {
+                          "start": "2026-11-26T01:00:00Z",
+                          "end": "2026-11-26T11:00:00Z",
+                          "probability": 0.97,
+                          "toleranceHours": 4
+                        },
+                        "observedTimestamps": [
+                          "2026-11-25T11:35:00.000Z",
+                          "2026-11-25T12:15:00.000Z",
+                          "2026-11-25T13:30:00.000Z",
+                          "2026-11-25T13:35:00.000Z",
+                          "2026-11-25T13:40:00.000Z",
+                          "2026-11-26T05:45:00.000Z",
+                          "2026-11-26T05:50:00.000Z",
+                          "2026-11-26T05:54:00.000Z",
+                          "2026-11-26T05:55:00.000Z",
+                          "2026-11-26T06:10:00.000Z",
+                          "2026-11-26T06:15:00.000Z",
+                          "2026-11-26T06:30:00.000Z",
+                          "2026-11-26T06:54:00.000Z",
+                          "2026-11-26T06:55:00.000Z",
+                          "2026-11-26T07:25:00.000Z",
+                          "2026-11-26T07:30:00.000Z",
+                          "2026-11-26T07:40:00.000Z",
+                          "2026-11-26T07:45:00.000Z",
+                          "2026-11-26T07:47:00.000Z",
+                          "2026-11-26T07:50:00.000Z",
+                          "2026-11-26T07:54:00.000Z",
+                          "2026-11-26T07:55:00.000Z",
+                          "2026-11-26T08:00:00.000Z",
+                          "2026-11-26T08:05:00.000Z",
+                          "2026-11-26T08:40:00.000Z",
+                          "2026-11-26T08:45:00.000Z",
+                          "2026-11-26T09:00:00.000Z",
+                          "2026-11-26T09:05:00.000Z",
+                          "2026-11-26T09:10:00.000Z",
+                          "2026-11-26T09:15:00.000Z",
+                          "2026-11-26T09:20:00.000Z",
+                          "2026-11-26T09:25:00.000Z",
+                          "2026-11-26T09:30:00.000Z",
+                          "2026-11-26T09:35:00.000Z",
+                          "2026-11-26T09:54:00.000Z",
+                          "2026-11-26T09:55:00.000Z",
+                          "2026-11-26T09:59:00.000Z",
+                          "2026-11-26T10:10:00.000Z",
+                          "2026-11-26T10:15:00.000Z",
+                          "2026-11-26T10:20:00.000Z",
+                          "2026-11-26T10:25:00.000Z",
+                          "2026-11-26T10:30:00.000Z",
+                          "2026-11-26T10:35:00.000Z",
+                          "2026-11-26T10:40:00.000Z",
+                          "2026-11-26T10:45:00.000Z",
+                          "2026-11-26T11:10:00.000Z",
+                          "2026-11-26T11:12:00.000Z",
+                          "2026-11-26T11:15:00.000Z",
+                          "2026-11-26T11:20:00.000Z",
+                          "2026-11-26T11:22:00.000Z",
+                          "2026-11-26T11:25:00.000Z",
+                          "2026-11-26T11:28:00.000Z",
+                          "2026-11-26T11:30:00.000Z"
+                        ],
+                        "score": 0.9991
+                      }
+                    ],
+                    "method": "timestamped-windows"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "stratiform-precipitation"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-11-25T11:30:02Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9405,
+                    "forecastConfidence": 0.84,
+                    "realizedAccuracy": 0.5962
+                  }
+                }
+              }
+            },
+            "upstate": {
+              "forecastDay": {
+                "date": "2026-11-25",
+                "highF": "46–51",
+                "lowF": "40–50",
+                "precipitation": "65–75% during the day and 90–100% overnight.",
+                "hazard": "Strong gusts can move unsecured objects, break small limbs and cause isolated outages. Expect wet roads and occasional ponding in heavier rain.",
+                "forecast": "A few light showers are possible this morning. Rain fills in between about 11 AM and 3 PM and becomes steadier by evening as moist air rises over the cool wedge. Northeast wind 12–22 mph with gusts of 30–45 mph. Patchy fog and low visibility are possible late and overnight, especially in heavier showers. Most likely high 49°F, following-night low 45°F."
+              },
+              "weatherRegime": "cold-air-damming",
+              "stationScores": {
+                "KCEU": {
+                  "observed": {
+                    "observationCount": 160,
+                    "temperatureObservationCount": 160,
+                    "firstObservedAt": "2026-11-25T11:40:00+00:00",
+                    "lastObservedAt": "2026-11-26T11:30:00+00:00",
+                    "highF": 48.9,
+                    "lowF": 44.6,
+                    "maximumSustainedWindMph": 17.3,
+                    "maximumGustMph": 33.3,
+                    "maximumHourlyPrecipitationIn": 0.059,
+                    "minimumVisibilityMi": 2.5,
+                    "rainReports": 105,
+                    "thunderReports": 0,
+                    "fogReports": 66,
+                    "skyConditionCounts": {
+                      "clear": 0,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 0,
+                      "overcast": 48
+                    },
+                    "predominantSkyCondition": "overcast",
+                    "eventPeriods": {
+                      "rain": [
+                        "morning",
+                        "afternoon",
+                        "evening",
+                        "night"
+                      ],
+                      "thunder": [],
+                      "fog": [
+                        "morning",
+                        "afternoon",
+                        "evening",
+                        "night"
+                      ],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [
+                        "2026-11-25T20:25:00+00:00",
+                        "2026-11-25T20:30:00+00:00",
+                        "2026-11-25T20:35:00+00:00",
+                        "2026-11-25T20:54:00+00:00",
+                        "2026-11-25T20:55:00+00:00",
+                        "2026-11-25T21:00:00+00:00",
+                        "2026-11-25T21:05:00+00:00",
+                        "2026-11-25T21:10:00+00:00",
+                        "2026-11-25T21:15:00+00:00",
+                        "2026-11-25T21:20:00+00:00",
+                        "2026-11-25T21:25:00+00:00",
+                        "2026-11-25T21:30:00+00:00",
+                        "2026-11-25T21:45:00+00:00",
+                        "2026-11-25T21:50:00+00:00",
+                        "2026-11-25T21:54:00+00:00",
+                        "2026-11-25T22:00:00+00:00",
+                        "2026-11-25T22:05:00+00:00",
+                        "2026-11-25T22:23:00+00:00",
+                        "2026-11-25T22:25:00+00:00",
+                        "2026-11-25T22:54:00+00:00",
+                        "2026-11-25T23:00:00+00:00",
+                        "2026-11-25T23:05:00+00:00",
+                        "2026-11-25T23:10:00+00:00",
+                        "2026-11-25T23:15:00+00:00",
+                        "2026-11-25T23:20:00+00:00",
+                        "2026-11-25T23:31:00+00:00",
+                        "2026-11-25T23:35:00+00:00",
+                        "2026-11-25T23:54:00+00:00",
+                        "2026-11-26T00:05:00+00:00",
+                        "2026-11-26T00:15:00+00:00",
+                        "2026-11-26T00:17:00+00:00",
+                        "2026-11-26T00:21:00+00:00",
+                        "2026-11-26T00:25:00+00:00",
+                        "2026-11-26T00:28:00+00:00",
+                        "2026-11-26T00:39:00+00:00",
+                        "2026-11-26T01:35:00+00:00",
+                        "2026-11-26T01:40:00+00:00",
+                        "2026-11-26T01:45:00+00:00",
+                        "2026-11-26T01:50:00+00:00",
+                        "2026-11-26T01:54:00+00:00",
+                        "2026-11-26T01:55:00+00:00",
+                        "2026-11-26T02:00:00+00:00",
+                        "2026-11-26T02:05:00+00:00",
+                        "2026-11-26T02:10:00+00:00",
+                        "2026-11-26T02:25:00+00:00",
+                        "2026-11-26T02:30:00+00:00",
+                        "2026-11-26T03:00:00+00:00",
+                        "2026-11-26T03:05:00+00:00",
+                        "2026-11-26T03:20:00+00:00",
+                        "2026-11-26T03:35:00+00:00",
+                        "2026-11-26T03:54:00+00:00",
+                        "2026-11-26T03:55:00+00:00",
+                        "2026-11-26T04:00:00+00:00",
+                        "2026-11-26T04:05:00+00:00",
+                        "2026-11-26T04:08:00+00:00",
+                        "2026-11-26T04:20:00+00:00",
+                        "2026-11-26T04:25:00+00:00",
+                        "2026-11-26T04:30:00+00:00",
+                        "2026-11-26T04:45:00+00:00",
+                        "2026-11-26T04:50:00+00:00",
+                        "2026-11-26T04:54:00+00:00",
+                        "2026-11-26T04:55:00+00:00",
+                        "2026-11-26T05:00:00+00:00",
+                        "2026-11-26T05:02:00+00:00",
+                        "2026-11-26T05:05:00+00:00",
+                        "2026-11-26T05:10:00+00:00",
+                        "2026-11-26T05:15:00+00:00",
+                        "2026-11-26T05:21:00+00:00",
+                        "2026-11-26T05:28:00+00:00",
+                        "2026-11-26T05:50:00+00:00",
+                        "2026-11-26T06:10:00+00:00",
+                        "2026-11-26T06:15:00+00:00",
+                        "2026-11-26T06:54:00+00:00",
+                        "2026-11-26T06:55:00+00:00",
+                        "2026-11-26T07:20:00+00:00",
+                        "2026-11-26T07:30:00+00:00",
+                        "2026-11-26T07:40:00+00:00",
+                        "2026-11-26T07:45:00+00:00",
+                        "2026-11-26T07:50:00+00:00",
+                        "2026-11-26T07:54:00+00:00",
+                        "2026-11-26T07:55:00+00:00",
+                        "2026-11-26T08:00:00+00:00",
+                        "2026-11-26T08:05:00+00:00",
+                        "2026-11-26T08:35:00+00:00",
+                        "2026-11-26T08:40:00+00:00",
+                        "2026-11-26T08:45:00+00:00",
+                        "2026-11-26T09:10:00+00:00",
+                        "2026-11-26T09:15:00+00:00",
+                        "2026-11-26T09:25:00+00:00",
+                        "2026-11-26T09:30:00+00:00",
+                        "2026-11-26T09:35:00+00:00",
+                        "2026-11-26T09:44:00+00:00",
+                        "2026-11-26T09:55:00+00:00",
+                        "2026-11-26T10:10:00+00:00",
+                        "2026-11-26T10:15:00+00:00",
+                        "2026-11-26T10:25:00+00:00",
+                        "2026-11-26T10:30:00+00:00",
+                        "2026-11-26T10:35:00+00:00",
+                        "2026-11-26T10:40:00+00:00",
+                        "2026-11-26T10:45:00+00:00",
+                        "2026-11-26T10:55:00+00:00",
+                        "2026-11-26T11:18:00+00:00",
+                        "2026-11-26T11:20:00+00:00",
+                        "2026-11-26T11:25:00+00:00",
+                        "2026-11-26T11:30:00+00:00"
+                      ],
+                      "thunder": [],
+                      "fog": [
+                        "2026-11-25T21:45:00+00:00",
+                        "2026-11-25T23:05:00+00:00",
+                        "2026-11-25T23:10:00+00:00",
+                        "2026-11-25T23:15:00+00:00",
+                        "2026-11-25T23:20:00+00:00",
+                        "2026-11-25T23:31:00+00:00",
+                        "2026-11-25T23:35:00+00:00",
+                        "2026-11-25T23:54:00+00:00",
+                        "2026-11-26T00:05:00+00:00",
+                        "2026-11-26T01:54:00+00:00",
+                        "2026-11-26T01:55:00+00:00",
+                        "2026-11-26T02:00:00+00:00",
+                        "2026-11-26T02:05:00+00:00",
+                        "2026-11-26T02:10:00+00:00",
+                        "2026-11-26T03:55:00+00:00",
+                        "2026-11-26T04:00:00+00:00",
+                        "2026-11-26T04:05:00+00:00",
+                        "2026-11-26T04:20:00+00:00",
+                        "2026-11-26T04:25:00+00:00",
+                        "2026-11-26T04:30:00+00:00",
+                        "2026-11-26T04:45:00+00:00",
+                        "2026-11-26T04:50:00+00:00",
+                        "2026-11-26T04:55:00+00:00",
+                        "2026-11-26T05:00:00+00:00",
+                        "2026-11-26T05:02:00+00:00",
+                        "2026-11-26T05:05:00+00:00",
+                        "2026-11-26T05:10:00+00:00",
+                        "2026-11-26T05:15:00+00:00",
+                        "2026-11-26T05:21:00+00:00",
+                        "2026-11-26T05:28:00+00:00",
+                        "2026-11-26T05:50:00+00:00",
+                        "2026-11-26T06:10:00+00:00",
+                        "2026-11-26T06:15:00+00:00",
+                        "2026-11-26T06:30:00+00:00",
+                        "2026-11-26T06:54:00+00:00",
+                        "2026-11-26T06:55:00+00:00",
+                        "2026-11-26T07:20:00+00:00",
+                        "2026-11-26T07:25:00+00:00",
+                        "2026-11-26T07:30:00+00:00",
+                        "2026-11-26T07:40:00+00:00",
+                        "2026-11-26T07:45:00+00:00",
+                        "2026-11-26T07:50:00+00:00",
+                        "2026-11-26T07:54:00+00:00",
+                        "2026-11-26T07:55:00+00:00",
+                        "2026-11-26T08:00:00+00:00",
+                        "2026-11-26T08:40:00+00:00",
+                        "2026-11-26T08:45:00+00:00",
+                        "2026-11-26T09:10:00+00:00",
+                        "2026-11-26T09:15:00+00:00",
+                        "2026-11-26T09:25:00+00:00",
+                        "2026-11-26T09:30:00+00:00",
+                        "2026-11-26T09:35:00+00:00",
+                        "2026-11-26T09:44:00+00:00",
+                        "2026-11-26T09:55:00+00:00",
+                        "2026-11-26T10:10:00+00:00",
+                        "2026-11-26T10:15:00+00:00",
+                        "2026-11-26T10:25:00+00:00",
+                        "2026-11-26T10:30:00+00:00",
+                        "2026-11-26T10:35:00+00:00",
+                        "2026-11-26T10:40:00+00:00",
+                        "2026-11-26T10:45:00+00:00",
+                        "2026-11-26T10:55:00+00:00",
+                        "2026-11-26T11:18:00+00:00",
+                        "2026-11-26T11:20:00+00:00",
+                        "2026-11-26T11:25:00+00:00",
+                        "2026-11-26T11:30:00+00:00"
+                      ],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      46,
+                      51
+                    ],
+                    "forecastMidpointF": 48.5,
+                    "observedF": 48.9,
+                    "errorF": 0.4,
+                    "absoluteErrorF": 0.4,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      40,
+                      50
+                    ],
+                    "forecastMidpointF": 45,
+                    "observedF": 44.6,
+                    "errorF": -0.4,
+                    "absoluteErrorF": 0.4,
+                    "withinRange": true,
+                    "rangeWidthF": 10
+                  }
+                },
+                "KLQK": {
+                  "observed": {
+                    "observationCount": 65,
+                    "temperatureObservationCount": 65,
+                    "firstObservedAt": "2026-11-25T11:35:00+00:00",
+                    "lastObservedAt": "2026-11-26T11:15:00+00:00",
+                    "highF": 48.6,
+                    "lowF": 44.4,
+                    "maximumSustainedWindMph": 16.1,
+                    "maximumGustMph": 27.7,
+                    "maximumHourlyPrecipitationIn": 0.039,
+                    "minimumVisibilityMi": 2.5,
+                    "rainReports": 32,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 0,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 0,
+                      "overcast": 19
+                    },
+                    "predominantSkyCondition": "overcast",
+                    "eventPeriods": {
+                      "rain": [
+                        "morning",
+                        "afternoon",
+                        "evening",
+                        "night"
+                      ],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [
+                        "2026-11-25T20:15:00+00:00",
+                        "2026-11-25T20:35:00+00:00",
+                        "2026-11-25T21:15:00+00:00",
+                        "2026-11-25T21:35:00+00:00",
+                        "2026-11-25T21:55:00+00:00",
+                        "2026-11-25T22:15:00+00:00",
+                        "2026-11-25T22:35:00+00:00",
+                        "2026-11-25T22:55:00+00:00",
+                        "2026-11-25T23:15:00+00:00",
+                        "2026-11-25T23:35:00+00:00",
+                        "2026-11-25T23:55:00+00:00",
+                        "2026-11-26T00:15:00+00:00",
+                        "2026-11-26T01:15:00+00:00",
+                        "2026-11-26T01:55:00+00:00",
+                        "2026-11-26T02:15:00+00:00",
+                        "2026-11-26T02:55:00+00:00",
+                        "2026-11-26T03:55:00+00:00",
+                        "2026-11-26T04:15:00+00:00",
+                        "2026-11-26T04:35:00+00:00",
+                        "2026-11-26T04:55:00+00:00",
+                        "2026-11-26T05:15:00+00:00",
+                        "2026-11-26T05:35:00+00:00",
+                        "2026-11-26T06:55:00+00:00",
+                        "2026-11-26T07:15:00+00:00",
+                        "2026-11-26T07:35:00+00:00",
+                        "2026-11-26T07:55:00+00:00",
+                        "2026-11-26T08:35:00+00:00",
+                        "2026-11-26T09:15:00+00:00",
+                        "2026-11-26T09:55:00+00:00",
+                        "2026-11-26T10:15:00+00:00",
+                        "2026-11-26T10:35:00+00:00",
+                        "2026-11-26T11:15:00+00:00"
+                      ],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      46,
+                      51
+                    ],
+                    "forecastMidpointF": 48.5,
+                    "observedF": 48.6,
+                    "errorF": 0.1,
+                    "absoluteErrorF": 0.1,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      40,
+                      50
+                    ],
+                    "forecastMidpointF": 45,
+                    "observedF": 44.4,
+                    "errorF": -0.6,
+                    "absoluteErrorF": 0.6,
+                    "withinRange": true,
+                    "rangeWidthF": 10
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.95,
+                "observed": true,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      12,
+                      22
+                    ],
+                    "gustRangeMph": [
+                      30,
+                      45
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.33,
+                    "minimumVisibilityRangeMiles": [
+                      0.5,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "overcast"
+                    ]
+                  },
+                  "thunderProbability": 0.04,
+                  "hazards": [
+                    "wind",
+                    "heavy-rain",
+                    "fog"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.33,
+                    "wind": 0.84,
+                    "thunder": 0.04,
+                    "heavy-rain": 0.45,
+                    "heat": 0,
+                    "freeze": 0
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "wind": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ]
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-11-25T16:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.94,
+                      "toleranceHours": 4
+                    },
+                    {
+                      "event": "wind",
+                      "start": "2026-11-25T17:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.84,
+                      "toleranceHours": 3
+                    },
+                    {
+                      "event": "fog",
+                      "start": "2026-11-25T20:00:00Z",
+                      "end": "2026-11-26T11:00:00Z",
+                      "probability": 0.33,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.84,
+                  "officialAlerts": {
+                    "status": "active",
+                    "checkedAt": "2026-11-25T11:30:03Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": [
+                      "urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+                    ],
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 17.3,
+                  "maximumGustMph": 33.3,
+                  "maximumHourlyPrecipitationIn": 0.059,
+                  "minimumVisibilityMi": 2.5,
+                  "highF": 48.9,
+                  "lowF": 44.4,
+                  "rain": true,
+                  "thunder": false,
+                  "fog": true,
+                  "predominantSkyCondition": "overcast",
+                  "skyConditionCounts": {
+                    "clear": 0,
+                    "mostly-clear": 0,
+                    "partly-cloudy": 0,
+                    "mostly-cloudy": 0,
+                    "overcast": 67
+                  },
+                  "eventPeriods": {
+                    "rain": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "morning",
+                      "afternoon",
+                      "evening",
+                      "night"
+                    ],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [
+                      "2026-11-25T20:15:00+00:00",
+                      "2026-11-25T20:25:00+00:00",
+                      "2026-11-25T20:30:00+00:00",
+                      "2026-11-25T20:35:00+00:00",
+                      "2026-11-25T20:54:00+00:00",
+                      "2026-11-25T20:55:00+00:00",
+                      "2026-11-25T21:00:00+00:00",
+                      "2026-11-25T21:05:00+00:00",
+                      "2026-11-25T21:10:00+00:00",
+                      "2026-11-25T21:15:00+00:00",
+                      "2026-11-25T21:20:00+00:00",
+                      "2026-11-25T21:25:00+00:00",
+                      "2026-11-25T21:30:00+00:00",
+                      "2026-11-25T21:35:00+00:00",
+                      "2026-11-25T21:45:00+00:00",
+                      "2026-11-25T21:50:00+00:00",
+                      "2026-11-25T21:54:00+00:00",
+                      "2026-11-25T21:55:00+00:00",
+                      "2026-11-25T22:00:00+00:00",
+                      "2026-11-25T22:05:00+00:00",
+                      "2026-11-25T22:15:00+00:00",
+                      "2026-11-25T22:23:00+00:00",
+                      "2026-11-25T22:25:00+00:00",
+                      "2026-11-25T22:35:00+00:00",
+                      "2026-11-25T22:54:00+00:00",
+                      "2026-11-25T22:55:00+00:00",
+                      "2026-11-25T23:00:00+00:00",
+                      "2026-11-25T23:05:00+00:00",
+                      "2026-11-25T23:10:00+00:00",
+                      "2026-11-25T23:15:00+00:00",
+                      "2026-11-25T23:20:00+00:00",
+                      "2026-11-25T23:31:00+00:00",
+                      "2026-11-25T23:35:00+00:00",
+                      "2026-11-25T23:54:00+00:00",
+                      "2026-11-25T23:55:00+00:00",
+                      "2026-11-26T00:05:00+00:00",
+                      "2026-11-26T00:15:00+00:00",
+                      "2026-11-26T00:17:00+00:00",
+                      "2026-11-26T00:21:00+00:00",
+                      "2026-11-26T00:25:00+00:00",
+                      "2026-11-26T00:28:00+00:00",
+                      "2026-11-26T00:39:00+00:00",
+                      "2026-11-26T01:15:00+00:00",
+                      "2026-11-26T01:35:00+00:00",
+                      "2026-11-26T01:40:00+00:00",
+                      "2026-11-26T01:45:00+00:00",
+                      "2026-11-26T01:50:00+00:00",
+                      "2026-11-26T01:54:00+00:00",
+                      "2026-11-26T01:55:00+00:00",
+                      "2026-11-26T02:00:00+00:00",
+                      "2026-11-26T02:05:00+00:00",
+                      "2026-11-26T02:10:00+00:00",
+                      "2026-11-26T02:15:00+00:00",
+                      "2026-11-26T02:25:00+00:00",
+                      "2026-11-26T02:30:00+00:00",
+                      "2026-11-26T02:55:00+00:00",
+                      "2026-11-26T03:00:00+00:00",
+                      "2026-11-26T03:05:00+00:00",
+                      "2026-11-26T03:20:00+00:00",
+                      "2026-11-26T03:35:00+00:00",
+                      "2026-11-26T03:54:00+00:00",
+                      "2026-11-26T03:55:00+00:00",
+                      "2026-11-26T04:00:00+00:00",
+                      "2026-11-26T04:05:00+00:00",
+                      "2026-11-26T04:08:00+00:00",
+                      "2026-11-26T04:15:00+00:00",
+                      "2026-11-26T04:20:00+00:00",
+                      "2026-11-26T04:25:00+00:00",
+                      "2026-11-26T04:30:00+00:00",
+                      "2026-11-26T04:35:00+00:00",
+                      "2026-11-26T04:45:00+00:00",
+                      "2026-11-26T04:50:00+00:00",
+                      "2026-11-26T04:54:00+00:00",
+                      "2026-11-26T04:55:00+00:00",
+                      "2026-11-26T05:00:00+00:00",
+                      "2026-11-26T05:02:00+00:00",
+                      "2026-11-26T05:05:00+00:00",
+                      "2026-11-26T05:10:00+00:00",
+                      "2026-11-26T05:15:00+00:00",
+                      "2026-11-26T05:21:00+00:00",
+                      "2026-11-26T05:28:00+00:00",
+                      "2026-11-26T05:35:00+00:00",
+                      "2026-11-26T05:50:00+00:00",
+                      "2026-11-26T06:10:00+00:00",
+                      "2026-11-26T06:15:00+00:00",
+                      "2026-11-26T06:54:00+00:00",
+                      "2026-11-26T06:55:00+00:00",
+                      "2026-11-26T07:15:00+00:00",
+                      "2026-11-26T07:20:00+00:00",
+                      "2026-11-26T07:30:00+00:00",
+                      "2026-11-26T07:35:00+00:00",
+                      "2026-11-26T07:40:00+00:00",
+                      "2026-11-26T07:45:00+00:00",
+                      "2026-11-26T07:50:00+00:00",
+                      "2026-11-26T07:54:00+00:00",
+                      "2026-11-26T07:55:00+00:00",
+                      "2026-11-26T08:00:00+00:00",
+                      "2026-11-26T08:05:00+00:00",
+                      "2026-11-26T08:35:00+00:00",
+                      "2026-11-26T08:40:00+00:00",
+                      "2026-11-26T08:45:00+00:00",
+                      "2026-11-26T09:10:00+00:00",
+                      "2026-11-26T09:15:00+00:00",
+                      "2026-11-26T09:25:00+00:00",
+                      "2026-11-26T09:30:00+00:00",
+                      "2026-11-26T09:35:00+00:00",
+                      "2026-11-26T09:44:00+00:00",
+                      "2026-11-26T09:55:00+00:00",
+                      "2026-11-26T10:10:00+00:00",
+                      "2026-11-26T10:15:00+00:00",
+                      "2026-11-26T10:25:00+00:00",
+                      "2026-11-26T10:30:00+00:00",
+                      "2026-11-26T10:35:00+00:00",
+                      "2026-11-26T10:40:00+00:00",
+                      "2026-11-26T10:45:00+00:00",
+                      "2026-11-26T10:55:00+00:00",
+                      "2026-11-26T11:15:00+00:00",
+                      "2026-11-26T11:18:00+00:00",
+                      "2026-11-26T11:20:00+00:00",
+                      "2026-11-26T11:25:00+00:00",
+                      "2026-11-26T11:30:00+00:00"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "2026-11-25T21:45:00+00:00",
+                      "2026-11-25T23:05:00+00:00",
+                      "2026-11-25T23:10:00+00:00",
+                      "2026-11-25T23:15:00+00:00",
+                      "2026-11-25T23:20:00+00:00",
+                      "2026-11-25T23:31:00+00:00",
+                      "2026-11-25T23:35:00+00:00",
+                      "2026-11-25T23:54:00+00:00",
+                      "2026-11-26T00:05:00+00:00",
+                      "2026-11-26T01:54:00+00:00",
+                      "2026-11-26T01:55:00+00:00",
+                      "2026-11-26T02:00:00+00:00",
+                      "2026-11-26T02:05:00+00:00",
+                      "2026-11-26T02:10:00+00:00",
+                      "2026-11-26T03:55:00+00:00",
+                      "2026-11-26T04:00:00+00:00",
+                      "2026-11-26T04:05:00+00:00",
+                      "2026-11-26T04:20:00+00:00",
+                      "2026-11-26T04:25:00+00:00",
+                      "2026-11-26T04:30:00+00:00",
+                      "2026-11-26T04:45:00+00:00",
+                      "2026-11-26T04:50:00+00:00",
+                      "2026-11-26T04:55:00+00:00",
+                      "2026-11-26T05:00:00+00:00",
+                      "2026-11-26T05:02:00+00:00",
+                      "2026-11-26T05:05:00+00:00",
+                      "2026-11-26T05:10:00+00:00",
+                      "2026-11-26T05:15:00+00:00",
+                      "2026-11-26T05:21:00+00:00",
+                      "2026-11-26T05:28:00+00:00",
+                      "2026-11-26T05:50:00+00:00",
+                      "2026-11-26T06:10:00+00:00",
+                      "2026-11-26T06:15:00+00:00",
+                      "2026-11-26T06:30:00+00:00",
+                      "2026-11-26T06:54:00+00:00",
+                      "2026-11-26T06:55:00+00:00",
+                      "2026-11-26T07:20:00+00:00",
+                      "2026-11-26T07:25:00+00:00",
+                      "2026-11-26T07:30:00+00:00",
+                      "2026-11-26T07:40:00+00:00",
+                      "2026-11-26T07:45:00+00:00",
+                      "2026-11-26T07:50:00+00:00",
+                      "2026-11-26T07:54:00+00:00",
+                      "2026-11-26T07:55:00+00:00",
+                      "2026-11-26T08:00:00+00:00",
+                      "2026-11-26T08:40:00+00:00",
+                      "2026-11-26T08:45:00+00:00",
+                      "2026-11-26T09:10:00+00:00",
+                      "2026-11-26T09:15:00+00:00",
+                      "2026-11-26T09:25:00+00:00",
+                      "2026-11-26T09:30:00+00:00",
+                      "2026-11-26T09:35:00+00:00",
+                      "2026-11-26T09:44:00+00:00",
+                      "2026-11-26T09:55:00+00:00",
+                      "2026-11-26T10:10:00+00:00",
+                      "2026-11-26T10:15:00+00:00",
+                      "2026-11-26T10:25:00+00:00",
+                      "2026-11-26T10:30:00+00:00",
+                      "2026-11-26T10:35:00+00:00",
+                      "2026-11-26T10:40:00+00:00",
+                      "2026-11-26T10:45:00+00:00",
+                      "2026-11-26T10:55:00+00:00",
+                      "2026-11-26T11:18:00+00:00",
+                      "2026-11-26T11:20:00+00:00",
+                      "2026-11-26T11:25:00+00:00",
+                      "2026-11-26T11:30:00+00:00"
+                    ],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 1,
+                    "maximumSustainedWindMph": 17.3,
+                    "maximumGustMph": 33.3
+                  },
+                  "visibilityFog": {
+                    "score": 0.7756,
+                    "forecastProbability": 0.33,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      0.5,
+                      10
+                    ],
+                    "observed": true,
+                    "minimumVisibilityMi": 2.5
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "overcast"
+                    ],
+                    "observedCategory": "overcast"
+                  },
+                  "thunder": {
+                    "score": 0.9984,
+                    "forecastProbability": 0.04,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.7736,
+                    "forecast": [
+                      "wind",
+                      "heavy-rain",
+                      "fog"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.33,
+                      "wind": 0.84,
+                      "thunder": 0.04,
+                      "heavy-rain": 0.45,
+                      "heat": 0,
+                      "freeze": 0
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "fog"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": 0.614,
+                    "events": [
+                      {
+                        "event": "rain",
+                        "forecastWindow": {
+                          "start": "2026-11-25T16:00:00Z",
+                          "end": "2026-11-26T11:00:00Z",
+                          "probability": 0.94,
+                          "toleranceHours": 4
+                        },
+                        "observedTimestamps": [
+                          "2026-11-25T20:15:00.000Z",
+                          "2026-11-25T20:25:00.000Z",
+                          "2026-11-25T20:30:00.000Z",
+                          "2026-11-25T20:35:00.000Z",
+                          "2026-11-25T20:54:00.000Z",
+                          "2026-11-25T20:55:00.000Z",
+                          "2026-11-25T21:00:00.000Z",
+                          "2026-11-25T21:05:00.000Z",
+                          "2026-11-25T21:10:00.000Z",
+                          "2026-11-25T21:15:00.000Z",
+                          "2026-11-25T21:20:00.000Z",
+                          "2026-11-25T21:25:00.000Z",
+                          "2026-11-25T21:30:00.000Z",
+                          "2026-11-25T21:35:00.000Z",
+                          "2026-11-25T21:45:00.000Z",
+                          "2026-11-25T21:50:00.000Z",
+                          "2026-11-25T21:54:00.000Z",
+                          "2026-11-25T21:55:00.000Z",
+                          "2026-11-25T22:00:00.000Z",
+                          "2026-11-25T22:05:00.000Z",
+                          "2026-11-25T22:15:00.000Z",
+                          "2026-11-25T22:23:00.000Z",
+                          "2026-11-25T22:25:00.000Z",
+                          "2026-11-25T22:35:00.000Z",
+                          "2026-11-25T22:54:00.000Z",
+                          "2026-11-25T22:55:00.000Z",
+                          "2026-11-25T23:00:00.000Z",
+                          "2026-11-25T23:05:00.000Z",
+                          "2026-11-25T23:10:00.000Z",
+                          "2026-11-25T23:15:00.000Z",
+                          "2026-11-25T23:20:00.000Z",
+                          "2026-11-25T23:31:00.000Z",
+                          "2026-11-25T23:35:00.000Z",
+                          "2026-11-25T23:54:00.000Z",
+                          "2026-11-25T23:55:00.000Z",
+                          "2026-11-26T00:05:00.000Z",
+                          "2026-11-26T00:15:00.000Z",
+                          "2026-11-26T00:17:00.000Z",
+                          "2026-11-26T00:21:00.000Z",
+                          "2026-11-26T00:25:00.000Z",
+                          "2026-11-26T00:28:00.000Z",
+                          "2026-11-26T00:39:00.000Z",
+                          "2026-11-26T01:15:00.000Z",
+                          "2026-11-26T01:35:00.000Z",
+                          "2026-11-26T01:40:00.000Z",
+                          "2026-11-26T01:45:00.000Z",
+                          "2026-11-26T01:50:00.000Z",
+                          "2026-11-26T01:54:00.000Z",
+                          "2026-11-26T01:55:00.000Z",
+                          "2026-11-26T02:00:00.000Z",
+                          "2026-11-26T02:05:00.000Z",
+                          "2026-11-26T02:10:00.000Z",
+                          "2026-11-26T02:15:00.000Z",
+                          "2026-11-26T02:25:00.000Z",
+                          "2026-11-26T02:30:00.000Z",
+                          "2026-11-26T02:55:00.000Z",
+                          "2026-11-26T03:00:00.000Z",
+                          "2026-11-26T03:05:00.000Z",
+                          "2026-11-26T03:20:00.000Z",
+                          "2026-11-26T03:35:00.000Z",
+                          "2026-11-26T03:54:00.000Z",
+                          "2026-11-26T03:55:00.000Z",
+                          "2026-11-26T04:00:00.000Z",
+                          "2026-11-26T04:05:00.000Z",
+                          "2026-11-26T04:08:00.000Z",
+                          "2026-11-26T04:15:00.000Z",
+                          "2026-11-26T04:20:00.000Z",
+                          "2026-11-26T04:25:00.000Z",
+                          "2026-11-26T04:30:00.000Z",
+                          "2026-11-26T04:35:00.000Z",
+                          "2026-11-26T04:45:00.000Z",
+                          "2026-11-26T04:50:00.000Z",
+                          "2026-11-26T04:54:00.000Z",
+                          "2026-11-26T04:55:00.000Z",
+                          "2026-11-26T05:00:00.000Z",
+                          "2026-11-26T05:02:00.000Z",
+                          "2026-11-26T05:05:00.000Z",
+                          "2026-11-26T05:10:00.000Z",
+                          "2026-11-26T05:15:00.000Z",
+                          "2026-11-26T05:21:00.000Z",
+                          "2026-11-26T05:28:00.000Z",
+                          "2026-11-26T05:35:00.000Z",
+                          "2026-11-26T05:50:00.000Z",
+                          "2026-11-26T06:10:00.000Z",
+                          "2026-11-26T06:15:00.000Z",
+                          "2026-11-26T06:54:00.000Z",
+                          "2026-11-26T06:55:00.000Z",
+                          "2026-11-26T07:15:00.000Z",
+                          "2026-11-26T07:20:00.000Z",
+                          "2026-11-26T07:30:00.000Z",
+                          "2026-11-26T07:35:00.000Z",
+                          "2026-11-26T07:40:00.000Z",
+                          "2026-11-26T07:45:00.000Z",
+                          "2026-11-26T07:50:00.000Z",
+                          "2026-11-26T07:54:00.000Z",
+                          "2026-11-26T07:55:00.000Z",
+                          "2026-11-26T08:00:00.000Z",
+                          "2026-11-26T08:05:00.000Z",
+                          "2026-11-26T08:35:00.000Z",
+                          "2026-11-26T08:40:00.000Z",
+                          "2026-11-26T08:45:00.000Z",
+                          "2026-11-26T09:10:00.000Z",
+                          "2026-11-26T09:15:00.000Z",
+                          "2026-11-26T09:25:00.000Z",
+                          "2026-11-26T09:30:00.000Z",
+                          "2026-11-26T09:35:00.000Z",
+                          "2026-11-26T09:44:00.000Z",
+                          "2026-11-26T09:55:00.000Z",
+                          "2026-11-26T10:10:00.000Z",
+                          "2026-11-26T10:15:00.000Z",
+                          "2026-11-26T10:25:00.000Z",
+                          "2026-11-26T10:30:00.000Z",
+                          "2026-11-26T10:35:00.000Z",
+                          "2026-11-26T10:40:00.000Z",
+                          "2026-11-26T10:45:00.000Z",
+                          "2026-11-26T10:55:00.000Z",
+                          "2026-11-26T11:15:00.000Z",
+                          "2026-11-26T11:18:00.000Z",
+                          "2026-11-26T11:20:00.000Z",
+                          "2026-11-26T11:25:00.000Z",
+                          "2026-11-26T11:30:00.000Z"
+                        ],
+                        "score": 0.9964
+                      },
+                      {
+                        "event": "wind",
+                        "forecastWindow": {
+                          "start": "2026-11-25T17:00:00Z",
+                          "end": "2026-11-26T11:00:00Z",
+                          "probability": 0.84,
+                          "toleranceHours": 3
+                        },
+                        "observedTimestamps": [],
+                        "score": 0.2944
+                      },
+                      {
+                        "event": "fog",
+                        "forecastWindow": {
+                          "start": "2026-11-25T20:00:00Z",
+                          "end": "2026-11-26T11:00:00Z",
+                          "probability": 0.33,
+                          "toleranceHours": 4
+                        },
+                        "observedTimestamps": [
+                          "2026-11-25T21:45:00.000Z",
+                          "2026-11-25T23:05:00.000Z",
+                          "2026-11-25T23:10:00.000Z",
+                          "2026-11-25T23:15:00.000Z",
+                          "2026-11-25T23:20:00.000Z",
+                          "2026-11-25T23:31:00.000Z",
+                          "2026-11-25T23:35:00.000Z",
+                          "2026-11-25T23:54:00.000Z",
+                          "2026-11-26T00:05:00.000Z",
+                          "2026-11-26T01:54:00.000Z",
+                          "2026-11-26T01:55:00.000Z",
+                          "2026-11-26T02:00:00.000Z",
+                          "2026-11-26T02:05:00.000Z",
+                          "2026-11-26T02:10:00.000Z",
+                          "2026-11-26T03:55:00.000Z",
+                          "2026-11-26T04:00:00.000Z",
+                          "2026-11-26T04:05:00.000Z",
+                          "2026-11-26T04:20:00.000Z",
+                          "2026-11-26T04:25:00.000Z",
+                          "2026-11-26T04:30:00.000Z",
+                          "2026-11-26T04:45:00.000Z",
+                          "2026-11-26T04:50:00.000Z",
+                          "2026-11-26T04:55:00.000Z",
+                          "2026-11-26T05:00:00.000Z",
+                          "2026-11-26T05:02:00.000Z",
+                          "2026-11-26T05:05:00.000Z",
+                          "2026-11-26T05:10:00.000Z",
+                          "2026-11-26T05:15:00.000Z",
+                          "2026-11-26T05:21:00.000Z",
+                          "2026-11-26T05:28:00.000Z",
+                          "2026-11-26T05:50:00.000Z",
+                          "2026-11-26T06:10:00.000Z",
+                          "2026-11-26T06:15:00.000Z",
+                          "2026-11-26T06:30:00.000Z",
+                          "2026-11-26T06:54:00.000Z",
+                          "2026-11-26T06:55:00.000Z",
+                          "2026-11-26T07:20:00.000Z",
+                          "2026-11-26T07:25:00.000Z",
+                          "2026-11-26T07:30:00.000Z",
+                          "2026-11-26T07:40:00.000Z",
+                          "2026-11-26T07:45:00.000Z",
+                          "2026-11-26T07:50:00.000Z",
+                          "2026-11-26T07:54:00.000Z",
+                          "2026-11-26T07:55:00.000Z",
+                          "2026-11-26T08:00:00.000Z",
+                          "2026-11-26T08:40:00.000Z",
+                          "2026-11-26T08:45:00.000Z",
+                          "2026-11-26T09:10:00.000Z",
+                          "2026-11-26T09:15:00.000Z",
+                          "2026-11-26T09:25:00.000Z",
+                          "2026-11-26T09:30:00.000Z",
+                          "2026-11-26T09:35:00.000Z",
+                          "2026-11-26T09:44:00.000Z",
+                          "2026-11-26T09:55:00.000Z",
+                          "2026-11-26T10:10:00.000Z",
+                          "2026-11-26T10:15:00.000Z",
+                          "2026-11-26T10:25:00.000Z",
+                          "2026-11-26T10:30:00.000Z",
+                          "2026-11-26T10:35:00.000Z",
+                          "2026-11-26T10:40:00.000Z",
+                          "2026-11-26T10:45:00.000Z",
+                          "2026-11-26T10:55:00.000Z",
+                          "2026-11-26T11:18:00.000Z",
+                          "2026-11-26T11:20:00.000Z",
+                          "2026-11-26T11:25:00.000Z",
+                          "2026-11-26T11:30:00.000Z"
+                        ],
+                        "score": 0.5511
+                      }
+                    ],
+                    "method": "timestamped-windows"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "cold-air-damming"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "active",
+                    "checkedAt": "2026-11-25T11:30:03Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": [
+                      "urn:oid:2.49.0.1.840.0.e0830f197c66f2b5b733c31a7c6abe7b91ebd94b.001.1"
+                    ],
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.998,
+                    "forecastConfidence": 0.84,
+                    "realizedAccuracy": 0.8848
+                  }
+                }
+              }
+            }
+          },
+          "modelScores": [
+            {
+              "model": "NWS point forecast",
+              "run": "2026-11-25T11:06:10.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -9.4,
+              "lowErrorF": -7.2,
+              "precipitationBrierScore": 0
+            },
+            {
+              "model": "HRRR",
+              "run": "2026-11-25T10:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -8.4,
+              "lowErrorF": null,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RAP",
+              "run": "2026-11-25T09:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -8.4,
+              "lowErrorF": -11.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -8.4,
+              "lowErrorF": -10.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -9.4,
+              "lowErrorF": -10.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-11-25T00:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -7.4,
+              "lowErrorF": -10.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-11-25T00:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -8.4,
+              "lowErrorF": -9.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "stratiform-precipitation",
+              "highErrorF": -6.4,
+              "lowErrorF": -9.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NWS point forecast",
+              "run": "2026-11-25T10:44:26.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": -1.1,
+              "lowErrorF": -0.4,
+              "precipitationBrierScore": 0.0049
+            },
+            {
+              "model": "HRRR",
+              "run": "2026-11-25T10:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": -0.1,
+              "lowErrorF": null,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RAP",
+              "run": "2026-11-25T09:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": 2.9,
+              "lowErrorF": -0.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": -0.1,
+              "lowErrorF": -1.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": -0.1,
+              "lowErrorF": -3.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-11-25T00:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": 2.9,
+              "lowErrorF": -1.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-11-25T00:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": 1.9,
+              "lowErrorF": -2.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-11-25T06:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-11-25",
+              "leadTimeHours": 24,
+              "weatherRegime": "cold-air-damming",
+              "highErrorF": 1.9,
+              "lowErrorF": -1.4,
+              "precipitationBrierScore": null
+            }
+          ],
+          "sources": [
+            "https://api.weather.gov/stations/KDVK/observations?start=2026-11-25T11%3A35%3A00.000Z&end=2026-11-26T11%3A35%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLEX/observations?start=2026-11-25T11%3A35%3A00.000Z&end=2026-11-26T11%3A35%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KCEU/observations?start=2026-11-25T11%3A35%3A00.000Z&end=2026-11-26T11%3A35%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLQK/observations?start=2026-11-25T11%3A35%3A00.000Z&end=2026-11-26T11%3A35%3A00.000Z&limit=500"
+          ]
+        },
+        "48h": {
+          "due": "2026-11-27T11:35:00Z",
+          "status": "deferred",
+          "lastAttemptAt": "2026-11-29T21:45:14.350Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
+        },
+        "72h": {
+          "due": "2026-11-28T11:35:00Z",
+          "status": "deferred",
+          "lastAttemptAt": "2026-11-29T21:45:14.350Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
+        }
+      }
+    },
+    {
       "forecastId": "20261124T1310Z",
       "issuedAt": "2026-11-24T13:10:00Z",
       "validThrough": "2026-11-27T13:10:00Z",
