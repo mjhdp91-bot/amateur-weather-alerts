@@ -2192,8 +2192,922 @@
       },
       "verification": {
         "24h": {
+          "forecastId": "20261211T1506Z",
+          "checkpointHours": 24,
           "due": "2026-12-12T15:06:00Z",
-          "status": "pending"
+          "status": "verified",
+          "scoringVersion": 3,
+          "verifiedAt": "2026-12-13T05:36:53.031Z",
+          "window": {
+            "start": "2026-12-11T15:06:00.000Z",
+            "end": "2026-12-12T15:06:00.000Z"
+          },
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "overallAssessment": "2/4 station highs and 3/4 station lows fell inside the issued ranges; precipitation occurred in 0/2 regions; expanded categorical accuracy was 96.5%.",
+          "regions": {
+            "kentucky": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "41–46",
+                "lowF": "28–36",
+                "precipitation": "5% or less through tonight.",
+                "hazard": "Sheltered valleys may briefly drop below freezing late tonight.",
+                "forecast": "Lingering morning clouds break into more sun this afternoon. West winds around 5–10 mph ease and become southerly later. Mostly clear tonight, with a light south breeze. Most likely high 44°F and following-night low 33°F."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KDVK": {
+                  "observed": {
+                    "observationCount": 39,
+                    "temperatureObservationCount": 39,
+                    "firstObservedAt": "2026-12-11T15:35:00+00:00",
+                    "lastObservedAt": "2026-12-12T14:55:00+00:00",
+                    "highF": 44.6,
+                    "lowF": 32,
+                    "maximumSustainedWindMph": 10.3,
+                    "maximumGustMph": null,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 7,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 1,
+                      "overcast": 1
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      41,
+                      46
+                    ],
+                    "forecastMidpointF": 43.5,
+                    "observedF": 44.6,
+                    "errorF": 1.1,
+                    "absoluteErrorF": 1.1,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      28,
+                      36
+                    ],
+                    "forecastMidpointF": 32,
+                    "observedF": 32,
+                    "errorF": 0,
+                    "absoluteErrorF": 0,
+                    "withinRange": true,
+                    "rangeWidthF": 8
+                  }
+                },
+                "KLEX": {
+                  "observed": {
+                    "observationCount": 129,
+                    "temperatureObservationCount": 129,
+                    "firstObservedAt": "2026-12-11T15:54:00+00:00",
+                    "lastObservedAt": "2026-12-12T15:05:00+00:00",
+                    "highF": 45,
+                    "lowF": 35.1,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 20.7,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 106,
+                      "mostly-clear": 9,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      41,
+                      46
+                    ],
+                    "forecastMidpointF": 43.5,
+                    "observedF": 45,
+                    "errorF": 1.5,
+                    "absoluteErrorF": 1.5,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      28,
+                      36
+                    ],
+                    "forecastMidpointF": 32,
+                    "observedF": 35.1,
+                    "errorF": 3.1,
+                    "absoluteErrorF": 3.1,
+                    "withinRange": true,
+                    "rangeWidthF": 8
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.05,
+                "observed": false,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      2,
+                      11
+                    ],
+                    "gustRangeMph": [
+                      4,
+                      17
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.08,
+                    "minimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.08,
+                    "wind": 0.01,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.4
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.89,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-11T15:04:49Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 15,
+                  "maximumGustMph": 20.7,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 45,
+                  "lowF": 32,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 113,
+                    "mostly-clear": 9,
+                    "partly-cloudy": 2,
+                    "mostly-cloudy": 1,
+                    "overcast": 1
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.6767,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 20.7
+                  },
+                  "visibilityFog": {
+                    "score": 0.9968,
+                    "forecastProbability": 0.08,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.9389,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.08,
+                      "wind": 0.01,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.4
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-11T15:04:49Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9944,
+                    "forecastConfidence": 0.89,
+                    "realizedAccuracy": 0.9645
+                  }
+                }
+              }
+            },
+            "upstate": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "52–57",
+                "lowF": "22–32",
+                "precipitation": "5% or less through tonight.",
+                "hazard": "A freeze is likely tonight. Colder sheltered Pickens locations may drop into the lower to middle 20s before sunrise.",
+                "forecast": "Sunny with a west breeze around 6–12 mph, easing toward sunset. Winds become light or calm overnight, allowing temperatures to drop quickly under clear skies. Most likely high 54°F and following-night low 29°F near Clemson and Central."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KCEU": {
+                  "observed": {
+                    "observationCount": 96,
+                    "temperatureObservationCount": 96,
+                    "firstObservedAt": "2026-12-11T15:54:00+00:00",
+                    "lastObservedAt": "2026-12-12T14:54:00+00:00",
+                    "highF": 57.2,
+                    "lowF": 33.1,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 83,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      52,
+                      57
+                    ],
+                    "forecastMidpointF": 54.5,
+                    "observedF": 57.2,
+                    "errorF": 2.7,
+                    "absoluteErrorF": 2.7,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      22,
+                      32
+                    ],
+                    "forecastMidpointF": 27,
+                    "observedF": 33.1,
+                    "errorF": 6.1,
+                    "absoluteErrorF": 6.1,
+                    "withinRange": false,
+                    "rangeWidthF": 10
+                  }
+                },
+                "KLQK": {
+                  "observed": {
+                    "observationCount": 47,
+                    "temperatureObservationCount": 45,
+                    "firstObservedAt": "2026-12-11T15:15:00+00:00",
+                    "lastObservedAt": "2026-12-12T14:55:00+00:00",
+                    "highF": 58.8,
+                    "lowF": 28.9,
+                    "maximumSustainedWindMph": 13.9,
+                    "maximumGustMph": 20.8,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 19,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      52,
+                      57
+                    ],
+                    "forecastMidpointF": 54.5,
+                    "observedF": 58.8,
+                    "errorF": 4.3,
+                    "absoluteErrorF": 4.3,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      22,
+                      32
+                    ],
+                    "forecastMidpointF": 27,
+                    "observedF": 28.9,
+                    "errorF": 1.9,
+                    "absoluteErrorF": 1.9,
+                    "withinRange": true,
+                    "rangeWidthF": 10
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.05,
+                "observed": false,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      0,
+                      13
+                    ],
+                    "gustRangeMph": [
+                      4,
+                      22
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.08,
+                    "minimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.08,
+                    "wind": 0.01,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.89
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.89,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-11T15:04:49Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 15,
+                  "maximumGustMph": 23,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 58.8,
+                  "lowF": 28.9,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 102,
+                    "mostly-clear": 0,
+                    "partly-cloudy": 1,
+                    "mostly-cloudy": 0,
+                    "overcast": 0
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.8667,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23
+                  },
+                  "visibilityFog": {
+                    "score": 0.9968,
+                    "forecastProbability": 0.08,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "clear",
+                      "mostly-clear"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.9969,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.08,
+                      "wind": 0.01,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.89
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-11T15:04:49Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9691,
+                    "forecastConfidence": 0.89,
+                    "realizedAccuracy": 0.7144
+                  }
+                }
+              }
+            }
+          },
+          "modelScores": [
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-11T12:16:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": -1,
+              "precipitationBrierScore": 0.0001
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": 1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-11T00:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": 2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "REFS",
+              "run": "2026-12-11T12:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-11T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1,
+              "lowErrorF": -2.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-11T06:00:00Z",
+              "region": "kentucky",
+              "station": "KLEX",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.9,
+              "lowErrorF": 1.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-11T14:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": null,
+              "lowErrorF": 1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-11T14:00:00Z",
+              "region": "kentucky",
+              "station": "KLEX",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": null,
+              "lowErrorF": 5.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "HRRR",
+              "run": "2026-12-11T12:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-11T11:14:01.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.2,
+              "lowErrorF": 4.1,
+              "precipitationBrierScore": 0
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 6.2,
+              "lowErrorF": -2.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.2,
+              "lowErrorF": 2.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-11T00:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": -1.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-11T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.2,
+              "lowErrorF": -1.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "REFS",
+              "run": "2026-12-11T12:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": 0.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-11T14:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": null,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-11T14:00:00Z",
+              "region": "upstate",
+              "station": "KLQK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": null,
+              "lowErrorF": 5.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "HRRR",
+              "run": "2026-12-11T12:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.2,
+              "lowErrorF": 0.1,
+              "precipitationBrierScore": null
+            }
+          ],
+          "sources": [
+            "https://api.weather.gov/stations/KDVK/observations?start=2026-12-11T15%3A06%3A00.000Z&end=2026-12-12T15%3A06%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLEX/observations?start=2026-12-11T15%3A06%3A00.000Z&end=2026-12-12T15%3A06%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KCEU/observations?start=2026-12-11T15%3A06%3A00.000Z&end=2026-12-12T15%3A06%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLQK/observations?start=2026-12-11T15%3A06%3A00.000Z&end=2026-12-12T15%3A06%3A00.000Z&limit=500"
+          ]
         },
         "48h": {
           "due": "2026-12-13T15:06:00Z",
@@ -5620,8 +6534,950 @@
           ]
         },
         "48h": {
+          "forecastId": "20261210T1204Z",
+          "checkpointHours": 48,
           "due": "2026-12-12T12:04:00Z",
-          "status": "pending"
+          "status": "verified",
+          "scoringVersion": 3,
+          "verifiedAt": "2026-12-13T05:36:53.031Z",
+          "window": {
+            "start": "2026-12-11T12:04:00.000Z",
+            "end": "2026-12-12T12:04:00.000Z"
+          },
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "overallAssessment": "2/4 station highs and 2/4 station lows fell inside the issued ranges; precipitation occurred in 0/2 regions; expanded categorical accuracy was 97.5%.",
+          "regions": {
+            "kentucky": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "41–46",
+                "lowF": "26–34",
+                "precipitation": "5% or less through Friday night.",
+                "hazard": "A freeze is likely in colder spots by Saturday dawn.",
+                "forecast": "Any lingering clouds early give way to mostly sunny skies and cooler air. A west breeze near 5–12 mph eases and turns southerly later. Mostly clear and cold Friday night. Most likely high 44°F and following-night low 30°F."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KDVK": {
+                  "observed": {
+                    "observationCount": 41,
+                    "temperatureObservationCount": 41,
+                    "firstObservedAt": "2026-12-11T12:15:00+00:00",
+                    "lastObservedAt": "2026-12-12T06:55:00+00:00",
+                    "highF": 44.6,
+                    "lowF": 32,
+                    "maximumSustainedWindMph": 11.4,
+                    "maximumGustMph": null,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 7,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 1,
+                      "overcast": 5
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      41,
+                      46
+                    ],
+                    "forecastMidpointF": 43.5,
+                    "observedF": 44.6,
+                    "errorF": 1.1,
+                    "absoluteErrorF": 1.1,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      26,
+                      34
+                    ],
+                    "forecastMidpointF": 30,
+                    "observedF": 32,
+                    "errorF": 2,
+                    "absoluteErrorF": 2,
+                    "withinRange": true,
+                    "rangeWidthF": 8
+                  }
+                },
+                "KLEX": {
+                  "observed": {
+                    "observationCount": 135,
+                    "temperatureObservationCount": 135,
+                    "firstObservedAt": "2026-12-11T12:05:00+00:00",
+                    "lastObservedAt": "2026-12-12T11:54:00+00:00",
+                    "highF": 45,
+                    "lowF": 35.1,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 20.7,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 98,
+                      "mostly-clear": 10,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 14
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      41,
+                      46
+                    ],
+                    "forecastMidpointF": 43.5,
+                    "observedF": 45,
+                    "errorF": 1.5,
+                    "absoluteErrorF": 1.5,
+                    "withinRange": true,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      26,
+                      34
+                    ],
+                    "forecastMidpointF": 30,
+                    "observedF": 35.1,
+                    "errorF": 5.1,
+                    "absoluteErrorF": 5.1,
+                    "withinRange": false,
+                    "rangeWidthF": 8
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.05,
+                "observed": false,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      2,
+                      13
+                    ],
+                    "gustRangeMph": [
+                      4,
+                      20
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.11,
+                    "minimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.11,
+                    "wind": 0.01,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.68
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.89,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-10T12:03:07Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 15,
+                  "maximumGustMph": 20.7,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 45,
+                  "lowF": 32,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 105,
+                    "mostly-clear": 10,
+                    "partly-cloudy": 2,
+                    "mostly-cloudy": 1,
+                    "overcast": 19
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.8767,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 20.7
+                  },
+                  "visibilityFog": {
+                    "score": 0.994,
+                    "forecastProbability": 0.11,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.9809,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.11,
+                      "wind": 0.01,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.68
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-10T12:03:07Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 1,
+                    "forecastConfidence": 0.89,
+                    "realizedAccuracy": 0.8954
+                  }
+                }
+              }
+            },
+            "upstate": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "50–55",
+                "lowF": "23–33",
+                "precipitation": "5% or less through Friday night.",
+                "hazard": "A freeze is likely across much of the corridor Friday night. Sheltered Pickens County spots can reach the low to mid-20s before Saturday sunrise.",
+                "forecast": "Sunny and cooler with west winds around 5–10 mph and morning gusts around 16–22 mph. Wind eases toward sunset. Clear skies and near-calm wind favor a sharp temperature drop overnight. Most likely high 53°F and following-night low 28°F."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KCEU": {
+                  "observed": {
+                    "observationCount": 101,
+                    "temperatureObservationCount": 101,
+                    "firstObservedAt": "2026-12-11T12:20:00+00:00",
+                    "lastObservedAt": "2026-12-12T11:54:00+00:00",
+                    "highF": 57.2,
+                    "lowF": 33.1,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 89,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      50,
+                      55
+                    ],
+                    "forecastMidpointF": 52.5,
+                    "observedF": 57.2,
+                    "errorF": 4.7,
+                    "absoluteErrorF": 4.7,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      23,
+                      33
+                    ],
+                    "forecastMidpointF": 28,
+                    "observedF": 33.1,
+                    "errorF": 5.1,
+                    "absoluteErrorF": 5.1,
+                    "withinRange": false,
+                    "rangeWidthF": 10
+                  }
+                },
+                "KLQK": {
+                  "observed": {
+                    "observationCount": 49,
+                    "temperatureObservationCount": 47,
+                    "firstObservedAt": "2026-12-11T12:15:00+00:00",
+                    "lastObservedAt": "2026-12-12T06:55:00+00:00",
+                    "highF": 58.8,
+                    "lowF": 28.9,
+                    "maximumSustainedWindMph": 13.9,
+                    "maximumGustMph": 20.8,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 22,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      50,
+                      55
+                    ],
+                    "forecastMidpointF": 52.5,
+                    "observedF": 58.8,
+                    "errorF": 6.3,
+                    "absoluteErrorF": 6.3,
+                    "withinRange": false,
+                    "rangeWidthF": 5
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      23,
+                      33
+                    ],
+                    "forecastMidpointF": 28,
+                    "observedF": 28.9,
+                    "errorF": 0.9,
+                    "absoluteErrorF": 0.9,
+                    "withinRange": true,
+                    "rangeWidthF": 10
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.05,
+                "observed": false,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      0,
+                      11
+                    ],
+                    "gustRangeMph": [
+                      4,
+                      24
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.1,
+                    "minimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.1,
+                    "wind": 0.02,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.91
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.9,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-10T12:03:07Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 15,
+                  "maximumGustMph": 23,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 58.8,
+                  "lowF": 28.9,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 111,
+                    "mostly-clear": 0,
+                    "partly-cloudy": 1,
+                    "mostly-cloudy": 0,
+                    "overcast": 0
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.8,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23
+                  },
+                  "visibilityFog": {
+                    "score": 0.995,
+                    "forecastProbability": 0.1,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.9969,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.1,
+                      "wind": 0.02,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.91
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-10T12:03:07Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9632,
+                    "forecastConfidence": 0.9,
+                    "realizedAccuracy": 0.7081
+                  }
+                }
+              }
+            }
+          },
+          "modelScores": [
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-10T10:15:55.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": 2,
+              "precipitationBrierScore": 0.0004
+            },
+            {
+              "model": "RAP",
+              "run": "2026-12-10T09:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 7.6,
+              "lowErrorF": 0,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.6,
+              "lowErrorF": -1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.6,
+              "lowErrorF": -2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": 3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-10T00:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.6,
+              "lowErrorF": 3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-10T00:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "REFS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.6,
+              "lowErrorF": -2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-10T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.4,
+              "lowErrorF": -1.3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-10T06:00:00Z",
+              "region": "kentucky",
+              "station": "KLEX",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.1,
+              "lowErrorF": 2.4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-10T11:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": 2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-10T11:00:00Z",
+              "region": "kentucky",
+              "station": "KLEX",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1,
+              "lowErrorF": 5.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-10T10:33:47.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": 5.1,
+              "precipitationBrierScore": 0
+            },
+            {
+              "model": "RAP",
+              "run": "2026-12-10T09:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 7.2,
+              "lowErrorF": 1.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 7.2,
+              "lowErrorF": -2.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": 1.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-10T00:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-10T00:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": -1.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": -1.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "REFS",
+              "run": "2026-12-10T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 6.2,
+              "lowErrorF": 1.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-10T11:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-10T11:00:00Z",
+              "region": "upstate",
+              "station": "KLQK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 48,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.8,
+              "lowErrorF": 5.9,
+              "precipitationBrierScore": null
+            }
+          ],
+          "sources": [
+            "https://api.weather.gov/stations/KDVK/observations?start=2026-12-11T12%3A04%3A00.000Z&end=2026-12-12T12%3A04%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLEX/observations?start=2026-12-11T12%3A04%3A00.000Z&end=2026-12-12T12%3A04%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KCEU/observations?start=2026-12-11T12%3A04%3A00.000Z&end=2026-12-12T12%3A04%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLQK/observations?start=2026-12-11T12%3A04%3A00.000Z&end=2026-12-12T12%3A04%3A00.000Z&limit=500"
+          ]
         },
         "72h": {
           "due": "2026-12-13T12:04:00Z",
@@ -10231,8 +12087,885 @@
           ]
         },
         "72h": {
+          "forecastId": "20261209T1243Z",
+          "checkpointHours": 72,
           "due": "2026-12-12T12:43:00Z",
-          "status": "pending"
+          "status": "verified",
+          "scoringVersion": 3,
+          "verifiedAt": "2026-12-13T05:36:53.031Z",
+          "window": {
+            "start": "2026-12-11T12:43:00.000Z",
+            "end": "2026-12-12T12:43:00.000Z"
+          },
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "overallAssessment": "2/4 station highs and 2/4 station lows fell inside the issued ranges; precipitation occurred in 0/2 regions; expanded categorical accuracy was 98.5%.",
+          "regions": {
+            "kentucky": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "40–46",
+                "lowF": "25–33",
+                "precipitation": "20–35% for a leftover snow shower near daybreak Friday, falling to 5% or less after 7–8 AM through the Saturday cutoff.",
+                "hazard": "Isolated slick spots are possible early Friday where damp surfaces freeze. Another freeze is likely Friday night.",
+                "forecast": "A stray snow shower may linger around sunrise, then skies brighten as drier air arrives. A cool west breeze of 5–12 mph eases later. Clear and cold overnight, then mostly sunny and around 28–34°F into early Saturday. Most likely Friday high 43°F and following-night low 29°F."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KDVK": {
+                  "observed": {
+                    "observationCount": 39,
+                    "temperatureObservationCount": 39,
+                    "firstObservedAt": "2026-12-11T12:55:00+00:00",
+                    "lastObservedAt": "2026-12-12T06:55:00+00:00",
+                    "highF": 44.6,
+                    "lowF": 32,
+                    "maximumSustainedWindMph": 10.3,
+                    "maximumGustMph": null,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 7,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 1,
+                      "overcast": 4
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      40,
+                      46
+                    ],
+                    "forecastMidpointF": 43,
+                    "observedF": 44.6,
+                    "errorF": 1.6,
+                    "absoluteErrorF": 1.6,
+                    "withinRange": true,
+                    "rangeWidthF": 6
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      25,
+                      33
+                    ],
+                    "forecastMidpointF": 29,
+                    "observedF": 32,
+                    "errorF": 3,
+                    "absoluteErrorF": 3,
+                    "withinRange": true,
+                    "rangeWidthF": 8
+                  }
+                },
+                "KLEX": {
+                  "observed": {
+                    "observationCount": 130,
+                    "temperatureObservationCount": 130,
+                    "firstObservedAt": "2026-12-11T12:45:00+00:00",
+                    "lastObservedAt": "2026-12-12T12:40:00+00:00",
+                    "highF": 45,
+                    "lowF": 35.1,
+                    "maximumSustainedWindMph": 13.8,
+                    "maximumGustMph": 16.1,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 101,
+                      "mostly-clear": 10,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 6
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      40,
+                      46
+                    ],
+                    "forecastMidpointF": 43,
+                    "observedF": 45,
+                    "errorF": 2,
+                    "absoluteErrorF": 2,
+                    "withinRange": true,
+                    "rangeWidthF": 6
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      25,
+                      33
+                    ],
+                    "forecastMidpointF": 29,
+                    "observedF": 35.1,
+                    "errorF": 6.1,
+                    "absoluteErrorF": 6.1,
+                    "withinRange": false,
+                    "rangeWidthF": 8
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.275,
+                "observed": false,
+                "brierScore": 0.0756
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      2,
+                      13
+                    ],
+                    "gustRangeMph": [
+                      5,
+                      21
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.1,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.1,
+                    "wind": 0.02,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.85
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.86,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-09T12:37:47.705Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 13.8,
+                  "maximumGustMph": 16.1,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 45,
+                  "lowF": 32,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 108,
+                    "mostly-clear": 10,
+                    "partly-cloudy": 2,
+                    "mostly-cloudy": 1,
+                    "overcast": 10
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.96,
+                    "maximumSustainedWindMph": 13.8,
+                    "maximumGustMph": 16.1
+                  },
+                  "visibilityFog": {
+                    "score": 0.995,
+                    "forecastProbability": 0.1,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "mostly-cloudy",
+                      "partly-cloudy",
+                      "mostly-clear",
+                      "clear"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.9945,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.1,
+                      "wind": 0.02,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.85
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-09T12:37:47.705Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9986,
+                    "forecastConfidence": 0.86,
+                    "realizedAccuracy": 0.8976
+                  }
+                }
+              }
+            },
+            "upstate": {
+              "forecastDay": {
+                "date": "2026-12-11",
+                "highF": "49–55",
+                "lowF": "23–33",
+                "precipitation": "5% or less through the Saturday cutoff.",
+                "hazard": "A freeze is likely across much of the corridor Friday night as winds ease. Sheltered Pickens County spots may dip into the mid-20s.",
+                "forecast": "Sunny and cooler. West winds of 6–11 mph may gust 16–23 mph Friday morning, then ease toward evening. Clear skies and light wind favor a sharp temperature drop overnight. Most likely Friday high 53°F and following-night low 28°F. Expect temperatures around 27–34°F near the Saturday cutoff."
+              },
+              "weatherRegime": "post-frontal-high-pressure",
+              "stationScores": {
+                "KCEU": {
+                  "observed": {
+                    "observationCount": 98,
+                    "temperatureObservationCount": 98,
+                    "firstObservedAt": "2026-12-11T12:45:00+00:00",
+                    "lastObservedAt": "2026-12-12T11:54:00+00:00",
+                    "highF": 57.2,
+                    "lowF": 33.1,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 86,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 0,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      49,
+                      55
+                    ],
+                    "forecastMidpointF": 52,
+                    "observedF": 57.2,
+                    "errorF": 5.2,
+                    "absoluteErrorF": 5.2,
+                    "withinRange": false,
+                    "rangeWidthF": 6
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      23,
+                      33
+                    ],
+                    "forecastMidpointF": 28,
+                    "observedF": 33.1,
+                    "errorF": 5.1,
+                    "absoluteErrorF": 5.1,
+                    "withinRange": false,
+                    "rangeWidthF": 10
+                  }
+                },
+                "KLQK": {
+                  "observed": {
+                    "observationCount": 47,
+                    "temperatureObservationCount": 45,
+                    "firstObservedAt": "2026-12-11T12:55:00+00:00",
+                    "lastObservedAt": "2026-12-12T06:55:00+00:00",
+                    "highF": 58.8,
+                    "lowF": 28.9,
+                    "maximumSustainedWindMph": 13.9,
+                    "maximumGustMph": 20.8,
+                    "maximumHourlyPrecipitationIn": null,
+                    "minimumVisibilityMi": 10,
+                    "rainReports": 0,
+                    "thunderReports": 0,
+                    "fogReports": 0,
+                    "skyConditionCounts": {
+                      "clear": 21,
+                      "mostly-clear": 0,
+                      "partly-cloudy": 1,
+                      "mostly-cloudy": 0,
+                      "overcast": 0
+                    },
+                    "predominantSkyCondition": "clear",
+                    "eventPeriods": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    },
+                    "eventTimestamps": {
+                      "rain": [],
+                      "thunder": [],
+                      "fog": [],
+                      "wind": []
+                    }
+                  },
+                  "highTemperature": {
+                    "forecastRangeF": [
+                      49,
+                      55
+                    ],
+                    "forecastMidpointF": 52,
+                    "observedF": 58.8,
+                    "errorF": 6.8,
+                    "absoluteErrorF": 6.8,
+                    "withinRange": false,
+                    "rangeWidthF": 6
+                  },
+                  "lowTemperature": {
+                    "forecastRangeF": [
+                      23,
+                      33
+                    ],
+                    "forecastMidpointF": 28,
+                    "observedF": 28.9,
+                    "errorF": 0.9,
+                    "absoluteErrorF": 0.9,
+                    "withinRange": true,
+                    "rangeWidthF": 10
+                  }
+                }
+              },
+              "precipitation": {
+                "forecastProbability": 0.05,
+                "observed": false,
+                "brierScore": 0.0025
+              },
+              "expanded": {
+                "targets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      0,
+                      12
+                    ],
+                    "gustRangeMph": [
+                      4,
+                      24
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.1,
+                    "minimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.1,
+                    "wind": 0.02,
+                    "thunder": 0,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.86
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "wind": [],
+                    "fog": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.86,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-09T12:37:48.019Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  }
+                },
+                "observed": {
+                  "maximumSustainedWindMph": 15,
+                  "maximumGustMph": 23,
+                  "maximumHourlyPrecipitationIn": null,
+                  "minimumVisibilityMi": 10,
+                  "highF": 58.8,
+                  "lowF": 28.9,
+                  "rain": false,
+                  "thunder": false,
+                  "fog": false,
+                  "predominantSkyCondition": "clear",
+                  "skyConditionCounts": {
+                    "clear": 107,
+                    "mostly-clear": 0,
+                    "partly-cloudy": 1,
+                    "mostly-cloudy": 0,
+                    "overcast": 0
+                  },
+                  "eventPeriods": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventTimestamps": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  }
+                },
+                "scores": {
+                  "wind": {
+                    "score": 0.85,
+                    "maximumSustainedWindMph": 15,
+                    "maximumGustMph": 23
+                  },
+                  "visibilityFog": {
+                    "score": 0.995,
+                    "forecastProbability": 0.1,
+                    "forecastMinimumVisibilityRangeMiles": [
+                      4,
+                      10
+                    ],
+                    "observed": false,
+                    "minimumVisibilityMi": 10
+                  },
+                  "cloudCover": {
+                    "score": 1,
+                    "forecastCategories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ],
+                    "observedCategory": "clear"
+                  },
+                  "thunder": {
+                    "score": 1,
+                    "forecastProbability": 0,
+                    "observed": false
+                  },
+                  "hazards": {
+                    "score": 0.995,
+                    "forecast": [
+                      "freeze"
+                    ],
+                    "forecastProbabilities": {
+                      "fog": 0.1,
+                      "wind": 0.02,
+                      "thunder": 0,
+                      "heavy-rain": 0,
+                      "heat": 0,
+                      "freeze": 0.86
+                    },
+                    "thresholds": {
+                      "fogVisibilityMiles": 1,
+                      "windSustainedMph": 25,
+                      "windGustMph": 35,
+                      "heavyRainHourlyInches": 0.3,
+                      "heatHighF": 95,
+                      "freezeLowF": 32
+                    },
+                    "observed": [
+                      "freeze"
+                    ]
+                  },
+                  "eventTiming": {
+                    "score": null,
+                    "events": [],
+                    "method": "day-parts"
+                  },
+                  "weatherRegimeNarrative": {
+                    "score": 1,
+                    "forecastRegime": "post-frontal-high-pressure"
+                  },
+                  "officialAlertHandling": {
+                    "score": 1,
+                    "status": "none",
+                    "checkedAt": "2026-12-09T12:37:48.019Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "documented": true
+                  },
+                  "confidenceCalibration": {
+                    "score": 0.9782,
+                    "forecastConfidence": 0.86,
+                    "realizedAccuracy": 0.7125
+                  }
+                }
+              }
+            }
+          },
+          "modelScores": [
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-09T10:35:52.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": 4,
+              "precipitationBrierScore": 0.1024
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 9.6,
+              "lowErrorF": 3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.6,
+              "lowErrorF": 0,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.6,
+              "lowErrorF": 4,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-09T00:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.6,
+              "lowErrorF": 5,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-09T00:00:00.000Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 1.6,
+              "lowErrorF": -3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-09T06:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.2,
+              "lowErrorF": -1.2,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-09T06:00:00Z",
+              "region": "kentucky",
+              "station": "KLEX",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 2.9,
+              "lowErrorF": 2.7,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-09T11:00:00Z",
+              "region": "kentucky",
+              "station": "KDVK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 0.6,
+              "lowErrorF": 3,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NWS point forecast",
+              "run": "2026-12-09T10:20:31.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 3.2,
+              "lowErrorF": 5.1,
+              "precipitationBrierScore": 0
+            },
+            {
+              "model": "WOOF-NAM",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 8.2,
+              "lowErrorF": -0.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "RRFS",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 10.2,
+              "lowErrorF": 2.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-RDPS",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GEM-GDPS",
+              "run": "2026-12-09T00:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": 4.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "ECMWF IFS",
+              "run": "2026-12-09T00:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 7.2,
+              "lowErrorF": 0.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "GFS",
+              "run": "2026-12-09T06:00:00.000Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 4.2,
+              "lowErrorF": -2.9,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-09T11:00:00Z",
+              "region": "upstate",
+              "station": "KCEU",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.2,
+              "lowErrorF": 3.1,
+              "precipitationBrierScore": null
+            },
+            {
+              "model": "NBM",
+              "run": "2026-12-09T11:00:00Z",
+              "region": "upstate",
+              "station": "KLQK",
+              "observationBasis": "station",
+              "targetDate": "2026-12-11",
+              "leadTimeHours": 72,
+              "weatherRegime": "post-frontal-high-pressure",
+              "highErrorF": 5.8,
+              "lowErrorF": 5.9,
+              "precipitationBrierScore": null
+            }
+          ],
+          "sources": [
+            "https://api.weather.gov/stations/KDVK/observations?start=2026-12-11T12%3A43%3A00.000Z&end=2026-12-12T12%3A43%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLEX/observations?start=2026-12-11T12%3A43%3A00.000Z&end=2026-12-12T12%3A43%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KCEU/observations?start=2026-12-11T12%3A43%3A00.000Z&end=2026-12-12T12%3A43%3A00.000Z&limit=500",
+            "https://api.weather.gov/stations/KLQK/observations?start=2026-12-11T12%3A43%3A00.000Z&end=2026-12-12T12%3A43%3A00.000Z&limit=500"
+          ]
         }
       }
     },
@@ -48015,14 +50748,14 @@
         "24h": {
           "due": "2026-12-01T16:41:00Z",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KLQK supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
         },
         "48h": {
           "due": "2026-12-02T16:41:00Z",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KCEU supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
         },
         "72h": {
           "forecastId": "20261130T1641Z",
@@ -52751,14 +55484,14 @@
         "48h": {
           "due": "2026-11-27T11:35:00Z",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KDVK supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KLQK supplied 0 temperature observations; 3 required"
         },
         "72h": {
           "due": "2026-11-28T11:35:00Z",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KLEX supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
         }
       }
     },
@@ -56853,7 +59586,7 @@
         "72h": {
           "due": "2026-11-27T13:10:00Z",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
           "reason": "KDVK supplied 0 temperature observations; 3 required"
         }
       }
@@ -227038,8 +229771,8 @@
         "24h": {
           "due": "2026-10-19T07:16:00-04:00",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KDVK supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KLQK supplied 0 temperature observations; 3 required"
         },
         "48h": {
           "forecastId": "20261018T1116Z",
@@ -229900,14 +232633,14 @@
         "24h": {
           "due": "2026-10-18T06:25:00-04:00",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KDVK supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KLEX supplied 0 temperature observations; 3 required"
         },
         "48h": {
           "due": "2026-10-19T06:25:00-04:00",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KDVK supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KCEU supplied 0 temperature observations; 3 required"
         },
         "72h": {
           "forecastId": "20261017T1025Z",
@@ -233034,8 +235767,8 @@
         "48h": {
           "due": "2026-10-18T11:27:00-04:00",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KLEX supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
         },
         "72h": {
           "forecastId": "20261016T1527Z",
@@ -237235,8 +239968,8 @@
         "72h": {
           "due": "2026-10-18T07:18:00-04:00",
           "status": "deferred",
-          "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-          "reason": "KCEU supplied 0 temperature observations; 3 required"
+          "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+          "reason": "KDVK supplied 0 temperature observations; 3 required"
         }
       }
     },
@@ -266863,8 +269596,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -269131,7 +271864,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -271427,8 +274160,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -271693,8 +274426,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KCEU supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -273171,8 +275904,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -273481,8 +276214,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -273747,7 +276480,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -274523,7 +277256,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -274767,8 +277500,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -275033,7 +277766,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -275809,8 +278542,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KCEU supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -276053,7 +278786,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -276319,8 +279052,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
@@ -276922,8 +279655,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLQK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -277143,8 +279876,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLQK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -277364,8 +280097,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
@@ -277967,7 +280700,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -278188,8 +280921,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -278409,8 +281142,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLQK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
@@ -279022,7 +281755,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KDVK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -279243,8 +281976,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLQK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -279464,8 +282197,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLQK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
@@ -279993,8 +282726,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -280214,8 +282947,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLQK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -280435,8 +283168,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLQK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLEX supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
@@ -281038,7 +283771,7 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
             "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
@@ -281259,8 +283992,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KDVK supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KLQK supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         },
@@ -281480,8 +284213,8 @@
           ],
           "expandedRescore": {
             "status": "deferred",
-            "lastAttemptAt": "2026-12-12T07:03:50.554Z",
-            "reason": "KLEX supplied 0 temperature observations; 3 required",
+            "lastAttemptAt": "2026-12-13T05:36:53.031Z",
+            "reason": "KCEU supplied 0 temperature observations; 3 required",
             "targetScoringVersion": 3
           }
         }
