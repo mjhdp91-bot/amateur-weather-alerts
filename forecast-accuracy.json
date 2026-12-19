@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T18:53:23.138Z",
+  "generatedAt": "2026-12-19T18:24:34.182Z",
   "source": "forecast-verifications.json",
   "methodology": {
     "temperatureError": "Observed official-station temperature minus the midpoint of the issued range.",
@@ -25,10 +25,10 @@
     "upstateTempestExcluded": true
   },
   "coverage": {
-    "forecastCount": 75,
-    "checkpointCount": 225,
-    "verifiedCheckpoints": 214,
-    "pendingCheckpoints": 1,
+    "forecastCount": 76,
+    "checkpointCount": 228,
+    "verifiedCheckpoints": 215,
+    "pendingCheckpoints": 3,
     "deferredCheckpoints": 10,
     "verifiedForecastIds": [
       "20260924T1205Z",
@@ -110,16 +110,16 @@
   },
   "temperature": {
     "overall": {
-      "sampleCount": 1712,
+      "sampleCount": 1720,
       "meanErrorF": -0.4,
       "meanAbsoluteErrorF": 2.9,
       "rmseF": 4.1,
-      "rangeCoveragePercent": 68.3,
+      "rangeCoveragePercent": 68.2,
       "averageRangeWidthF": 6.7
     },
     "byRegion": {
       "kentucky": {
-        "sampleCount": 856,
+        "sampleCount": 860,
         "meanErrorF": -0.7,
         "meanAbsoluteErrorF": 2.6,
         "rmseF": 3.6,
@@ -127,41 +127,41 @@
         "averageRangeWidthF": 6.6
       },
       "upstate": {
-        "sampleCount": 856,
+        "sampleCount": 860,
         "meanErrorF": -0.1,
         "meanAbsoluteErrorF": 3.2,
         "rmseF": 4.5,
-        "rangeCoveragePercent": 65.8,
+        "rangeCoveragePercent": 65.6,
         "averageRangeWidthF": 6.9
       }
     },
     "byStation": {
       "KCEU": {
-        "sampleCount": 428,
+        "sampleCount": 430,
         "meanErrorF": 1,
         "meanAbsoluteErrorF": 2.6,
         "rmseF": 3.9,
-        "rangeCoveragePercent": 76.6,
+        "rangeCoveragePercent": 76.3,
         "averageRangeWidthF": 6.9
       },
       "KDVK": {
-        "sampleCount": 428,
+        "sampleCount": 430,
         "meanErrorF": -1.4,
         "meanAbsoluteErrorF": 2.8,
         "rmseF": 3.8,
-        "rangeCoveragePercent": 69.6,
+        "rangeCoveragePercent": 69.8,
         "averageRangeWidthF": 6.6
       },
       "KLEX": {
-        "sampleCount": 428,
+        "sampleCount": 430,
         "meanErrorF": 0,
         "meanAbsoluteErrorF": 2.5,
         "rmseF": 3.3,
-        "rangeCoveragePercent": 72,
+        "rangeCoveragePercent": 71.9,
         "averageRangeWidthF": 6.6
       },
       "KLQK": {
-        "sampleCount": 428,
+        "sampleCount": 430,
         "meanErrorF": -1.3,
         "meanAbsoluteErrorF": 3.7,
         "rmseF": 5,
@@ -187,12 +187,12 @@
         "averageRangeWidthF": 6.6
       },
       "72": {
-        "sampleCount": 568,
+        "sampleCount": 576,
         "meanErrorF": -0.4,
         "meanAbsoluteErrorF": 3.1,
-        "rmseF": 4.2,
-        "rangeCoveragePercent": 69.5,
-        "averageRangeWidthF": 7.3
+        "rmseF": 4.1,
+        "rangeCoveragePercent": 69.3,
+        "averageRangeWidthF": 7.2
       }
     },
     "byWeatherRegime": {
@@ -221,11 +221,11 @@
         "averageRangeWidthF": 3.7
       },
       "dry-high-pressure": {
-        "sampleCount": 588,
-        "meanErrorF": -1.1,
+        "sampleCount": 592,
+        "meanErrorF": -1,
         "meanAbsoluteErrorF": 3.1,
         "rmseF": 4.4,
-        "rangeCoveragePercent": 68.4,
+        "rangeCoveragePercent": 68.1,
         "averageRangeWidthF": 6.8
       },
       "fog-low-cloud": {
@@ -261,11 +261,11 @@
         "averageRangeWidthF": 6.8
       },
       "post-frontal-showers": {
-        "sampleCount": 48,
+        "sampleCount": 52,
         "meanErrorF": 0.9,
-        "meanAbsoluteErrorF": 3,
-        "rmseF": 3.9,
-        "rangeCoveragePercent": 54.2,
+        "meanAbsoluteErrorF": 2.9,
+        "rmseF": 3.8,
+        "rangeCoveragePercent": 55.8,
         "averageRangeWidthF": 6.5
       },
       "post-tropical-frontal-passage": {
@@ -343,14 +343,14 @@
     }
   },
   "precipitation": {
-    "sampleCount": 428,
-    "brierScore": 0.1778,
+    "sampleCount": 430,
+    "brierScore": 0.1791,
     "reliability": [
       {
         "bin": "0–20%",
-        "sampleCount": 295,
+        "sampleCount": 297,
         "meanForecastProbability": 0.06,
-        "observedFrequency": 0.21
+        "observedFrequency": 0.212
       },
       {
         "bin": "21–40%",
@@ -386,38 +386,38 @@
     "weighting": "Each scored category receives equal weight; missing categories are excluded and disclosed through categoryCoverage.",
     "byCategory": {
       "temperature": {
-        "sampleCount": 1712,
-        "meanScore": 0.6828,
-        "accuracyPercent": 68.3
+        "sampleCount": 1720,
+        "meanScore": 0.682,
+        "accuracyPercent": 68.2
       },
       "precipitation": {
-        "sampleCount": 428,
-        "meanScore": 0.8222,
-        "accuracyPercent": 82.2
+        "sampleCount": 430,
+        "meanScore": 0.8209,
+        "accuracyPercent": 82.1
       },
       "wind": {
-        "sampleCount": 338,
-        "meanScore": 0.8129,
-        "accuracyPercent": 81.3
+        "sampleCount": 340,
+        "meanScore": 0.814,
+        "accuracyPercent": 81.4
       },
       "visibilityFog": {
-        "sampleCount": 374,
-        "meanScore": 0.6332,
+        "sampleCount": 376,
+        "meanScore": 0.6326,
         "accuracyPercent": 63.3
       },
       "cloudCover": {
-        "sampleCount": 367,
-        "meanScore": 0.9169,
+        "sampleCount": 369,
+        "meanScore": 0.9167,
         "accuracyPercent": 91.7
       },
       "thunder": {
-        "sampleCount": 374,
-        "meanScore": 0.9775,
-        "accuracyPercent": 97.7
+        "sampleCount": 376,
+        "meanScore": 0.9776,
+        "accuracyPercent": 97.8
       },
       "hazards": {
-        "sampleCount": 374,
-        "meanScore": 0.831,
+        "sampleCount": 376,
+        "meanScore": 0.8315,
         "accuracyPercent": 83.1
       },
       "eventTiming": {
@@ -426,18 +426,18 @@
         "accuracyPercent": 78.9
       },
       "weatherRegimeNarrative": {
-        "sampleCount": 367,
-        "meanScore": 0.752,
-        "accuracyPercent": 75.2
+        "sampleCount": 369,
+        "meanScore": 0.748,
+        "accuracyPercent": 74.8
       },
       "officialAlertHandling": {
-        "sampleCount": 346,
-        "meanScore": 0.9249,
+        "sampleCount": 348,
+        "meanScore": 0.9253,
         "accuracyPercent": 92.5
       },
       "confidenceCalibration": {
-        "sampleCount": 374,
-        "meanScore": 0.9773,
+        "sampleCount": 376,
+        "meanScore": 0.977,
         "accuracyPercent": 97.7
       }
     },
@@ -450,39 +450,39 @@
         "weighting": "Each scored category receives equal weight; missing categories are excluded and disclosed through categoryCoverage.",
         "byCategory": {
           "temperature": {
-            "sampleCount": 856,
-            "meanScore": 0.7079,
+            "sampleCount": 860,
+            "meanScore": 0.7081,
             "accuracyPercent": 70.8
           },
           "precipitation": {
-            "sampleCount": 214,
-            "meanScore": 0.9074,
-            "accuracyPercent": 90.7
+            "sampleCount": 215,
+            "meanScore": 0.9078,
+            "accuracyPercent": 90.8
           },
           "wind": {
-            "sampleCount": 169,
-            "meanScore": 0.7776,
-            "accuracyPercent": 77.8
+            "sampleCount": 170,
+            "meanScore": 0.7789,
+            "accuracyPercent": 77.9
           },
           "visibilityFog": {
-            "sampleCount": 187,
-            "meanScore": 0.6524,
-            "accuracyPercent": 65.2
+            "sampleCount": 188,
+            "meanScore": 0.6542,
+            "accuracyPercent": 65.4
           },
           "cloudCover": {
-            "sampleCount": 181,
-            "meanScore": 0.9047,
-            "accuracyPercent": 90.5
+            "sampleCount": 182,
+            "meanScore": 0.9038,
+            "accuracyPercent": 90.4
           },
           "thunder": {
-            "sampleCount": 187,
-            "meanScore": 0.9714,
-            "accuracyPercent": 97.1
+            "sampleCount": 188,
+            "meanScore": 0.9715,
+            "accuracyPercent": 97.2
           },
           "hazards": {
-            "sampleCount": 187,
-            "meanScore": 0.8591,
-            "accuracyPercent": 85.9
+            "sampleCount": 188,
+            "meanScore": 0.8598,
+            "accuracyPercent": 86
           },
           "eventTiming": {
             "sampleCount": 126,
@@ -490,62 +490,62 @@
             "accuracyPercent": 84.4
           },
           "weatherRegimeNarrative": {
-            "sampleCount": 182,
-            "meanScore": 0.8736,
-            "accuracyPercent": 87.4
+            "sampleCount": 183,
+            "meanScore": 0.8689,
+            "accuracyPercent": 86.9
           },
           "officialAlertHandling": {
-            "sampleCount": 175,
-            "meanScore": 0.9143,
-            "accuracyPercent": 91.4
+            "sampleCount": 176,
+            "meanScore": 0.9148,
+            "accuracyPercent": 91.5
           },
           "confidenceCalibration": {
-            "sampleCount": 187,
-            "meanScore": 0.985,
+            "sampleCount": 188,
+            "meanScore": 0.9851,
             "accuracyPercent": 98.5
           }
         }
       },
       "upstate": {
-        "overallAccuracyPercent": 80.3,
+        "overallAccuracyPercent": 80.2,
         "categoryCoverage": "11/11",
         "availableCategoryCount": 11,
         "totalCategoryCount": 11,
         "weighting": "Each scored category receives equal weight; missing categories are excluded and disclosed through categoryCoverage.",
         "byCategory": {
           "temperature": {
-            "sampleCount": 856,
-            "meanScore": 0.6577,
-            "accuracyPercent": 65.8
+            "sampleCount": 860,
+            "meanScore": 0.6558,
+            "accuracyPercent": 65.6
           },
           "precipitation": {
-            "sampleCount": 214,
-            "meanScore": 0.737,
-            "accuracyPercent": 73.7
+            "sampleCount": 215,
+            "meanScore": 0.734,
+            "accuracyPercent": 73.4
           },
           "wind": {
-            "sampleCount": 169,
-            "meanScore": 0.8482,
-            "accuracyPercent": 84.8
+            "sampleCount": 170,
+            "meanScore": 0.8491,
+            "accuracyPercent": 84.9
           },
           "visibilityFog": {
-            "sampleCount": 187,
-            "meanScore": 0.6141,
-            "accuracyPercent": 61.4
+            "sampleCount": 188,
+            "meanScore": 0.6111,
+            "accuracyPercent": 61.1
           },
           "cloudCover": {
-            "sampleCount": 186,
-            "meanScore": 0.9288,
+            "sampleCount": 187,
+            "meanScore": 0.9291,
             "accuracyPercent": 92.9
           },
           "thunder": {
-            "sampleCount": 187,
-            "meanScore": 0.9836,
+            "sampleCount": 188,
+            "meanScore": 0.9837,
             "accuracyPercent": 98.4
           },
           "hazards": {
-            "sampleCount": 187,
-            "meanScore": 0.803,
+            "sampleCount": 188,
+            "meanScore": 0.8032,
             "accuracyPercent": 80.3
           },
           "eventTiming": {
@@ -554,19 +554,19 @@
             "accuracyPercent": 72.5
           },
           "weatherRegimeNarrative": {
-            "sampleCount": 185,
-            "meanScore": 0.6324,
-            "accuracyPercent": 63.2
+            "sampleCount": 186,
+            "meanScore": 0.629,
+            "accuracyPercent": 62.9
           },
           "officialAlertHandling": {
-            "sampleCount": 171,
-            "meanScore": 0.9357,
+            "sampleCount": 172,
+            "meanScore": 0.936,
             "accuracyPercent": 93.6
           },
           "confidenceCalibration": {
-            "sampleCount": 187,
-            "meanScore": 0.9697,
-            "accuracyPercent": 97
+            "sampleCount": 188,
+            "meanScore": 0.969,
+            "accuracyPercent": 96.9
           }
         }
       }
@@ -701,46 +701,46 @@
         }
       },
       "72": {
-        "overallAccuracyPercent": 82.6,
+        "overallAccuracyPercent": 82.5,
         "categoryCoverage": "11/11",
         "availableCategoryCount": 11,
         "totalCategoryCount": 11,
         "weighting": "Each scored category receives equal weight; missing categories are excluded and disclosed through categoryCoverage.",
         "byCategory": {
           "temperature": {
-            "sampleCount": 568,
-            "meanScore": 0.6954,
-            "accuracyPercent": 69.5
+            "sampleCount": 576,
+            "meanScore": 0.6927,
+            "accuracyPercent": 69.3
           },
           "precipitation": {
-            "sampleCount": 142,
-            "meanScore": 0.8263,
-            "accuracyPercent": 82.6
+            "sampleCount": 144,
+            "meanScore": 0.8223,
+            "accuracyPercent": 82.2
           },
           "wind": {
-            "sampleCount": 111,
-            "meanScore": 0.8253,
-            "accuracyPercent": 82.5
+            "sampleCount": 113,
+            "meanScore": 0.8284,
+            "accuracyPercent": 82.8
           },
           "visibilityFog": {
-            "sampleCount": 126,
-            "meanScore": 0.6013,
-            "accuracyPercent": 60.1
+            "sampleCount": 128,
+            "meanScore": 0.6,
+            "accuracyPercent": 60
           },
           "cloudCover": {
-            "sampleCount": 124,
-            "meanScore": 0.9113,
+            "sampleCount": 126,
+            "meanScore": 0.9107,
             "accuracyPercent": 91.1
           },
           "thunder": {
-            "sampleCount": 126,
-            "meanScore": 0.9719,
+            "sampleCount": 128,
+            "meanScore": 0.9723,
             "accuracyPercent": 97.2
           },
           "hazards": {
-            "sampleCount": 126,
-            "meanScore": 0.8094,
-            "accuracyPercent": 80.9
+            "sampleCount": 128,
+            "meanScore": 0.8112,
+            "accuracyPercent": 81.1
           },
           "eventTiming": {
             "sampleCount": 77,
@@ -748,26 +748,26 @@
             "accuracyPercent": 78.2
           },
           "weatherRegimeNarrative": {
-            "sampleCount": 125,
-            "meanScore": 0.76,
-            "accuracyPercent": 76
+            "sampleCount": 127,
+            "meanScore": 0.748,
+            "accuracyPercent": 74.8
           },
           "officialAlertHandling": {
-            "sampleCount": 113,
-            "meanScore": 0.9292,
-            "accuracyPercent": 92.9
+            "sampleCount": 115,
+            "meanScore": 0.9304,
+            "accuracyPercent": 93
           },
           "confidenceCalibration": {
-            "sampleCount": 126,
-            "meanScore": 0.9771,
-            "accuracyPercent": 97.7
+            "sampleCount": 128,
+            "meanScore": 0.9763,
+            "accuracyPercent": 97.6
           }
         }
       }
     }
   },
   "models": {
-    "sampleCount": 2460,
+    "sampleCount": 2485,
     "availability": "Station-tagged model benchmarks are scored against that official station; legacy untagged benchmarks retain regional official-observation means.",
     "byModel": {
       "HRRR": {
@@ -1329,25 +1329,25 @@
         }
       },
       "GFS": {
-        "sampleCount": 438,
+        "sampleCount": 441,
         "highTemperatureMeanAbsoluteErrorF": 2.7,
         "lowTemperatureMeanAbsoluteErrorF": 3.7,
         "precipitationBrierScore": 0.2375,
         "byStation": {
           "KCEU": {
-            "sampleCount": 111,
+            "sampleCount": 112,
             "highTemperatureMeanAbsoluteErrorF": 2.8,
             "lowTemperatureMeanAbsoluteErrorF": 3.4,
             "precipitationBrierScore": 0.3008
           },
           "KDVK": {
-            "sampleCount": 126,
-            "highTemperatureMeanAbsoluteErrorF": 2.3,
+            "sampleCount": 127,
+            "highTemperatureMeanAbsoluteErrorF": 2.4,
             "lowTemperatureMeanAbsoluteErrorF": 4.5,
             "precipitationBrierScore": 0.1447
           },
           "KLEX": {
-            "sampleCount": 99,
+            "sampleCount": 100,
             "highTemperatureMeanAbsoluteErrorF": 2.5,
             "lowTemperatureMeanAbsoluteErrorF": 3.3,
             "precipitationBrierScore": 0.3015
@@ -1511,7 +1511,7 @@
             "precipitationBrierScore": 0
           },
           "72": {
-            "sampleCount": 65,
+            "sampleCount": 68,
             "highTemperatureMeanAbsoluteErrorF": 3.5,
             "lowTemperatureMeanAbsoluteErrorF": 4,
             "precipitationBrierScore": 0.1119
@@ -1543,7 +1543,7 @@
             "precipitationBrierScore": 0.1858
           },
           "dry-high-pressure": {
-            "sampleCount": 138,
+            "sampleCount": 139,
             "highTemperatureMeanAbsoluteErrorF": 2.2,
             "lowTemperatureMeanAbsoluteErrorF": 4.5,
             "precipitationBrierScore": 0.1847
@@ -1591,9 +1591,9 @@
             "precipitationBrierScore": 0.2278
           },
           "post-frontal-showers": {
-            "sampleCount": 21,
-            "highTemperatureMeanAbsoluteErrorF": 3.3,
-            "lowTemperatureMeanAbsoluteErrorF": 2.9,
+            "sampleCount": 23,
+            "highTemperatureMeanAbsoluteErrorF": 3.2,
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
             "precipitationBrierScore": 0.5001
           },
           "mixed-or-unspecified": {
@@ -2613,20 +2613,20 @@
         }
       },
       "RRFS": {
-        "sampleCount": 133,
+        "sampleCount": 135,
         "highTemperatureMeanAbsoluteErrorF": 3.3,
         "lowTemperatureMeanAbsoluteErrorF": 3.6,
         "precipitationBrierScore": 0.2197,
         "byStation": {
           "KCEU": {
-            "sampleCount": 60,
+            "sampleCount": 61,
             "highTemperatureMeanAbsoluteErrorF": 3.7,
             "lowTemperatureMeanAbsoluteErrorF": 2.8,
             "precipitationBrierScore": 0.2493
           },
           "KDVK": {
-            "sampleCount": 40,
-            "highTemperatureMeanAbsoluteErrorF": 3.1,
+            "sampleCount": 41,
+            "highTemperatureMeanAbsoluteErrorF": 3,
             "lowTemperatureMeanAbsoluteErrorF": 4.4,
             "precipitationBrierScore": 0.3175
           },
@@ -2711,9 +2711,9 @@
             "precipitationBrierScore": 0.3333
           },
           "72": {
-            "sampleCount": 29,
+            "sampleCount": 31,
             "highTemperatureMeanAbsoluteErrorF": 3.4,
-            "lowTemperatureMeanAbsoluteErrorF": 3.6,
+            "lowTemperatureMeanAbsoluteErrorF": 3.7,
             "precipitationBrierScore": 0.0127
           }
         },
@@ -2737,7 +2737,7 @@
             "precipitationBrierScore": 0.1687
           },
           "dry-high-pressure": {
-            "sampleCount": 33,
+            "sampleCount": 34,
             "highTemperatureMeanAbsoluteErrorF": 3.5,
             "lowTemperatureMeanAbsoluteErrorF": 3.4,
             "precipitationBrierScore": 0.2233
@@ -2749,9 +2749,9 @@
             "precipitationBrierScore": 0.4265
           },
           "post-frontal-showers": {
-            "sampleCount": 8,
-            "highTemperatureMeanAbsoluteErrorF": 2.7,
-            "lowTemperatureMeanAbsoluteErrorF": 2.5,
+            "sampleCount": 9,
+            "highTemperatureMeanAbsoluteErrorF": 2.5,
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
             "precipitationBrierScore": 0.518
           },
           "warm-ridge": {
@@ -2793,34 +2793,34 @@
         }
       },
       "NBM": {
-        "sampleCount": 201,
-        "highTemperatureMeanAbsoluteErrorF": 2.1,
+        "sampleCount": 205,
+        "highTemperatureMeanAbsoluteErrorF": 2.2,
         "lowTemperatureMeanAbsoluteErrorF": 3.2,
-        "precipitationBrierScore": 0.1792,
+        "precipitationBrierScore": 0.1875,
         "byStation": {
           "KCEU": {
-            "sampleCount": 79,
+            "sampleCount": 80,
             "highTemperatureMeanAbsoluteErrorF": 1.9,
             "lowTemperatureMeanAbsoluteErrorF": 3.2,
-            "precipitationBrierScore": 0.2146
+            "precipitationBrierScore": 0.2264
           },
           "KDVK": {
-            "sampleCount": 70,
+            "sampleCount": 71,
             "highTemperatureMeanAbsoluteErrorF": 2.3,
-            "lowTemperatureMeanAbsoluteErrorF": 3.1,
-            "precipitationBrierScore": 0.1551
+            "lowTemperatureMeanAbsoluteErrorF": 3,
+            "precipitationBrierScore": 0.1522
           },
           "KLEX": {
-            "sampleCount": 23,
+            "sampleCount": 24,
             "highTemperatureMeanAbsoluteErrorF": 2.1,
-            "lowTemperatureMeanAbsoluteErrorF": 2.6,
-            "precipitationBrierScore": 0.1513
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
+            "precipitationBrierScore": 0.1412
           },
           "KLQK": {
-            "sampleCount": 29,
-            "highTemperatureMeanAbsoluteErrorF": 2.7,
+            "sampleCount": 30,
+            "highTemperatureMeanAbsoluteErrorF": 2.8,
             "lowTemperatureMeanAbsoluteErrorF": 3.8,
-            "precipitationBrierScore": 0.1348
+            "precipitationBrierScore": 0.1898
           }
         },
         "byLeadTimeHours": {
@@ -2909,10 +2909,10 @@
             "precipitationBrierScore": 0.3188
           },
           "72": {
-            "sampleCount": 45,
+            "sampleCount": 49,
             "highTemperatureMeanAbsoluteErrorF": 2.8,
             "lowTemperatureMeanAbsoluteErrorF": 3.4,
-            "precipitationBrierScore": 0.1844
+            "precipitationBrierScore": 0.2245
           }
         },
         "byWeatherRegime": {
@@ -2935,10 +2935,10 @@
             "precipitationBrierScore": 0.1537
           },
           "dry-high-pressure": {
-            "sampleCount": 54,
+            "sampleCount": 56,
             "highTemperatureMeanAbsoluteErrorF": 2,
-            "lowTemperatureMeanAbsoluteErrorF": 2.8,
-            "precipitationBrierScore": 0.1862
+            "lowTemperatureMeanAbsoluteErrorF": 2.9,
+            "precipitationBrierScore": 0.2236
           },
           "pre-frontal-warm-sector": {
             "sampleCount": 13,
@@ -2947,10 +2947,10 @@
             "precipitationBrierScore": 0.3786
           },
           "post-frontal-showers": {
-            "sampleCount": 12,
+            "sampleCount": 14,
             "highTemperatureMeanAbsoluteErrorF": 2.6,
-            "lowTemperatureMeanAbsoluteErrorF": 3.7,
-            "precipitationBrierScore": 0.3136
+            "lowTemperatureMeanAbsoluteErrorF": 3.5,
+            "precipitationBrierScore": 0.2688
           },
           "warm-ridge": {
             "sampleCount": 6,
@@ -2991,19 +2991,19 @@
         }
       },
       "GEM-RDPS": {
-        "sampleCount": 98,
+        "sampleCount": 100,
         "highTemperatureMeanAbsoluteErrorF": 2.6,
         "lowTemperatureMeanAbsoluteErrorF": 3.2,
         "precipitationBrierScore": 0.3079,
         "byStation": {
           "KCEU": {
-            "sampleCount": 49,
+            "sampleCount": 50,
             "highTemperatureMeanAbsoluteErrorF": 3.3,
-            "lowTemperatureMeanAbsoluteErrorF": 2.6,
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
             "precipitationBrierScore": 0.3483
           },
           "KDVK": {
-            "sampleCount": 46,
+            "sampleCount": 47,
             "highTemperatureMeanAbsoluteErrorF": 1.9,
             "lowTemperatureMeanAbsoluteErrorF": 3.8,
             "precipitationBrierScore": 0.2017
@@ -3065,17 +3065,17 @@
             "precipitationBrierScore": 1
           },
           "72": {
-            "sampleCount": 28,
-            "highTemperatureMeanAbsoluteErrorF": 2.9,
-            "lowTemperatureMeanAbsoluteErrorF": 3.3,
+            "sampleCount": 30,
+            "highTemperatureMeanAbsoluteErrorF": 3,
+            "lowTemperatureMeanAbsoluteErrorF": 3.4,
             "precipitationBrierScore": null
           }
         },
         "byWeatherRegime": {
           "post-frontal-showers": {
-            "sampleCount": 5,
-            "highTemperatureMeanAbsoluteErrorF": 1.2,
-            "lowTemperatureMeanAbsoluteErrorF": 4.2,
+            "sampleCount": 6,
+            "highTemperatureMeanAbsoluteErrorF": 1.4,
+            "lowTemperatureMeanAbsoluteErrorF": 3.7,
             "precipitationBrierScore": 0.3025
           },
           "frontal": {
@@ -3091,9 +3091,9 @@
             "precipitationBrierScore": 0.3333
           },
           "dry-high-pressure": {
-            "sampleCount": 17,
-            "highTemperatureMeanAbsoluteErrorF": 2.6,
-            "lowTemperatureMeanAbsoluteErrorF": 3.6,
+            "sampleCount": 18,
+            "highTemperatureMeanAbsoluteErrorF": 2.8,
+            "lowTemperatureMeanAbsoluteErrorF": 3.8,
             "precipitationBrierScore": 0.5
           },
           "warm-ridge": {
@@ -3147,21 +3147,21 @@
         }
       },
       "GEM-GDPS": {
-        "sampleCount": 104,
+        "sampleCount": 106,
         "highTemperatureMeanAbsoluteErrorF": 3,
-        "lowTemperatureMeanAbsoluteErrorF": 3.3,
+        "lowTemperatureMeanAbsoluteErrorF": 3.4,
         "precipitationBrierScore": 0.3312,
         "byStation": {
           "KCEU": {
-            "sampleCount": 52,
-            "highTemperatureMeanAbsoluteErrorF": 4,
-            "lowTemperatureMeanAbsoluteErrorF": 2.7,
+            "sampleCount": 53,
+            "highTemperatureMeanAbsoluteErrorF": 4.1,
+            "lowTemperatureMeanAbsoluteErrorF": 2.9,
             "precipitationBrierScore": 0.2119
           },
           "KDVK": {
-            "sampleCount": 49,
+            "sampleCount": 50,
             "highTemperatureMeanAbsoluteErrorF": 2,
-            "lowTemperatureMeanAbsoluteErrorF": 4,
+            "lowTemperatureMeanAbsoluteErrorF": 3.9,
             "precipitationBrierScore": 0.4944
           },
           "regional-mean": {
@@ -3221,17 +3221,17 @@
             "precipitationBrierScore": 0.3633
           },
           "72": {
-            "sampleCount": 30,
-            "highTemperatureMeanAbsoluteErrorF": 3.3,
-            "lowTemperatureMeanAbsoluteErrorF": 3.7,
+            "sampleCount": 32,
+            "highTemperatureMeanAbsoluteErrorF": 3.4,
+            "lowTemperatureMeanAbsoluteErrorF": 3.8,
             "precipitationBrierScore": 0.4251
           }
         },
         "byWeatherRegime": {
           "post-frontal-showers": {
-            "sampleCount": 4,
+            "sampleCount": 5,
             "highTemperatureMeanAbsoluteErrorF": 1.5,
-            "lowTemperatureMeanAbsoluteErrorF": 2.1,
+            "lowTemperatureMeanAbsoluteErrorF": 2,
             "precipitationBrierScore": 0.2025
           },
           "frontal": {
@@ -3247,9 +3247,9 @@
             "precipitationBrierScore": 0.4221
           },
           "dry-high-pressure": {
-            "sampleCount": 19,
-            "highTemperatureMeanAbsoluteErrorF": 2.7,
-            "lowTemperatureMeanAbsoluteErrorF": 3.5,
+            "sampleCount": 20,
+            "highTemperatureMeanAbsoluteErrorF": 2.9,
+            "lowTemperatureMeanAbsoluteErrorF": 3.9,
             "precipitationBrierScore": 0.6872
           },
           "warm-ridge": {
@@ -3303,21 +3303,21 @@
         }
       },
       "AIFS": {
-        "sampleCount": 41,
-        "highTemperatureMeanAbsoluteErrorF": 2.4,
+        "sampleCount": 43,
+        "highTemperatureMeanAbsoluteErrorF": 2.5,
         "lowTemperatureMeanAbsoluteErrorF": 3.2,
         "precipitationBrierScore": 0.224,
         "byStation": {
           "KCEU": {
-            "sampleCount": 22,
-            "highTemperatureMeanAbsoluteErrorF": 3,
+            "sampleCount": 23,
+            "highTemperatureMeanAbsoluteErrorF": 3.2,
             "lowTemperatureMeanAbsoluteErrorF": 2.5,
             "precipitationBrierScore": 0.2681
           },
           "KDVK": {
-            "sampleCount": 19,
-            "highTemperatureMeanAbsoluteErrorF": 1.7,
-            "lowTemperatureMeanAbsoluteErrorF": 4,
+            "sampleCount": 20,
+            "highTemperatureMeanAbsoluteErrorF": 1.6,
+            "lowTemperatureMeanAbsoluteErrorF": 3.9,
             "precipitationBrierScore": 0.1579
           }
         },
@@ -3371,16 +3371,16 @@
             "precipitationBrierScore": 1
           },
           "72": {
-            "sampleCount": 8,
-            "highTemperatureMeanAbsoluteErrorF": 2.6,
-            "lowTemperatureMeanAbsoluteErrorF": 2.8,
+            "sampleCount": 10,
+            "highTemperatureMeanAbsoluteErrorF": 2.7,
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
             "precipitationBrierScore": 0.025
           }
         },
         "byWeatherRegime": {
           "post-frontal-showers": {
-            "sampleCount": 5,
-            "highTemperatureMeanAbsoluteErrorF": 1.8,
+            "sampleCount": 6,
+            "highTemperatureMeanAbsoluteErrorF": 1.5,
             "lowTemperatureMeanAbsoluteErrorF": 2,
             "precipitationBrierScore": 0.3025
           },
@@ -3397,9 +3397,9 @@
             "precipitationBrierScore": 0.26
           },
           "dry-high-pressure": {
-            "sampleCount": 6,
-            "highTemperatureMeanAbsoluteErrorF": 2,
-            "lowTemperatureMeanAbsoluteErrorF": 2.4,
+            "sampleCount": 7,
+            "highTemperatureMeanAbsoluteErrorF": 2.6,
+            "lowTemperatureMeanAbsoluteErrorF": 2.3,
             "precipitationBrierScore": 0.5
           },
           "warm-ridge": {
@@ -3447,21 +3447,21 @@
         }
       },
       "AIGFS": {
-        "sampleCount": 41,
-        "highTemperatureMeanAbsoluteErrorF": 3.2,
-        "lowTemperatureMeanAbsoluteErrorF": 3.2,
+        "sampleCount": 43,
+        "highTemperatureMeanAbsoluteErrorF": 3.1,
+        "lowTemperatureMeanAbsoluteErrorF": 3.1,
         "precipitationBrierScore": 0.2148,
         "byStation": {
           "KCEU": {
-            "sampleCount": 22,
+            "sampleCount": 23,
             "highTemperatureMeanAbsoluteErrorF": 3.7,
-            "lowTemperatureMeanAbsoluteErrorF": 2.5,
+            "lowTemperatureMeanAbsoluteErrorF": 2.4,
             "precipitationBrierScore": 0.2528
           },
           "KDVK": {
-            "sampleCount": 19,
-            "highTemperatureMeanAbsoluteErrorF": 2.5,
-            "lowTemperatureMeanAbsoluteErrorF": 4,
+            "sampleCount": 20,
+            "highTemperatureMeanAbsoluteErrorF": 2.3,
+            "lowTemperatureMeanAbsoluteErrorF": 3.9,
             "precipitationBrierScore": 0.1579
           }
         },
@@ -3515,17 +3515,17 @@
             "precipitationBrierScore": 1
           },
           "72": {
-            "sampleCount": 8,
-            "highTemperatureMeanAbsoluteErrorF": 2.6,
-            "lowTemperatureMeanAbsoluteErrorF": 2.6,
+            "sampleCount": 10,
+            "highTemperatureMeanAbsoluteErrorF": 2.4,
+            "lowTemperatureMeanAbsoluteErrorF": 2.3,
             "precipitationBrierScore": 0.025
           }
         },
         "byWeatherRegime": {
           "post-frontal-showers": {
-            "sampleCount": 5,
-            "highTemperatureMeanAbsoluteErrorF": 1.5,
-            "lowTemperatureMeanAbsoluteErrorF": 2.3,
+            "sampleCount": 6,
+            "highTemperatureMeanAbsoluteErrorF": 1.3,
+            "lowTemperatureMeanAbsoluteErrorF": 2.2,
             "precipitationBrierScore": 0.3025
           },
           "frontal": {
@@ -3541,9 +3541,9 @@
             "precipitationBrierScore": 0.26
           },
           "dry-high-pressure": {
-            "sampleCount": 6,
-            "highTemperatureMeanAbsoluteErrorF": 1.5,
-            "lowTemperatureMeanAbsoluteErrorF": 3.1,
+            "sampleCount": 7,
+            "highTemperatureMeanAbsoluteErrorF": 1.8,
+            "lowTemperatureMeanAbsoluteErrorF": 2.8,
             "precipitationBrierScore": 0.5
           },
           "warm-ridge": {
@@ -3591,19 +3591,19 @@
         }
       },
       "REFS": {
-        "sampleCount": 50,
+        "sampleCount": 52,
         "highTemperatureMeanAbsoluteErrorF": 2.7,
         "lowTemperatureMeanAbsoluteErrorF": 3.2,
         "precipitationBrierScore": 0.3336,
         "byStation": {
           "KCEU": {
-            "sampleCount": 23,
-            "highTemperatureMeanAbsoluteErrorF": 3.6,
+            "sampleCount": 24,
+            "highTemperatureMeanAbsoluteErrorF": 3.7,
             "lowTemperatureMeanAbsoluteErrorF": 2.4,
             "precipitationBrierScore": 0.3333
           },
           "KDVK": {
-            "sampleCount": 23,
+            "sampleCount": 24,
             "highTemperatureMeanAbsoluteErrorF": 1.6,
             "lowTemperatureMeanAbsoluteErrorF": 4.1,
             "precipitationBrierScore": 0.4455
@@ -3659,15 +3659,15 @@
             "precipitationBrierScore": 0.5
           },
           "72": {
-            "sampleCount": 2,
-            "highTemperatureMeanAbsoluteErrorF": 1.1,
+            "sampleCount": 4,
+            "highTemperatureMeanAbsoluteErrorF": 2.4,
             "lowTemperatureMeanAbsoluteErrorF": null,
             "precipitationBrierScore": null
           }
         },
         "byWeatherRegime": {
           "post-frontal-showers": {
-            "sampleCount": 5,
+            "sampleCount": 6,
             "highTemperatureMeanAbsoluteErrorF": 1.2,
             "lowTemperatureMeanAbsoluteErrorF": 2.4,
             "precipitationBrierScore": 0.6682
@@ -3685,8 +3685,8 @@
             "precipitationBrierScore": 0.4
           },
           "dry-high-pressure": {
-            "sampleCount": 8,
-            "highTemperatureMeanAbsoluteErrorF": 2.7,
+            "sampleCount": 9,
+            "highTemperatureMeanAbsoluteErrorF": 3,
             "lowTemperatureMeanAbsoluteErrorF": 3.5,
             "precipitationBrierScore": 0
           },
@@ -3741,34 +3741,34 @@
         }
       },
       "NWS point forecast": {
-        "sampleCount": 105,
+        "sampleCount": 109,
         "highTemperatureMeanAbsoluteErrorF": 2.5,
-        "lowTemperatureMeanAbsoluteErrorF": 2.8,
-        "precipitationBrierScore": 0.1584,
+        "lowTemperatureMeanAbsoluteErrorF": 2.9,
+        "precipitationBrierScore": 0.1704,
         "byStation": {
           "KCEU": {
-            "sampleCount": 43,
+            "sampleCount": 44,
             "highTemperatureMeanAbsoluteErrorF": 2.1,
-            "lowTemperatureMeanAbsoluteErrorF": 3.2,
-            "precipitationBrierScore": 0.1792
+            "lowTemperatureMeanAbsoluteErrorF": 3.3,
+            "precipitationBrierScore": 0.1974
           },
           "KDVK": {
-            "sampleCount": 43,
+            "sampleCount": 44,
             "highTemperatureMeanAbsoluteErrorF": 2.9,
             "lowTemperatureMeanAbsoluteErrorF": 2.5,
-            "precipitationBrierScore": 0.1144
+            "precipitationBrierScore": 0.1118
           },
           "KLEX": {
-            "sampleCount": 8,
-            "highTemperatureMeanAbsoluteErrorF": 2,
-            "lowTemperatureMeanAbsoluteErrorF": 2.4,
-            "precipitationBrierScore": 0.1965
+            "sampleCount": 9,
+            "highTemperatureMeanAbsoluteErrorF": 2.1,
+            "lowTemperatureMeanAbsoluteErrorF": 2.5,
+            "precipitationBrierScore": 0.1747
           },
           "KLQK": {
-            "sampleCount": 11,
-            "highTemperatureMeanAbsoluteErrorF": 2.8,
-            "lowTemperatureMeanAbsoluteErrorF": 2.5,
-            "precipitationBrierScore": 0.2214
+            "sampleCount": 12,
+            "highTemperatureMeanAbsoluteErrorF": 3,
+            "lowTemperatureMeanAbsoluteErrorF": 2.6,
+            "precipitationBrierScore": 0.283
           }
         },
         "byLeadTimeHours": {
@@ -3785,10 +3785,10 @@
             "precipitationBrierScore": 0.1974
           },
           "72": {
-            "sampleCount": 33,
-            "highTemperatureMeanAbsoluteErrorF": 2.6,
-            "lowTemperatureMeanAbsoluteErrorF": 3.1,
-            "precipitationBrierScore": 0.1525
+            "sampleCount": 37,
+            "highTemperatureMeanAbsoluteErrorF": 2.7,
+            "lowTemperatureMeanAbsoluteErrorF": 3.2,
+            "precipitationBrierScore": 0.1885
           }
         },
         "byWeatherRegime": {
@@ -3811,10 +3811,10 @@
             "precipitationBrierScore": 0
           },
           "dry-high-pressure": {
-            "sampleCount": 18,
-            "highTemperatureMeanAbsoluteErrorF": 1.3,
-            "lowTemperatureMeanAbsoluteErrorF": 2.4,
-            "precipitationBrierScore": 0.2157
+            "sampleCount": 20,
+            "highTemperatureMeanAbsoluteErrorF": 1.6,
+            "lowTemperatureMeanAbsoluteErrorF": 2.7,
+            "precipitationBrierScore": 0.2912
           },
           "frontal": {
             "sampleCount": 12,
@@ -3853,10 +3853,10 @@
             "precipitationBrierScore": 0.8836
           },
           "post-frontal-showers": {
-            "sampleCount": 5,
-            "highTemperatureMeanAbsoluteErrorF": 4,
-            "lowTemperatureMeanAbsoluteErrorF": 4.9,
-            "precipitationBrierScore": 0.2643
+            "sampleCount": 7,
+            "highTemperatureMeanAbsoluteErrorF": 3.8,
+            "lowTemperatureMeanAbsoluteErrorF": 4.3,
+            "precipitationBrierScore": 0.1889
           },
           "cloudy-low-pressure": {
             "sampleCount": 4,
@@ -3867,19 +3867,19 @@
         }
       },
       "WOOF-NAM": {
-        "sampleCount": 68,
+        "sampleCount": 70,
         "highTemperatureMeanAbsoluteErrorF": 3.5,
-        "lowTemperatureMeanAbsoluteErrorF": 3.9,
+        "lowTemperatureMeanAbsoluteErrorF": 3.8,
         "precipitationBrierScore": null,
         "byStation": {
           "KCEU": {
-            "sampleCount": 34,
+            "sampleCount": 35,
             "highTemperatureMeanAbsoluteErrorF": 4.7,
-            "lowTemperatureMeanAbsoluteErrorF": 4,
+            "lowTemperatureMeanAbsoluteErrorF": 3.9,
             "precipitationBrierScore": null
           },
           "KDVK": {
-            "sampleCount": 34,
+            "sampleCount": 35,
             "highTemperatureMeanAbsoluteErrorF": 2.2,
             "lowTemperatureMeanAbsoluteErrorF": 3.8,
             "precipitationBrierScore": null
@@ -3899,9 +3899,9 @@
             "precipitationBrierScore": null
           },
           "72": {
-            "sampleCount": 20,
-            "highTemperatureMeanAbsoluteErrorF": 3.8,
-            "lowTemperatureMeanAbsoluteErrorF": 4.6,
+            "sampleCount": 22,
+            "highTemperatureMeanAbsoluteErrorF": 3.7,
+            "lowTemperatureMeanAbsoluteErrorF": 4.5,
             "precipitationBrierScore": null
           }
         },
@@ -3937,9 +3937,9 @@
             "precipitationBrierScore": null
           },
           "dry-high-pressure": {
-            "sampleCount": 12,
-            "highTemperatureMeanAbsoluteErrorF": 2.8,
-            "lowTemperatureMeanAbsoluteErrorF": 5.3,
+            "sampleCount": 13,
+            "highTemperatureMeanAbsoluteErrorF": 3,
+            "lowTemperatureMeanAbsoluteErrorF": 5,
             "precipitationBrierScore": null
           },
           "stratiform-precipitation": {
@@ -3961,9 +3961,9 @@
             "precipitationBrierScore": null
           },
           "post-frontal-showers": {
-            "sampleCount": 2,
-            "highTemperatureMeanAbsoluteErrorF": 2,
-            "lowTemperatureMeanAbsoluteErrorF": 0.4,
+            "sampleCount": 3,
+            "highTemperatureMeanAbsoluteErrorF": 1.5,
+            "lowTemperatureMeanAbsoluteErrorF": 1.4,
             "precipitationBrierScore": null
           },
           "cloudy-low-pressure": {
@@ -3977,28 +3977,28 @@
     },
     "byStation": {
       "KCEU": {
-        "sampleCount": 760,
+        "sampleCount": 770,
         "highTemperatureMeanAbsoluteErrorF": 2.9,
         "lowTemperatureMeanAbsoluteErrorF": 3,
-        "precipitationBrierScore": 0.2924
+        "precipitationBrierScore": 0.2956
       },
       "KDVK": {
-        "sampleCount": 840,
+        "sampleCount": 850,
         "highTemperatureMeanAbsoluteErrorF": 2.3,
-        "lowTemperatureMeanAbsoluteErrorF": 4.2,
-        "precipitationBrierScore": 0.1506
+        "lowTemperatureMeanAbsoluteErrorF": 4.1,
+        "precipitationBrierScore": 0.1497
       },
       "KLEX": {
-        "sampleCount": 403,
+        "sampleCount": 406,
         "highTemperatureMeanAbsoluteErrorF": 2.9,
         "lowTemperatureMeanAbsoluteErrorF": 3.5,
-        "precipitationBrierScore": 0.2896
+        "precipitationBrierScore": 0.2867
       },
       "KLQK": {
-        "sampleCount": 40,
+        "sampleCount": 42,
         "highTemperatureMeanAbsoluteErrorF": 2.8,
-        "lowTemperatureMeanAbsoluteErrorF": 3.4,
-        "precipitationBrierScore": 0.1729
+        "lowTemperatureMeanAbsoluteErrorF": 3.5,
+        "precipitationBrierScore": 0.2312
       },
       "regional-mean": {
         "sampleCount": 417,
@@ -4261,10 +4261,10 @@
         "precipitationBrierScore": null
       },
       "72": {
-        "sampleCount": 327,
+        "sampleCount": 352,
         "highTemperatureMeanAbsoluteErrorF": 3.1,
         "lowTemperatureMeanAbsoluteErrorF": 3.6,
-        "precipitationBrierScore": 0.1486
+        "precipitationBrierScore": 0.1682
       }
     },
     "recommendedWeightsByWeatherRegime": {
@@ -4413,7 +4413,7 @@
           },
           {
             "model": "GFS",
-            "sampleCount": 138,
+            "sampleCount": 139,
             "weight": 0.062
           },
           {
@@ -4438,47 +4438,47 @@
           },
           {
             "model": "RRFS",
-            "sampleCount": 33,
+            "sampleCount": 34,
             "weight": 0.062
           },
           {
             "model": "NBM",
-            "sampleCount": 54,
+            "sampleCount": 56,
             "weight": 0.062
           },
           {
             "model": "GEM-RDPS",
-            "sampleCount": 17,
-            "weight": 0.062
-          },
-          {
-            "model": "GEM-GDPS",
-            "sampleCount": 19,
-            "weight": 0.062
-          },
-          {
-            "model": "AIFS",
-            "sampleCount": 6,
-            "weight": 0.062
-          },
-          {
-            "model": "AIGFS",
-            "sampleCount": 6,
-            "weight": 0.062
-          },
-          {
-            "model": "REFS",
-            "sampleCount": 8,
-            "weight": 0.062
-          },
-          {
-            "model": "NWS point forecast",
             "sampleCount": 18,
             "weight": 0.062
           },
           {
+            "model": "GEM-GDPS",
+            "sampleCount": 20,
+            "weight": 0.062
+          },
+          {
+            "model": "AIFS",
+            "sampleCount": 7,
+            "weight": 0.062
+          },
+          {
+            "model": "AIGFS",
+            "sampleCount": 7,
+            "weight": 0.062
+          },
+          {
+            "model": "REFS",
+            "sampleCount": 9,
+            "weight": 0.062
+          },
+          {
+            "model": "NWS point forecast",
+            "sampleCount": 20,
+            "weight": 0.062
+          },
+          {
             "model": "WOOF-NAM",
-            "sampleCount": 12,
+            "sampleCount": 13,
             "weight": 0.062
           }
         ]
@@ -4773,68 +4773,73 @@
         "weights": [
           {
             "model": "GFS",
-            "sampleCount": 21,
-            "weight": 0.077
+            "sampleCount": 23,
+            "weight": 0.071
           },
           {
             "model": "ECMWF IFS",
             "sampleCount": 17,
-            "weight": 0.077
+            "weight": 0.071
           },
           {
             "model": "HRRR",
             "sampleCount": 11,
-            "weight": 0.077
+            "weight": 0.071
           },
           {
             "model": "GEFS",
             "sampleCount": 13,
-            "weight": 0.077
+            "weight": 0.071
           },
           {
             "model": "RRFS",
-            "sampleCount": 8,
-            "weight": 0.077
+            "sampleCount": 9,
+            "weight": 0.071
           },
           {
             "model": "NBM",
-            "sampleCount": 12,
-            "weight": 0.077
+            "sampleCount": 14,
+            "weight": 0.071
           },
           {
             "model": "RAP",
             "sampleCount": 10,
-            "weight": 0.077
+            "weight": 0.071
           },
           {
             "model": "GEM-RDPS",
-            "sampleCount": 5,
-            "weight": 0.077
+            "sampleCount": 6,
+            "weight": 0.071
           },
           {
             "model": "GEM-GDPS",
-            "sampleCount": 4,
-            "weight": 0.077
+            "sampleCount": 5,
+            "weight": 0.071
           },
           {
             "model": "AIFS",
-            "sampleCount": 5,
-            "weight": 0.077
+            "sampleCount": 6,
+            "weight": 0.071
           },
           {
             "model": "AIGFS",
-            "sampleCount": 5,
-            "weight": 0.077
+            "sampleCount": 6,
+            "weight": 0.071
           },
           {
             "model": "REFS",
-            "sampleCount": 5,
-            "weight": 0.077
+            "sampleCount": 6,
+            "weight": 0.071
           },
           {
             "model": "NWS point forecast",
-            "sampleCount": 5,
-            "weight": 0.077
+            "sampleCount": 7,
+            "weight": 0.071
+          },
+          {
+            "model": "WOOF-NAM",
+            "sampleCount": 3,
+            "weight": 0.071
           }
         ]
       },
@@ -5517,68 +5522,73 @@
           "weights": [
             {
               "model": "GFS",
-              "sampleCount": 20,
-              "weight": 0.077
+              "sampleCount": 22,
+              "weight": 0.071
             },
             {
               "model": "ECMWF IFS",
               "sampleCount": 16,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "HRRR",
               "sampleCount": 10,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "GEFS",
               "sampleCount": 12,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "RRFS",
-              "sampleCount": 8,
-              "weight": 0.077
+              "sampleCount": 9,
+              "weight": 0.071
             },
             {
               "model": "NBM",
-              "sampleCount": 12,
-              "weight": 0.077
+              "sampleCount": 14,
+              "weight": 0.071
             },
             {
               "model": "RAP",
               "sampleCount": 10,
-              "weight": 0.078
+              "weight": 0.071
             },
             {
               "model": "GEM-RDPS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "GEM-GDPS",
-              "sampleCount": 4,
-              "weight": 0.077
+              "sampleCount": 5,
+              "weight": 0.071
             },
             {
               "model": "AIFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "AIGFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "REFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "NWS point forecast",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 7,
+              "weight": 0.071
+            },
+            {
+              "model": "WOOF-NAM",
+              "sampleCount": 3,
+              "weight": 0.071
             }
           ]
         },
@@ -5901,7 +5911,7 @@
             },
             {
               "model": "GFS",
-              "sampleCount": 59,
+              "sampleCount": 60,
               "weight": 0.062
             },
             {
@@ -5921,47 +5931,47 @@
             },
             {
               "model": "RRFS",
-              "sampleCount": 23,
+              "sampleCount": 24,
               "weight": 0.062
             },
             {
               "model": "NBM",
-              "sampleCount": 34,
+              "sampleCount": 36,
               "weight": 0.062
             },
             {
               "model": "GEM-RDPS",
-              "sampleCount": 13,
-              "weight": 0.062
-            },
-            {
-              "model": "GEM-GDPS",
-              "sampleCount": 13,
-              "weight": 0.062
-            },
-            {
-              "model": "AIFS",
-              "sampleCount": 6,
-              "weight": 0.062
-            },
-            {
-              "model": "AIGFS",
-              "sampleCount": 6,
-              "weight": 0.062
-            },
-            {
-              "model": "REFS",
-              "sampleCount": 5,
-              "weight": 0.062
-            },
-            {
-              "model": "NWS point forecast",
               "sampleCount": 14,
               "weight": 0.062
             },
             {
+              "model": "GEM-GDPS",
+              "sampleCount": 14,
+              "weight": 0.062
+            },
+            {
+              "model": "AIFS",
+              "sampleCount": 7,
+              "weight": 0.062
+            },
+            {
+              "model": "AIGFS",
+              "sampleCount": 7,
+              "weight": 0.062
+            },
+            {
+              "model": "REFS",
+              "sampleCount": 6,
+              "weight": 0.062
+            },
+            {
+              "model": "NWS point forecast",
+              "sampleCount": 16,
+              "weight": 0.062
+            },
+            {
               "model": "WOOF-NAM",
-              "sampleCount": 8,
+              "sampleCount": 9,
               "weight": 0.062
             }
           ]
@@ -6362,7 +6372,7 @@
         "region": "kentucky",
         "station": "KDVK",
         "metric": "high",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": -0.9,
         "meanAbsoluteErrorF": 2.3,
         "status": "monitoring",
@@ -6372,7 +6382,7 @@
         "region": "kentucky",
         "station": "KDVK",
         "metric": "low",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": -1.9,
         "meanAbsoluteErrorF": 3.3,
         "status": "recommended",
@@ -6382,7 +6392,7 @@
         "region": "kentucky",
         "station": "KLEX",
         "metric": "high",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": 0.4,
         "meanAbsoluteErrorF": 2.4,
         "status": "monitoring",
@@ -6392,7 +6402,7 @@
         "region": "kentucky",
         "station": "KLEX",
         "metric": "low",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": -0.4,
         "meanAbsoluteErrorF": 2.5,
         "status": "monitoring",
@@ -6402,7 +6412,7 @@
         "region": "upstate",
         "station": "KCEU",
         "metric": "high",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": 0,
         "meanAbsoluteErrorF": 2,
         "status": "monitoring",
@@ -6412,7 +6422,7 @@
         "region": "upstate",
         "station": "KCEU",
         "metric": "low",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": 2,
         "meanAbsoluteErrorF": 3.2,
         "status": "recommended",
@@ -6422,9 +6432,9 @@
         "region": "upstate",
         "station": "KLQK",
         "metric": "high",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": 0.8,
-        "meanAbsoluteErrorF": 2.4,
+        "meanAbsoluteErrorF": 2.5,
         "status": "monitoring",
         "suggestedAdjustmentF": 0
       },
@@ -6432,7 +6442,7 @@
         "region": "upstate",
         "station": "KLQK",
         "metric": "low",
-        "sampleCount": 214,
+        "sampleCount": 215,
         "meanErrorF": -3.4,
         "meanAbsoluteErrorF": 5,
         "status": "recommended",
@@ -6486,17 +6496,17 @@
         "72": {
           "all": {
             "status": "recommended",
-            "sampleCount": 568,
+            "sampleCount": 576,
             "recommendedWidthF": 7
           },
           "high": {
             "status": "recommended",
-            "sampleCount": 284,
+            "sampleCount": 288,
             "recommendedWidthF": 6
           },
           "low": {
             "status": "recommended",
-            "sampleCount": 284,
+            "sampleCount": 288,
             "recommendedWidthF": 10
           }
         }
@@ -6530,12 +6540,12 @@
           "72": {
             "high": {
               "status": "recommended",
-              "sampleCount": 142,
-              "recommendedWidthF": 7
+              "sampleCount": 144,
+              "recommendedWidthF": 6
             },
             "low": {
               "status": "recommended",
-              "sampleCount": 142,
+              "sampleCount": 144,
               "recommendedWidthF": 8
             }
           }
@@ -6568,12 +6578,12 @@
           "72": {
             "high": {
               "status": "recommended",
-              "sampleCount": 142,
+              "sampleCount": 144,
               "recommendedWidthF": 6
             },
             "low": {
               "status": "recommended",
-              "sampleCount": 142,
+              "sampleCount": 144,
               "recommendedWidthF": 10
             }
           }
@@ -6732,7 +6742,7 @@
             },
             {
               "model": "GFS",
-              "sampleCount": 138,
+              "sampleCount": 139,
               "weight": 0.062
             },
             {
@@ -6757,47 +6767,47 @@
             },
             {
               "model": "RRFS",
-              "sampleCount": 33,
+              "sampleCount": 34,
               "weight": 0.062
             },
             {
               "model": "NBM",
-              "sampleCount": 54,
+              "sampleCount": 56,
               "weight": 0.062
             },
             {
               "model": "GEM-RDPS",
-              "sampleCount": 17,
-              "weight": 0.062
-            },
-            {
-              "model": "GEM-GDPS",
-              "sampleCount": 19,
-              "weight": 0.062
-            },
-            {
-              "model": "AIFS",
-              "sampleCount": 6,
-              "weight": 0.062
-            },
-            {
-              "model": "AIGFS",
-              "sampleCount": 6,
-              "weight": 0.062
-            },
-            {
-              "model": "REFS",
-              "sampleCount": 8,
-              "weight": 0.062
-            },
-            {
-              "model": "NWS point forecast",
               "sampleCount": 18,
               "weight": 0.062
             },
             {
+              "model": "GEM-GDPS",
+              "sampleCount": 20,
+              "weight": 0.062
+            },
+            {
+              "model": "AIFS",
+              "sampleCount": 7,
+              "weight": 0.062
+            },
+            {
+              "model": "AIGFS",
+              "sampleCount": 7,
+              "weight": 0.062
+            },
+            {
+              "model": "REFS",
+              "sampleCount": 9,
+              "weight": 0.062
+            },
+            {
+              "model": "NWS point forecast",
+              "sampleCount": 20,
+              "weight": 0.062
+            },
+            {
               "model": "WOOF-NAM",
-              "sampleCount": 12,
+              "sampleCount": 13,
               "weight": 0.062
             }
           ]
@@ -7092,68 +7102,73 @@
           "weights": [
             {
               "model": "GFS",
-              "sampleCount": 21,
-              "weight": 0.077
+              "sampleCount": 23,
+              "weight": 0.071
             },
             {
               "model": "ECMWF IFS",
               "sampleCount": 17,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "HRRR",
               "sampleCount": 11,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "GEFS",
               "sampleCount": 13,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "RRFS",
-              "sampleCount": 8,
-              "weight": 0.077
+              "sampleCount": 9,
+              "weight": 0.071
             },
             {
               "model": "NBM",
-              "sampleCount": 12,
-              "weight": 0.077
+              "sampleCount": 14,
+              "weight": 0.071
             },
             {
               "model": "RAP",
               "sampleCount": 10,
-              "weight": 0.077
+              "weight": 0.071
             },
             {
               "model": "GEM-RDPS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "GEM-GDPS",
-              "sampleCount": 4,
-              "weight": 0.077
+              "sampleCount": 5,
+              "weight": 0.071
             },
             {
               "model": "AIFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "AIGFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "REFS",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 6,
+              "weight": 0.071
             },
             {
               "model": "NWS point forecast",
-              "sampleCount": 5,
-              "weight": 0.077
+              "sampleCount": 7,
+              "weight": 0.071
+            },
+            {
+              "model": "WOOF-NAM",
+              "sampleCount": 3,
+              "weight": 0.071
             }
           ]
         },
@@ -7836,68 +7851,73 @@
             "weights": [
               {
                 "model": "GFS",
-                "sampleCount": 20,
-                "weight": 0.077
+                "sampleCount": 22,
+                "weight": 0.071
               },
               {
                 "model": "ECMWF IFS",
                 "sampleCount": 16,
-                "weight": 0.077
+                "weight": 0.071
               },
               {
                 "model": "HRRR",
                 "sampleCount": 10,
-                "weight": 0.077
+                "weight": 0.071
               },
               {
                 "model": "GEFS",
                 "sampleCount": 12,
-                "weight": 0.077
+                "weight": 0.071
               },
               {
                 "model": "RRFS",
-                "sampleCount": 8,
-                "weight": 0.077
+                "sampleCount": 9,
+                "weight": 0.071
               },
               {
                 "model": "NBM",
-                "sampleCount": 12,
-                "weight": 0.077
+                "sampleCount": 14,
+                "weight": 0.071
               },
               {
                 "model": "RAP",
                 "sampleCount": 10,
-                "weight": 0.078
+                "weight": 0.071
               },
               {
                 "model": "GEM-RDPS",
-                "sampleCount": 5,
-                "weight": 0.077
+                "sampleCount": 6,
+                "weight": 0.071
               },
               {
                 "model": "GEM-GDPS",
-                "sampleCount": 4,
-                "weight": 0.077
+                "sampleCount": 5,
+                "weight": 0.071
               },
               {
                 "model": "AIFS",
-                "sampleCount": 5,
-                "weight": 0.077
+                "sampleCount": 6,
+                "weight": 0.071
               },
               {
                 "model": "AIGFS",
-                "sampleCount": 5,
-                "weight": 0.077
+                "sampleCount": 6,
+                "weight": 0.071
               },
               {
                 "model": "REFS",
-                "sampleCount": 5,
-                "weight": 0.077
+                "sampleCount": 6,
+                "weight": 0.071
               },
               {
                 "model": "NWS point forecast",
-                "sampleCount": 5,
-                "weight": 0.077
+                "sampleCount": 7,
+                "weight": 0.071
+              },
+              {
+                "model": "WOOF-NAM",
+                "sampleCount": 3,
+                "weight": 0.071
               }
             ]
           },
@@ -8220,7 +8240,7 @@
               },
               {
                 "model": "GFS",
-                "sampleCount": 59,
+                "sampleCount": 60,
                 "weight": 0.062
               },
               {
@@ -8240,47 +8260,47 @@
               },
               {
                 "model": "RRFS",
-                "sampleCount": 23,
+                "sampleCount": 24,
                 "weight": 0.062
               },
               {
                 "model": "NBM",
-                "sampleCount": 34,
+                "sampleCount": 36,
                 "weight": 0.062
               },
               {
                 "model": "GEM-RDPS",
-                "sampleCount": 13,
-                "weight": 0.062
-              },
-              {
-                "model": "GEM-GDPS",
-                "sampleCount": 13,
-                "weight": 0.062
-              },
-              {
-                "model": "AIFS",
-                "sampleCount": 6,
-                "weight": 0.062
-              },
-              {
-                "model": "AIGFS",
-                "sampleCount": 6,
-                "weight": 0.062
-              },
-              {
-                "model": "REFS",
-                "sampleCount": 5,
-                "weight": 0.062
-              },
-              {
-                "model": "NWS point forecast",
                 "sampleCount": 14,
                 "weight": 0.062
               },
               {
+                "model": "GEM-GDPS",
+                "sampleCount": 14,
+                "weight": 0.062
+              },
+              {
+                "model": "AIFS",
+                "sampleCount": 7,
+                "weight": 0.062
+              },
+              {
+                "model": "AIGFS",
+                "sampleCount": 7,
+                "weight": 0.062
+              },
+              {
+                "model": "REFS",
+                "sampleCount": 6,
+                "weight": 0.062
+              },
+              {
+                "model": "NWS point forecast",
+                "sampleCount": 16,
+                "weight": 0.062
+              },
+              {
                 "model": "WOOF-NAM",
-                "sampleCount": 8,
+                "sampleCount": 9,
                 "weight": 0.062
               }
             ]
