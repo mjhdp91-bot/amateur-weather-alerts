@@ -27,6 +27,2884 @@
   },
   "issues": [
     {
+      "forecastId": "20261228T1408Z",
+      "issuedAt": "2026-12-28T14:08:35.000Z",
+      "validThrough": "2026-12-31T14:08:35.000Z",
+      "headline": "Seasonably cold and mainly dry; a few possible Kentucky snowflakes Tuesday, with sunny days and frosty nights in the Upstate",
+      "sourceFile": "forecast.json",
+      "lockedOriginal": true,
+      "originalForecast": {
+        "schemaVersion": 1,
+        "forecastId": "20261228T1408Z",
+        "issuedAt": "2026-12-28T14:08:35.000Z",
+        "validThrough": "2026-12-31T14:08:35.000Z",
+        "timezone": "America/New_York",
+        "headline": "Seasonably cold and mainly dry; a few possible Kentucky snowflakes Tuesday, with sunny days and frosty nights in the Upstate",
+        "disclaimer": "Independent amateur analysis. This is not an official forecast or warning. Follow the National Weather Service and local authorities during hazardous weather.",
+        "refresh": {
+          "seconds": 300,
+          "cachePolicy": "no-store",
+          "workflow": "Update and commit forecast.json once. GitHub Actions automatically locks the prior issue in forecast-history.json. Then verify the GitHub Pages URL; every Google Sites embed reads the same file and refreshes automatically."
+        },
+        "regions": {
+          "kentucky": {
+            "name": "Central Kentucky",
+            "subtitle": "Danville primary · Lexington comparison",
+            "theme": "blue",
+            "summary": "Clouds and mist linger Monday before a weak Tuesday disturbance brushes the Bluegrass with a chance of a brief rain/snow shower. Colder high pressure clears skies Tuesday night and Wednesday, with overnight freezes.",
+            "currentConditions": "Danville KDVK at 8:30 AM EST: 35.6°F/dewpoint 33.8°F, north wind 12 mph gusting 16 mph, 7-mile visibility and overcast ceiling 800 ft. Lexington KLEX at 8:54 AM: 37°F/dewpoint 33°F, NNW wind 7 mph, 7-mile visibility and overcast ceiling 1,400 ft. Radar 8:48 AM shows no local echoes; GOES low cloud deck covers central Kentucky. Nearby GoKY pavement readings were 38.6°F in Lincoln County and 41.4°F in Anderson County around 8:55 AM EST.",
+            "days": [
+              {
+                "date": "2026-12-28",
+                "label": "Monday / Monday night",
+                "highF": "41–45",
+                "lowF": "29–34",
+                "precipitation": "10% or less today; 15–20% late tonight toward Tuesday.",
+                "weatherRegime": "post-frontal-high-pressure",
+                "hazard": "Independent concern: low ceilings, damp pavement and a conditional overnight freeze. Watch isolated refreezing on shaded or untreated surfaces if water remains.",
+                "forecast": "Mostly cloudy with light mist early, then some breaks or partial sunshine possible by afternoon. North to northwest wind 5–12 mph with gusts 12–18 mph, becoming light overnight. Most likely high 43°F. Clouds return or thicken late tonight ahead of another weak wave, keeping most readings around freezing, low near 31–32°F; sheltered areas can fall into the mid 20s if clearing persists. Most of the night stays dry, with a small chance of a stray sprinkle or flake toward dawn.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      3,
+                      13
+                    ],
+                    "gustRangeMph": [
+                      9,
+                      21
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.15,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "mostly-cloudy",
+                      "overcast",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.15,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.63
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "night",
+                      "morning"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "night",
+                      "morning"
+                    ],
+                    "wind": []
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-12-29T09:00:00Z",
+                      "end": "2026-12-29T14:00:00Z",
+                      "probability": 0.17,
+                      "toleranceHours": 4
+                    },
+                    {
+                      "event": "fog",
+                      "start": "2026-12-29T08:00:00Z",
+                      "end": "2026-12-29T14:00:00Z",
+                      "probability": 0.15,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.8,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:00:04.648Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "activeAlertIds": []
+                  }
+                }
+              },
+              {
+                "date": "2026-12-29",
+                "label": "Tuesday / Tuesday night",
+                "highF": "37–41",
+                "lowF": "23–28",
+                "precipitation": "20–30% for a light rain or snow shower; measurable snow 5–10%.",
+                "weatherRegime": "stratiform-precipitation",
+                "hazard": "Independent concern: a patchy light rain/snow band may briefly affect visibility or coat a cold grassy surface, especially south or east of Danville. Hard freeze overnight; localized refreeze on damp surfaces.",
+                "forecast": "Cloudy and seasonably cold, with the weak wave passing mainly south and east. A brief sprinkle, wet flurry or light snow shower possible from roughly 8 AM–4 PM. Most of Danville should remain dry or receive only a trace; isolated liquid equivalent up to about 0.05 inch and a localized light dusting under a heavier band. More favorable snow shower placement is toward Lake Cumberland and eastern Kentucky. Northwest wind 4–10 mph, gusts 12–20 mph. High near 39–40°F; skies become partly cloudy or clear during the evening and temperatures fall to 23–28°F; sheltered spots may reach 18–22°F.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      2,
+                      12
+                    ],
+                    "gustRangeMph": [
+                      8,
+                      21
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.12,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "mostly-cloudy",
+                      "overcast",
+                      "partly-cloudy",
+                      "mostly-clear"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.12,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.98
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [
+                      "morning",
+                      "afternoon"
+                    ],
+                    "thunder": [],
+                    "fog": [
+                      "morning"
+                    ],
+                    "wind": []
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "rain",
+                      "start": "2026-12-29T13:00:00Z",
+                      "end": "2026-12-29T21:00:00Z",
+                      "probability": 0.25,
+                      "toleranceHours": 4
+                    }
+                  ],
+                  "confidence": 0.73,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:00:04.648Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "activeAlertIds": []
+                  }
+                }
+              },
+              {
+                "date": "2026-12-30",
+                "label": "Wednesday / Wednesday night through Thursday morning",
+                "highF": "40–44",
+                "lowF": "24–28",
+                "precipitation": "5% or less.",
+                "weatherRegime": "dry-high-pressure",
+                "hazard": "Independent concern: a dry freeze with cold sheltered valleys; leftover wet spots can refreeze overnight.",
+                "forecast": "Mainly sunny with light west to southwest wind 2–7 mph. High near 42–43°F. Clear to partly cloudy Wednesday night and cold; airport low around 26°F, but isolated sheltered areas may be colder if completely clear. Thursday morning recovery from the upper 20s into the lower to mid 30s by the cutoff.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      1,
+                      9
+                    ],
+                    "gustRangeMph": [
+                      3,
+                      12
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.07,
+                    "minimumVisibilityRangeMiles": [
+                      7,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.07,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.98
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.83,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:00:04.648Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722",
+                    "activeAlertIds": []
+                  }
+                }
+              }
+            ],
+            "bottomLine": "Tuesday is the only meaningful precipitation opportunity. Widespread road-accumulating snow is unlikely. Watch localized refreeze in damp sheltered spots, then dry chilly weather Wednesday.",
+            "confidence": "High for seasonably cold conditions and Wednesday dryness. Moderate for low-cloud erosion and the exact overnight minimum, lower for the placement of Tuesday light precipitation.",
+            "verificationStations": [
+              "KDVK",
+              "KLEX"
+            ],
+            "radarLinks": [
+              {
+                "label": "NWS KLVX radar",
+                "url": "https://radar.weather.gov/station/KLVX/standard"
+              },
+              {
+                "label": "NWS KJKL radar",
+                "url": "https://radar.weather.gov/station/KJKL/standard"
+              }
+            ]
+          },
+          "upstate": {
+            "name": "Upstate South Carolina",
+            "subtitle": "Clemson primary · Central/Pickens County comparison",
+            "theme": "orange",
+            "summary": "Sunshine returns behind the departing system. Dry weather dominates the 72 hours, but calm, damp sheltered locations may develop patchy fog late Monday night and Tuesday morning. Breezier northwest wind Tuesday, followed by another pair of chilly clear nights.",
+            "currentConditions": "Clemson KCEU at 8:54 AM EST: 39°F, dewpoint 31°F, west wind 6 mph, clear, 10-mile visibility. Pickens KLQK at 8:35 AM: 32°F, calm and clear; Anderson KAND 7:56 AM 31°F and clear; KGSP 8:53 AM 43°F and NW 13 mph gusting 28 mph, clear. Radar around 8:52 AM is echo-free; GOES mostly clear in the Upstate. Recent 24-hour official airport totals: Clemson 0.42 inch, Pickens 0.52 inch, Anderson 0.66 inch and GSP 0.74 inch. Upstate Tempest excluded.",
+            "days": [
+              {
+                "date": "2026-12-28",
+                "label": "Monday / Monday night",
+                "highF": "52–56",
+                "lowF": "29–34",
+                "precipitation": "5% or less.",
+                "weatherRegime": "post-frontal-high-pressure",
+                "hazard": "Independent concern: isolated frost and patchy fog developing late tonight where calm air pools in damp sheltered locations. Exposed foothill winds remain breezier.",
+                "forecast": "Sunny and cooler behind Sunday’s rain. West to northwest wind 4–9 mph around Clemson, with exposed foothill gusts 15–24 mph. High near 54°F. Partly cloudy to mostly clear tonight as winds become light and variable. Clemson low near 31–32°F, Central around 29–32°F, sheltered Pickens 25–29°F. Patchy fog may form between roughly 3 AM and 9 AM Tuesday, especially near streams or sheltered valleys. Patchy light fog is most likely, with locally reduced visibility in sheltered pockets; widespread dense fog is unlikely.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      1,
+                      14
+                    ],
+                    "gustRangeMph": [
+                      8,
+                      28
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.28,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze",
+                    "fog"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.28,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.65
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [
+                      "night",
+                      "morning"
+                    ],
+                    "wind": []
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "fog",
+                      "start": "2026-12-29T08:00:00Z",
+                      "end": "2026-12-29T14:00:00Z",
+                      "probability": 0.28,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.82,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:01:39.522Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": []
+                  }
+                }
+              },
+              {
+                "date": "2026-12-29",
+                "label": "Tuesday / Tuesday night",
+                "highF": "48–52",
+                "lowF": "28–33",
+                "precipitation": "5% or less.",
+                "weatherRegime": "dry-high-pressure",
+                "hazard": "Independent concerns: possible patchy morning fog and overnight freezing temperatures. Gusty wind at exposed foothills during the day.",
+                "forecast": "Patchy early fog lifts after sunrise, followed by mostly sunny skies. Northwest wind around 5–10 mph in the Clemson–Central area, with common gusts 15–23 mph and isolated 25–30 mph gusts in exposed locations. High near 50–51°F. Clear Tuesday night; Clemson around 29–31°F with sheltered Pickens around 23–27°F. Dry conditions continue.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      1,
+                      14
+                    ],
+                    "gustRangeMph": [
+                      12,
+                      29
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.2,
+                    "minimumVisibilityRangeMiles": [
+                      3,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.2,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.78
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [
+                      "morning"
+                    ],
+                    "wind": []
+                  },
+                  "eventWindows": [
+                    {
+                      "event": "fog",
+                      "start": "2026-12-29T14:00:00Z",
+                      "end": "2026-12-29T15:30:00Z",
+                      "probability": 0.18,
+                      "toleranceHours": 3
+                    }
+                  ],
+                  "confidence": 0.83,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:01:39.522Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": []
+                  }
+                }
+              },
+              {
+                "date": "2026-12-30",
+                "label": "Wednesday / Wednesday night through Thursday morning",
+                "highF": "50–54",
+                "lowF": "27–32",
+                "precipitation": "5% or less.",
+                "weatherRegime": "dry-high-pressure",
+                "hazard": "Independent concern: widespread frost in rural/sheltered areas with a likely freeze; colder hollows near Pickens may reach the low to mid 20s.",
+                "forecast": "Sunny with occasional passing high clouds. Light winds, generally below 7 mph. High near 52–53°F. Mostly clear to partly cloudy Wednesday night. Clemson low around 29–30°F and colder sheltered Pickens/Central pockets 23–27°F. Temperatures rise slowly into the 30s Thursday morning. No measurable precipitation anticipated.",
+                "verificationTargets": {
+                  "wind": {
+                    "sustainedRangeMph": [
+                      0,
+                      9
+                    ],
+                    "gustRangeMph": [
+                      2,
+                      13
+                    ]
+                  },
+                  "visibility": {
+                    "fogProbability": 0.08,
+                    "minimumVisibilityRangeMiles": [
+                      6,
+                      10
+                    ]
+                  },
+                  "sky": {
+                    "categories": [
+                      "clear",
+                      "mostly-clear",
+                      "partly-cloudy"
+                    ]
+                  },
+                  "thunderProbability": 0.01,
+                  "hazards": [
+                    "freeze"
+                  ],
+                  "hazardProbabilities": {
+                    "fog": 0.08,
+                    "wind": 0.03,
+                    "thunder": 0.01,
+                    "heavy-rain": 0,
+                    "heat": 0,
+                    "freeze": 0.86
+                  },
+                  "hazardThresholds": {
+                    "fogVisibilityMiles": 1,
+                    "windSustainedMph": 25,
+                    "windGustMph": 35,
+                    "heavyRainHourlyInches": 0.3,
+                    "heatHighF": 95,
+                    "freezeLowF": 32
+                  },
+                  "eventTiming": {
+                    "rain": [],
+                    "thunder": [],
+                    "fog": [],
+                    "wind": []
+                  },
+                  "eventWindows": [],
+                  "confidence": 0.86,
+                  "officialAlerts": {
+                    "status": "none",
+                    "checkedAt": "2026-12-28T14:01:39.522Z",
+                    "sourceUrl": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374",
+                    "activeAlertIds": []
+                  }
+                }
+              }
+            ],
+            "bottomLine": "Expect mainly dry weather and sunshine. The local concerns are patchy early-morning fog and frost/freezing temperatures, particularly in sheltered valleys. Tuesday may be breezy around exposed terrain.",
+            "confidence": "High for a dry 72-hour period, moderate to high for daytime temperatures and cold nights; fog coverage and exact sheltered lows remain locally variable.",
+            "verificationStations": [
+              "KCEU",
+              "KLQK"
+            ],
+            "radarLinks": [
+              {
+                "label": "NWS KGSP radar",
+                "url": "https://radar.weather.gov/station/KGSP/standard"
+              },
+              {
+                "label": "NWS KCAE radar",
+                "url": "https://radar.weather.gov/station/KCAE/standard"
+              }
+            ]
+          }
+        },
+        "modelStatus": [
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T12:00:00Z",
+            "status": "COD 12Z partly available, plus native 11Z station profiles; limited duration."
+          },
+          {
+            "model": "RAP",
+            "run": "2026-12-28T12:00:00Z",
+            "status": "COD 12Z and local 12Z station profiles; limited duration."
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "COD experimental WOOF-NAM; legacy operational NAM/NAM Nest retired."
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-12-28T12:00:00Z",
+            "status": "COD 12Z readouts incomplete; reviewed locally converted 06Z station profiles at all four profile sites."
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (displayed incomplete), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "CFSv2",
+            "run": "2026-12-28T00:00:00Z",
+            "status": "Upper-level temperature context and available precipitation fields; no surface-extrema benchmark inferred."
+          },
+          {
+            "model": "GEFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Upper-level temperature context and available precipitation fields; no surface-extrema benchmark inferred."
+          },
+          {
+            "model": "REFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Current COD cycle readouts reviewed (available), alongside independent point and ensemble data where available."
+          },
+          {
+            "model": "AIFS-ENS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Upper-level temperature context and available precipitation fields; no surface-extrema benchmark inferred."
+          },
+          {
+            "model": "AIGEFS",
+            "run": "2026-12-28T06:00:00Z",
+            "status": "Upper-level temperature context and available precipitation fields; no surface-extrema benchmark inferred."
+          },
+          {
+            "model": "ECENS",
+            "run": "2026-12-28T13:55:18.125Z retrieval",
+            "status": "ECMWF ensemble point guidance reviewed; the API does not expose native initialization."
+          },
+          {
+            "model": "GEPS",
+            "run": "2026-12-28T13:55:18.125Z retrieval",
+            "status": "Canadian ensemble point guidance reviewed; the API does not expose native initialization."
+          },
+          {
+            "model": "ICON",
+            "run": "2026-12-28T13:55:18.125Z retrieval",
+            "status": "ICON deterministic point guidance reviewed; the API does not expose native initialization."
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "status": "12Z NBS is the latest available complete station bulletin at collection; 12Z NBE confirms represented extended values, and 11Z files are retained for continuity. A 13Z probe returned 404 before collection."
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T14:08:35.000Z",
+            "status": "Current official day/night and hourly point guidance reviewed; source issuance times recorded in individual benchmarks."
+          }
+        ],
+        "modelBenchmarks": [
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 41,
+            "lowF": 36,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/HRRR/2026122812/MA/readout/HRRRMA_sfc_temp_000.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 37,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/HRRR/2026122812/MA/readout/HRRRMA_sfc_temp_027.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 52,
+            "lowF": 35,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/HRRR/2026122812/MA/readout/HRRRMA_sfc_temp_000.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 47,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/HRRR/2026122812/MA/readout/HRRRMA_sfc_temp_027.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "RAP",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 41,
+            "lowF": 35,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RAP/2026122812/MA/readout/RAPMA_sfc_temp_000.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "RAP",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 52,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RAP/2026122812/MA/readout/RAPMA_sfc_temp_000.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 38,
+            "lowF": 35,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 36,
+            "lowF": 29,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 32,
+            "lowF": 25,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 48,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 43,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "WOOF-NAM",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 48,
+            "lowF": 32,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/NAM/2026122806/MA/readout/NAMMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 44,
+            "lowF": 25,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 41,
+            "lowF": 18,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 40,
+            "lowF": 13,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 51,
+            "lowF": 27,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 49,
+            "lowF": 27,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-RDPS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 48,
+            "lowF": 24,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/RDPS/2026122806/MA/readout/RDPSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 42,
+            "lowF": 28,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_012.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 38,
+            "lowF": 19,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_036.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 40,
+            "lowF": 15,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_060.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 50,
+            "lowF": 27,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_012.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 48,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_036.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GEM-GDPS",
+            "run": "2026-12-28T00:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 51,
+            "lowF": 22,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GDPS/2026122800/US/readout/GDPSUS_sfc_temp_060.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 45,
+            "lowF": 29,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026122806/MA/readout/ECMWFMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 39,
+            "lowF": 25,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026122806/MA/readout/ECMWFMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 53,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026122806/MA/readout/ECMWFMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "ECMWF IFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 50,
+            "lowF": 34,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026122806/MA/readout/ECMWFMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 51,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GFS/2026122806/MA/readout/GFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 47,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GFS/2026122806/MA/readout/GFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 50,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/GFS/2026122806/MA/readout/GFSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 39,
+            "lowF": 35,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 36,
+            "lowF": 26,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 38,
+            "lowF": 23,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 53,
+            "lowF": 31,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 46,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 50,
+            "lowF": 27,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIFS/2026122806/MA/readout/AIFSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 41,
+            "lowF": 36,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 37,
+            "lowF": 28,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 39,
+            "lowF": 28,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 52,
+            "lowF": 34,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 50,
+            "lowF": 32,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "AIGFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 50,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/AIGFS/2026122806/MA/readout/AIGFSMA_sfc_temp_054.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "REFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 40,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/REFS/2026122806/MA/readout/REFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "REFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 38,
+            "lowF": 29,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/REFS/2026122806/MA/readout/REFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "REFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 49,
+            "lowF": 33,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/REFS/2026122806/MA/readout/REFSMA_sfc_temp_006.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "REFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 47,
+            "lowF": 32,
+            "sourceUrl": "https://weather.cod.edu/wxdata/forecast/REFS/2026122806/MA/readout/REFSMA_sfc_temp_030.txt.gz",
+            "note": "Sampled surface point readouts from identified COD model cycle; only sufficiently covered day/night periods scored.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 40.8,
+            "lowF": 32,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 39.7,
+            "lowF": 27.3,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 42.4,
+            "lowF": 28.3,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 44.1,
+            "lowF": 31.4,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 42.1,
+            "lowF": 27.5,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "GFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 42.4,
+            "lowF": 28.3,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos",
+            "note": "Direct current local GRIB point and contained extrema intervals; station-specific.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "HRRR",
+            "run": "2026-12-28T11:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 41.6,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/bufkit/",
+            "note": "Native station profile at official verification station. Only covered periods counted.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "RAP",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 41.4,
+            "sourceUrl": "https://mesonet.agron.iastate.edu/bufkit/",
+            "note": "Native station profile at official verification station. Only covered periods counted.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 44,
+            "lowF": 35.1,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rrfs/prod/rrfs.20261228/06/bufrsnd.t06z/",
+            "note": "Native station profile at official verification station. Only covered periods counted.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 38,
+            "lowF": 28.9,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rrfs/prod/rrfs.20261228/06/bufrsnd.t06z/",
+            "note": "Native station profile at official verification station. Only covered periods counted.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "RRFS",
+            "run": "2026-12-28T06:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 41.1,
+            "lowF": 27.1,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/rrfs/prod/rrfs.20261228/06/bufrsnd.t06z/",
+            "note": "Native station profile at official verification station. Only covered periods counted.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 44,
+            "lowF": 32,
+            "precipitationProbability": 0.02,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 40,
+            "lowF": 26,
+            "precipitationProbability": 0.14,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 43,
+            "lowF": 27,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/86,53/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 44,
+            "lowF": 32,
+            "precipitationProbability": 0.02,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/95,71/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 40,
+            "lowF": 26,
+            "precipitationProbability": 0.1,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/95,71/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T06:26:01.000Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 43,
+            "lowF": 27,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/LMK/95,71/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 54,
+            "lowF": 30,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 51,
+            "lowF": 28,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 53,
+            "lowF": 29,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/49,34/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-28",
+            "leadTimeHours": 24,
+            "highF": 54,
+            "lowF": 29,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/53,43/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-29",
+            "leadTimeHours": 48,
+            "highF": 51,
+            "lowF": 26,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/53,43/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NWS point forecast",
+            "run": "2026-12-28T13:28:36.000Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-30",
+            "leadTimeHours": 72,
+            "highF": 53,
+            "lowF": 28,
+            "precipitationProbability": 0,
+            "sourceUrl": "https://api.weather.gov/gridpoints/GSP/53,43/forecast",
+            "note": "Official point day/night high, low and maximum period PoP.",
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-28",
+            "highF": 43,
+            "lowF": 30,
+            "precipitationProbability": 0.01,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0.01,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 24,
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-29",
+            "highF": 41,
+            "lowF": 25,
+            "precipitationProbability": 0.24,
+            "daytimePrecipitationProbability": 0.24,
+            "nighttimePrecipitationProbability": 0.02,
+            "thunderProbabilityDay": 0.02,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KDVK",
+            "targetDate": "2026-12-30",
+            "highF": 43,
+            "lowF": 26,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 72,
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-28",
+            "highF": 46,
+            "lowF": 31,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 24,
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-29",
+            "highF": 42,
+            "lowF": 25,
+            "precipitationProbability": 0.2,
+            "daytimePrecipitationProbability": 0.2,
+            "nighttimePrecipitationProbability": 0.02,
+            "thunderProbabilityDay": 0.01,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 48,
+            "weatherRegime": "stratiform-precipitation"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "kentucky",
+            "station": "KLEX",
+            "targetDate": "2026-12-30",
+            "highF": 43,
+            "lowF": 26,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 72,
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-28",
+            "highF": 54,
+            "lowF": 31,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 24,
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-29",
+            "highF": 51,
+            "lowF": 30,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 48,
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KCEU",
+            "targetDate": "2026-12-30",
+            "highF": 53,
+            "lowF": 30,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 72,
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-28",
+            "highF": 55,
+            "lowF": 25,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 24,
+            "weatherRegime": "post-frontal-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-29",
+            "highF": 52,
+            "lowF": 24,
+            "precipitationProbability": 0.01,
+            "daytimePrecipitationProbability": 0.01,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 48,
+            "weatherRegime": "dry-high-pressure"
+          },
+          {
+            "model": "NBM",
+            "run": "2026-12-28T12:00:00Z",
+            "region": "upstate",
+            "station": "KLQK",
+            "targetDate": "2026-12-30",
+            "highF": 54,
+            "lowF": 25,
+            "precipitationProbability": 0,
+            "daytimePrecipitationProbability": 0,
+            "nighttimePrecipitationProbability": 0,
+            "thunderProbabilityDay": 0,
+            "thunderProbabilityNight": 0,
+            "sourceUrl": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z",
+            "note": "12Z NBS complete local day/night TXN and P12; 12Z NBE confirms represented values. Q12 categorical amount is 0/0 for day/night.",
+            "leadTimeHours": 72,
+            "weatherRegime": "dry-high-pressure"
+          }
+        ],
+        "modelBenchmarkExclusions": [
+          {
+            "model": "CFSv2",
+            "reason": "Upper-air context only."
+          },
+          {
+            "model": "GEFS",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "AIFS-ENS",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "AIGEFS",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "ECENS",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "GEPS",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "ICON",
+            "reason": "Supporting guidance reviewed; initialized comparable official-station surface extrema unavailable."
+          },
+          {
+            "model": "NAM",
+            "reason": "Operational NAM retired; experimental WOOF-NAM distinct."
+          },
+          {
+            "model": "NAM 3-km Nest",
+            "reason": "Operational NAM Nest retired; RRFS available."
+          }
+        ],
+        "modelImages": [
+          {
+            "model": "HRRR",
+            "field": "surface temperature",
+            "run": "2026-12-28T12:00:00Z",
+            "valid": "2026-12-29T09:00:00.000Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/HRRR/2026122812/MA/HRRRMA_sfc_temp_021.png",
+            "note": "Current available raw COD chart."
+          },
+          {
+            "model": "RRFS",
+            "field": "surface temperature",
+            "run": "2026-12-28T12:00:00Z",
+            "valid": "2026-12-28T12:00:00.000Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/RRFS/2026122812/MA/RRFSMA_sfc_temp_000.png",
+            "note": "Current available raw COD chart."
+          },
+          {
+            "model": "ECMWF IFS",
+            "field": "surface temperature",
+            "run": "2026-12-28T06:00:00Z",
+            "valid": "2026-12-29T06:00:00.000Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/ECMWF/2026122806/MA/ECMWFMA_sfc_temp_024.png",
+            "note": "Current available raw COD chart."
+          },
+          {
+            "model": "GFS",
+            "field": "surface temperature",
+            "run": "2026-12-28T06:00:00Z",
+            "valid": "2026-12-29T06:00:00.000Z",
+            "url": "https://weather.cod.edu/wxdata/forecast/GFS/2026122806/MA/GFSMA_sfc_temp_024.png",
+            "note": "Current available raw COD chart."
+          }
+        ],
+        "sources": [
+          {
+            "label": "Raw official airport METAR retrieval",
+            "timestamp": "2026-12-28T13:58:30.619Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK%2CKLEX%2CKCEU%2CKLQK%2CKAND%2CKGSP&format=raw&hours=2"
+          },
+          {
+            "label": "GoKY roadway observation retrieval",
+            "timestamp": "2026-12-28T13:55:20.153Z",
+            "url": "https://goky.ky.gov/?rwis&lat=37.85&lng=-84.75&zoom=9"
+          },
+          {
+            "label": "COD-OH-TRUECOLOR.jpg",
+            "timestamp": "2026-12-28T13:55:18.567Z",
+            "url": "https://weather.cod.edu/wxdata/satellite/subregional/OH_RV/current/OH_RV.truecolor.jpg"
+          },
+          {
+            "label": "COD-OH-IR.jpg",
+            "timestamp": "2026-12-28T13:55:18.587Z",
+            "url": "https://weather.cod.edu/wxdata/satellite/subregional/OH_RV/current/OH_RV.13.jpg"
+          },
+          {
+            "label": "COD-SE-IR.jpg",
+            "timestamp": "2026-12-28T13:55:18.625Z",
+            "url": "https://weather.cod.edu/wxdata/satellite/regional/southeast/current/southeast.13.jpg"
+          },
+          {
+            "label": "KLVX.gif",
+            "timestamp": "2026-12-28T13:55:18.646Z",
+            "url": "https://radar.weather.gov/ridge/standard/KLVX_0.gif"
+          },
+          {
+            "label": "KJKL.gif",
+            "timestamp": "2026-12-28T13:55:18.646Z",
+            "url": "https://radar.weather.gov/ridge/standard/KJKL_0.gif"
+          },
+          {
+            "label": "KGSP.gif",
+            "timestamp": "2026-12-28T13:55:18.694Z",
+            "url": "https://radar.weather.gov/ridge/standard/KGSP_0.gif"
+          },
+          {
+            "label": "COD-SE-TRUECOLOR.jpg",
+            "timestamp": "2026-12-28T13:55:19.013Z",
+            "url": "https://weather.cod.edu/wxdata/satellite/regional/southeast/current/southeast.truecolor.jpg"
+          },
+          {
+            "label": "iem-ky-metar.csv",
+            "timestamp": "2026-12-28T13:55:19.262Z",
+            "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=DVK&station=LEX&data=all&year1=2026&month1=12&day1=26&year2=2026&month2=12&day2=29&tz=Etc%2FUTC&format=comma&latlon=no&elev=no&missing=empty&trace=T&direct=no&report_type=1&report_type=2"
+          },
+          {
+            "label": "bailey-posts.json",
+            "timestamp": "2026-12-28T13:55:19.735Z",
+            "url": "https://kyweathercenter.com/wp-json/wp/v2/posts?per_page=2&_fields=id,date,date_gmt,modified,modified_gmt,link,title,content"
+          },
+          {
+            "label": "awc-all-20261228T135517Z.txt",
+            "timestamp": "2026-12-28T13:55:25.393Z",
+            "url": "https://aviationweather.gov/api/data/metar?ids=KDVK%2CKLEX%2CKCEU%2CKAND%2CKGSP%2CKLQK&format=raw&hours=3"
+          },
+          {
+            "label": "Chris Bailey Kentucky Weather Center Dec 28",
+            "timestamp": "2026-12-28T06:29:09.000Z",
+            "url": "https://kyweathercenter.com/a-few-weak-systems-to-end-2026/"
+          },
+          {
+            "label": "Bailey raw model graphic EURO-2-11.gif",
+            "timestamp": "2026-12-28T13:56:24.425Z",
+            "url": "https://kyweathercenter.com/wp-content/uploads/2026/12/EURO-2-11.gif"
+          },
+          {
+            "label": "Bailey raw model graphic RRFS-16.gif",
+            "timestamp": "2026-12-28T13:56:24.425Z",
+            "url": "https://kyweathercenter.com/wp-content/uploads/2026/12/RRFS-16.gif"
+          },
+          {
+            "label": "Bailey raw model graphic RRFS-2-2.gif",
+            "timestamp": "2026-12-28T13:56:34.158Z",
+            "url": "https://kyweathercenter.com/wp-content/uploads/2026/12/RRFS-2-2.gif"
+          },
+          {
+            "label": "HRRR native COD model cycle",
+            "timestamp": "2026-12-28T12:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "RAP native COD model cycle",
+            "timestamp": "2026-12-28T12:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "WOOF-NAM native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "RRFS native COD model cycle",
+            "timestamp": "2026-12-28T12:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GEM-RDPS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GEM-GDPS native COD model cycle",
+            "timestamp": "2026-12-28T00:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "ECMWF IFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "AIFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "AIGFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "CFSv2 native COD model cycle",
+            "timestamp": "2026-12-28T00:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GEFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "REFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "AIFS-ENS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "AIGEFS native COD model cycle",
+            "timestamp": "2026-12-28T06:00:00.000Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "COD raw model retrieval",
+            "timestamp": "2026-12-28T13:55:17.705Z",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GFS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:54:58.003Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gfs_seamless"
+          },
+          {
+            "label": "ECMWF IFS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:54:59.563Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=ecmwf_ifs025"
+          },
+          {
+            "label": "GEM-RDPS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:02.494Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gem_regional"
+          },
+          {
+            "label": "GEM-GDPS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:03.790Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gem_global"
+          },
+          {
+            "label": "ICON raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:05.075Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=icon_seamless"
+          },
+          {
+            "label": "HRRR raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:06.379Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gfs_hrrr"
+          },
+          {
+            "label": "GEFS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:09.176Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=ncep_gefs_seamless"
+          },
+          {
+            "label": "ECMWF ENS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:11.586Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=ecmwf_ifs025_ensemble"
+          },
+          {
+            "label": "Canadian GEPS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:13.196Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=cmc_gem_geps"
+          },
+          {
+            "label": "AIGEFS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:14.929Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=ncep_aigefs025"
+          },
+          {
+            "label": "AIFS ENS raw point/ensemble retrieval",
+            "timestamp": "2026-12-28T13:55:16.878Z",
+            "url": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=37.6456%2C34.6834&longitude=-84.7722%2C-82.8374&hourly=temperature_2m%2Cdew_point_2m%2Ctemperature_925hPa%2Ctemperature_850hPa%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cwind_gusts_10m&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=ecmwf_aifs025_ensemble"
+          },
+          {
+            "label": "KDVK raw thermodynamic and visibility retrieval",
+            "timestamp": "2026-12-28T13:55:39.571Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=37.6456&longitude=-84.7722&hourly=cape%2Cconvective_inhibition%2Clifted_index%2Cvisibility&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gfs_seamless%2Cecmwf_ifs025%2Cgem_seamless%2Cicon_seamless"
+          },
+          {
+            "label": "KCEU raw thermodynamic and visibility retrieval",
+            "timestamp": "2026-12-28T13:55:39.571Z",
+            "url": "https://api.open-meteo.com/v1/forecast?latitude=34.6834&longitude=-82.8374&hourly=cape%2Cconvective_inhibition%2Clifted_index%2Cvisibility&timezone=America%2FNew_York&start_date=2026-12-28&end_date=2026-12-31&models=gfs_seamless%2Cecmwf_ifs025%2Cgem_seamless%2Cicon_seamless"
+          },
+          {
+            "label": "kentucky installed BUFKIT validated eight profiles",
+            "timestamp": "2026-12-28T13:55:52.610Z",
+            "url": "https://mesonet.agron.iastate.edu/bufkit/"
+          },
+          {
+            "label": "upstate installed BUFKIT validated eight profiles",
+            "timestamp": "2026-12-28T13:55:53.207Z",
+            "url": "https://mesonet.agron.iastate.edu/bufkit/"
+          },
+          {
+            "label": "Local NOAA GFS 06Z validated GRIB extraction",
+            "timestamp": "2026-12-28T13:59:17.000Z",
+            "url": "https://nomads.ncep.noaa.gov/cgi-bin/filter_gfs_0p25.pl?file=gfs.t06z.pgrb2.0p25.f005&var_TMP=on&var_DPT=on&var_UGRD=on&var_VGRD=on&var_GUST=on&var_APCP=on&var_PRATE=on&var_PRMSL=on&var_TCDC=on&var_VIS=on&var_CAPE=on&var_CIN=on&var_PWAT=on&var_TMAX=on&var_TMIN=on&var_RH=on&var_HGT=on&lev_2_m_above_ground=on&lev_10_m_above_ground=on&lev_surface=on&lev_mean_sea_level=on&lev_entire_atmosphere=on&lev_entire_atmosphere_%28considered_as_a_single_layer%29=on&lev_180-0_mb_above_ground=on&lev_255-0_mb_above_ground=on&lev_925_mb=on&lev_850_mb=on&lev_700_mb=on&lev_500_mb=on&subregion=&leftlon=-85.8&rightlon=-83.75&toplat=38.7&bottomlat=36.6&dir=%2Fgfs.20261228%2F06%2Fatmos"
+          },
+          {
+            "label": "KDVK official point update",
+            "timestamp": "2026-12-28T06:26:01.000Z",
+            "url": "https://api.weather.gov/gridpoints/LMK/86,53/forecast"
+          },
+          {
+            "label": "KDVK official alert retrieval",
+            "timestamp": "2026-12-28T14:00:04.648Z",
+            "url": "https://api.weather.gov/alerts/active?point=37.6456,-84.7722"
+          },
+          {
+            "label": "KDVK hourly official point update",
+            "timestamp": "2026-12-28T06:26:01.000Z",
+            "url": "https://api.weather.gov/gridpoints/LMK/86,53/forecast/hourly"
+          },
+          {
+            "label": "KLEX official point update",
+            "timestamp": "2026-12-28T06:26:01.000Z",
+            "url": "https://api.weather.gov/gridpoints/LMK/95,71/forecast"
+          },
+          {
+            "label": "KLEX official alert retrieval",
+            "timestamp": "2026-12-28T14:00:04.370Z",
+            "url": "https://api.weather.gov/alerts/active?point=38.0406,-84.5037"
+          },
+          {
+            "label": "KLEX hourly official point update",
+            "timestamp": "2026-12-28T06:26:01.000Z",
+            "url": "https://api.weather.gov/gridpoints/LMK/95,71/forecast/hourly"
+          },
+          {
+            "label": "KCEU official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/49,34/forecast"
+          },
+          {
+            "label": "KCEU official alert retrieval",
+            "timestamp": "2026-12-28T14:01:39.522Z",
+            "url": "https://api.weather.gov/alerts/active?point=34.6834,-82.8374"
+          },
+          {
+            "label": "KCEU hourly official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/49,34/forecast/hourly"
+          },
+          {
+            "label": "Central official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/51,36/forecast"
+          },
+          {
+            "label": "Central official alert retrieval",
+            "timestamp": "2026-12-28T14:01:39.522Z",
+            "url": "https://api.weather.gov/alerts/active?point=34.7248,-82.7813"
+          },
+          {
+            "label": "Central hourly official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/51,36/forecast/hourly"
+          },
+          {
+            "label": "KLQK official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/53,43/forecast"
+          },
+          {
+            "label": "KLQK official alert retrieval",
+            "timestamp": "2026-12-28T14:01:39.522Z",
+            "url": "https://api.weather.gov/alerts/active?point=34.8834,-82.7074"
+          },
+          {
+            "label": "KLQK hourly official point update",
+            "timestamp": "2026-12-28T13:28:36.000Z",
+            "url": "https://api.weather.gov/gridpoints/GSP/53,43/forecast/hourly"
+          },
+          {
+            "label": "NWS Louisville forecast discussion",
+            "timestamp": "2026-12-28T11:03:00.000Z",
+            "url": "https://api.weather.gov/products/0247d7c4-1265-42e0-a8d3-c95f852c4fbe"
+          },
+          {
+            "label": "NWS Greenville-Spartanburg forecast discussion",
+            "timestamp": "2026-12-28T11:05:00.000Z",
+            "url": "https://api.weather.gov/products/4cc700e5-3c40-4694-a7b5-862871513c62"
+          },
+          {
+            "label": "NOAA NBS12 bulletin retrieved",
+            "timestamp": "2026-12-28T14:01:54.911Z",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z"
+          },
+          {
+            "label": "NOAA NBE12 bulletin retrieved",
+            "timestamp": "2026-12-28T14:01:58.583Z",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbetx.t12z"
+          },
+          {
+            "label": "NOAA NBS11 bulletin retrieved",
+            "timestamp": "2026-12-28T14:02:03.475Z",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/11/text/blend_nbstx.t11z"
+          },
+          {
+            "label": "NOAA NBE11 bulletin retrieved",
+            "timestamp": "2026-12-28T14:02:08.193Z",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/11/text/blend_nbetx.t11z"
+          },
+          {
+            "label": "SPC Day 1 official archived GeoJSON issued",
+            "timestamp": "2026-12-28T12:56:00.000Z",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day1otlk_20261228_1300-geojson.zip"
+          },
+          {
+            "label": "SPC Day 2 official archived GeoJSON issued",
+            "timestamp": "2026-12-28T05:33:00.000Z",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261228_0700-geojson.zip"
+          },
+          {
+            "label": "SPC Day 3 official archived GeoJSON issued",
+            "timestamp": "2026-12-28T07:07:00.000Z",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261228_0830-geojson.zip"
+          },
+          {
+            "label": "WPC Day 1 24-hour QPF contour issued",
+            "timestamp": "2026-12-28T13:48:36.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day1_latest.kml"
+          },
+          {
+            "label": "WPC Day 2 24-hour QPF contour issued",
+            "timestamp": "2026-12-28T13:51:21.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day2_latest.kml"
+          },
+          {
+            "label": "WPC Day 3 24-hour QPF contour issued",
+            "timestamp": "2026-12-28T10:07:44.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day3_latest.kml"
+          },
+          {
+            "label": "WPC Day 1 excessive-rainfall outlook issued",
+            "timestamp": "2026-12-28T08:05:00.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_1_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "WPC Day 2 excessive-rainfall outlook issued",
+            "timestamp": "2026-12-28T08:07:00.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_2_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "WPC Day 3 excessive-rainfall outlook issued",
+            "timestamp": "2026-12-28T08:09:00.000Z",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_3_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "Cumulative forecast verification",
+            "timestamp": "2026-12-27T18:52:09.003Z",
+            "url": "https://raw.githubusercontent.com/mjhdp91-bot/amateur-weather-alerts/main/forecast-accuracy.json"
+          }
+        ],
+        "analysisLinks": [
+          {
+            "label": "Kentucky Weather Center December 28",
+            "url": "https://kyweathercenter.com/a-few-weak-systems-to-end-2026/"
+          },
+          {
+            "label": "College of DuPage model guidance",
+            "url": "https://weather.cod.edu/forecast/"
+          },
+          {
+            "label": "GoKY pavement weather",
+            "url": "https://goky.ky.gov/"
+          },
+          {
+            "label": "NWS Louisville forecast discussion",
+            "url": "https://api.weather.gov/products/0247d7c4-1265-42e0-a8d3-c95f852c4fbe"
+          },
+          {
+            "label": "NWS Greenville-Spartanburg forecast discussion",
+            "url": "https://api.weather.gov/products/4cc700e5-3c40-4694-a7b5-862871513c62"
+          },
+          {
+            "label": "NOAA 12Z National Blend NBS",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbstx.t12z"
+          },
+          {
+            "label": "NOAA 12Z National Blend NBE",
+            "url": "https://nomads.ncep.noaa.gov/pub/data/nccf/com/blend/prod/blend.20261228/12/text/blend_nbetx.t12z"
+          },
+          {
+            "label": "SPC convective outlooks",
+            "url": "https://www.spc.noaa.gov/products/outlook/"
+          },
+          {
+            "label": "WPC Day 1 precipitation contours",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day1_latest.kml"
+          },
+          {
+            "label": "WPC Day 2 precipitation contours",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day2_latest.kml"
+          },
+          {
+            "label": "WPC Day 3 precipitation contours",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/qpf/QPF24hr_Day3_latest.kml"
+          },
+          {
+            "label": "WPC Day 1 excessive-rainfall outlook",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_1_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "WPC Day 2 excessive-rainfall outlook",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_2_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "WPC Day 3 excessive-rainfall outlook",
+            "url": "https://www.wpc.ncep.noaa.gov/kml/ero/Day_3_Excessive_Rainfall_Outlook.kmz"
+          },
+          {
+            "label": "SPC Day 1 archived outlook geometry",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day1otlk_20261228_1300-geojson.zip"
+          },
+          {
+            "label": "SPC Day 2 archived outlook geometry",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day2otlk_20261228_0700-geojson.zip"
+          },
+          {
+            "label": "SPC Day 3 archived outlook geometry",
+            "url": "https://www.spc.noaa.gov/products/outlook/archive/2026/day3otlk_20261228_0830-geojson.zip"
+          }
+        ],
+        "sourceNotes": [
+          "Latest airport observations and raw Louisville/Jackson/Greenville radar and GOES-19 images: Danville low overcast/mist, Clemson and Pickens clear. Upstate Tempest is excluded. Sunday liquid totals at Upstate airports ranged 0.42–0.74 inch; no comparable Danville gauge total inferred from nonmeasuring METAR fields.",
+          "GoKY US127 pavement observations near 8:55 AM EST: Lincoln County 38.6°F and Anderson County 41.4°F, nearby air temperatures 36.4 and 37.3°F. Road-surface moisture and future pavement temperatures not measured.",
+          "Chris Bailey Kentucky Weather Center Dec28 post 1:29 AM EST: residual light snow/flurries mainly eastern Kentucky Monday and a weak late Monday-night/Tuesday rain/snow wave mainly south/east. His 00Z RRFS future radar shows localized Tuesday precip on southern/eastern side, Danville on northern fringe; isolated light snowfall possible where a band forms. January 1 ECMWF wave lies beyond this 72-hour period. No exact Danville total asserted.",
+          "Native current local BUFKIT GFS06Z/HRRR11Z/RAP12Z/RRFS06Z validated at KLEX KSME KAND KGSP; RRFS12Z station files unavailable. Short HRRR/RAP runs followed only for covered periods. GFS KSME conditional Tuesday wet-snow amount ~0.041 inch liquid; KLEX and RRFS much drier. Upstate profiles dry. Current local GFS06Z GRIB 27 files/1242 decoded messages: Danville Tuesday 18Z ~40.6°F, 850mb near −5.2°C and scant cumulative QPF; rapid post-wave clearing and temperatures dropping toward freezing. Wednesday dry, sunny.",
+          "COD current-cycle HRRR12Z, RAP12Z, experimental WOOF-NAM06Z, RRFS12Z partial/06Z profiles, RDPS/GFS/ECMWF/AIFS/AIGFS/GEFS/REFS and AI ensemble 06Z, Canadian GDPS and CFSv2 00Z. Raw model point data near 13:55Z cover GFS/ECMWF/Canadian/ICON and HRRR-labeled seamless values plus all five ensemble families (185 members). Seamless GFS/HRRR values overlap; point native initialization not exposed and incomplete COD readouts not overstated. Legacy operational NAM/Nest/SREF/HiResW retired.",
+          "Danville Tuesday conventional point ensemble wet-member probabilities roughly 22–38%; AI ensemble families wetter (69–81%) but weak QPF, around 0.01–0.07 inch from COD. Bailey supports a weak northern-fringe risk; local models and current Louisville official guidance support modest area-specific chance and low accumulation confidence. Most Upstate deterministic and ensemble solutions dry. Fog is explicitly included from the official point guidance and local saturated observations after rain, while raw models suggest limited widespread occurrence.",
+          "Latest main cumulative accuracy summary Dec27 18:52Z: 83.2% over 11 categories, 224 verified checkpoints across 78 forecast IDs. Recommended KDVK nighttime −1.5°F, KCEU nighttime +1.5°F and KLQK nighttime −2.5°F corrections consulted/applied to local centers and sheltered detail; narrow preferred forecast ranges retained with cloud/terrain alternate scenarios. Wind, fog, hazard and timing targets explicitly recorded.",
+          "Official LMK Dec28 11:03Z discussion: lingering shallow saturated cloud layer Monday; weak shortwave Tuesday with limited moisture in the snow growth layer, a conditional rain/snow mix chiefly Lake Cumberland and southern/eastern Kentucky. Local KDVK day/night point values 44/32, 40/26, 43/27 and max PoPs 2,14,0%; KLEX similar. Blend carries a small local probability plus conditional isolated heavier-band flakes consistent with Bailey and raw model uncertainty. Current exact KDVK/KLEX point alerts empty when checked around 14:00Z.",
+          "Official GSP Dec28 11:05Z discussion: gusty high-elevation winds and NW-flow mountain snow Tuesday, but predominantly dry weather in the lower Upstate. Wind Advisory in portions of the North Carolina mountains is geographically separate from Clemson/Central. Official point forecasts Clemson 54/30,51/28,53/29; Central 54/29,51/28,53/28; Pickens 54/29,51/26,53/28, all dry. Patchy fog late tonight and Tuesday morning specifically forecast. Active Clemson/Central/Pickens point alert snapshots empty on retrieval around 14:01Z.",
+          "Latest available NOAA NBM station cycle at collection was 12Z; the 13Z text directory returned 404 before collection. The 12Z NBS provides complete Monday-through-Wednesday local day/night pairs, and 12Z NBE independently confirms the represented Monday-night, Tuesday, and Wednesday values. The 11Z products were retained as a continuity check.",
+          "NBM local day/night TXN and maximum P12: KDVK Mon 43/30°F 1%, Tue 41/25°F 24% (24% day, 2% night), Wed 43/26°F 0%; KLEX 46/31°F 0%, 42/25°F 20% (20% day, 2% night), 43/26°F 0%; KCEU 54/31°F 0%, 51/30°F 0%, 53/30°F 0%; KLQK 55/25°F 0%, 52/24°F 1%, 54/25°F 0%. NBM Q12 categorical amount is zero for every represented day/night period. Tuesday daytime NBM thunder probability is 2% at KDVK and 1% at KLEX, zero otherwise.",
+          "WPC 24-hour QPF contour classification at KDVK, KLEX, KCEU, KLQK, Clemson, and Pickens is below 0.01 inch on Day 1 (12Z Dec 28–12Z Dec 29), Day 2 (12Z Dec 29–12Z Dec 30), and Day 3 (12Z Dec 30–12Z Dec 31). These are polygon threshold bands, not interpolated point totals.",
+          "Official SPC Day 1, Day 2, and Day 3 outlook polygons place all four airport points outside mapped general-thunder and severe-risk contours for their respective valid periods. This is outlook information, not an active-alert determination.",
+          "WPC Day 1–3 excessive-rainfall outlook polygons place all four airport points outside mapped risk areas. With all QPF contour bands below 0.01 inch, no ERO-based flood concern is indicated for either region in the 72-hour window."
+        ],
+        "accuracyFeedback": {
+          "source": "forecast-accuracy.json",
+          "summaryGeneratedAt": "2026-12-27T18:52:09.003Z",
+          "consultedForecastIds": [
+            "20260924T1205Z",
+            "20260925T1320Z",
+            "20260926T1101Z",
+            "20260928T1153Z",
+            "20260929T1140Z",
+            "20260930T1140Z",
+            "20261002T1025Z",
+            "20261003T1707Z",
+            "20261004T1409Z",
+            "20261005T1300Z",
+            "20261006T1255Z",
+            "20261007T1325Z",
+            "20261008T1248Z",
+            "20261009T1147Z",
+            "20261010T1200Z",
+            "20261011T1250Z",
+            "20261012T1145Z",
+            "20261013T1250Z",
+            "20261014T1115Z",
+            "20261015T1118Z",
+            "20261016T1527Z",
+            "20261017T1025Z",
+            "20261018T1116Z",
+            "20261019T1033Z",
+            "20261020T1046Z",
+            "20261021T1030Z",
+            "20261022T1230Z",
+            "20261022T1332Z",
+            "20261023T0910Z",
+            "20261023T1750Z",
+            "20261024T1255Z",
+            "20261025T1121Z",
+            "20261026T1057Z",
+            "20261027T1157Z",
+            "20261028T1512Z",
+            "20261029T1040Z",
+            "20261030T1210Z",
+            "20261031T1200Z",
+            "20261101T1247Z",
+            "20261102T1550Z",
+            "20261103T1306Z",
+            "20261104T1509Z",
+            "20261105T1204Z",
+            "20261106T1334Z",
+            "20261107T1337Z",
+            "20261108T2029Z",
+            "20261109T1429Z",
+            "20261110T1253Z",
+            "20261111T1311Z",
+            "20261112T1244Z",
+            "20261113T1246Z",
+            "20261115T1505Z",
+            "20261117T1348Z",
+            "20261119T1132Z",
+            "20261120T1341Z",
+            "20261121T1318Z",
+            "20261122T1324Z",
+            "20261123T1455Z",
+            "20261124T1310Z",
+            "20261125T1135Z",
+            "20261130T1641Z",
+            "20261202T1516Z",
+            "20261203T1355Z",
+            "20261204T1743Z",
+            "20261205T1417Z",
+            "20261207T1510Z",
+            "20261208T1250Z",
+            "20261209T1243Z",
+            "20261210T1204Z",
+            "20261211T1506Z",
+            "20261212T1430Z",
+            "20261213T1618Z",
+            "20261214T1310Z",
+            "20261215T1138Z",
+            "20261216T1336Z",
+            "20261219T1338Z",
+            "20261220T1238Z",
+            "20261222T1454Z"
+          ],
+          "appliedAdjustments": [
+            {
+              "region": "kentucky",
+              "decision": "Apply colder Danville nighttime adjustment and moderate local Tuesday snow probability, wind and timing.",
+              "reason": "Station verification, weak southern-track wave and near-freezing surface thermodynamics favor modest precise ranges and conditional flakes."
+            },
+            {
+              "region": "upstate",
+              "decision": "Apply asymmetric Clemson/Pickens nighttime corrections and carry patchy Tuesday morning fog.",
+              "reason": "Recent wet ground and clear calm valley observations plus current official fog guidance support local impacts."
+            }
+          ],
+          "stationBiasCorrections": [
+            {
+              "station": "KDVK",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": -1.5,
+              "reason": "Apply observed colder Danville night bias to consensus centers while accounting for cloud persistence.",
+              "region": "kentucky"
+            },
+            {
+              "station": "KCEU",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": 1.5,
+              "reason": "Clemson station nighttime adjustment relative to consensus; lake-adjacent/airport area can remain warmer.",
+              "region": "upstate"
+            },
+            {
+              "station": "KLQK",
+              "metric": "low",
+              "decision": "applied",
+              "adjustmentF": -2.5,
+              "reason": "Sheltered Pickens estimates explicitly lower than Clemson, supported by recent cold station observations and long-term verified bias.",
+              "region": "upstate"
+            }
+          ],
+          "temperatureRangeDecisions": [
+            {
+              "region": "kentucky",
+              "leadTimeHours": 24,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 5,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 48,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 5,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 72,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 4,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 24,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 5,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 48,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 5,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 72,
+              "decision": "overridden",
+              "highWidthF": 4,
+              "lowWidthF": 5,
+              "reason": "Preferred station-centered range constrained by current independent model and official guidance; alternate sheltered and cloud-dependent lows described separately."
+            }
+          ],
+          "modelWeighting": [
+            {
+              "region": "kentucky",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "HRRR",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RAP",
+                  "weight": 0.08
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.14
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.14
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 48,
+              "weatherRegime": "stratiform-precipitation",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "GEFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.1
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.06
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            },
+            {
+              "region": "kentucky",
+              "leadTimeHours": 72,
+              "weatherRegime": "dry-high-pressure",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "GEFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.1
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.06
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 24,
+              "weatherRegime": "post-frontal-high-pressure",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "HRRR",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RAP",
+                  "weight": 0.08
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.14
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.14
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 48,
+              "weatherRegime": "dry-high-pressure",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "GEFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.1
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.06
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            },
+            {
+              "region": "upstate",
+              "leadTimeHours": 72,
+              "weatherRegime": "dry-high-pressure",
+              "decision": "overridden",
+              "weights": [
+                {
+                  "model": "NWS point forecast",
+                  "weight": 0.2
+                },
+                {
+                  "model": "NBM",
+                  "weight": 0.2
+                },
+                {
+                  "model": "GFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "ECMWF IFS",
+                  "weight": 0.16
+                },
+                {
+                  "model": "GEFS",
+                  "weight": 0.12
+                },
+                {
+                  "model": "RRFS",
+                  "weight": 0.1
+                },
+                {
+                  "model": "GEM-RDPS",
+                  "weight": 0.06
+                }
+              ],
+              "reason": "Current initialized cycles and station-local guidance weighted by usable forecast horizon; operational NAM/Nest retired and short-range data cannot support later leads. The official and raw model blend is documented instead of applying historical weights to unavailable products."
+            }
+          ],
+          "learningDecisions": [
+            {
+              "region": "kentucky",
+              "category": "fog",
+              "decision": "Explicit timing of patchy mist/fog, distinguishing rain visibility and true fog.",
+              "reason": "Recent 4–7 mile mist and low stratus; most current raw visibility remains good and LMK mentions limited possible mist."
+            },
+            {
+              "region": "kentucky",
+              "category": "wind",
+              "decision": "Moderate ordinary gusts through Tuesday, easing Wednesday.",
+              "reason": "Raw direct GRIB and native profiles support 12–20 mph, with no convective momentum risk."
+            },
+            {
+              "region": "kentucky",
+              "category": "hazards",
+              "decision": "Carry localized refreeze and conditional light snow, no meaningful heavy rain or thunder.",
+              "reason": "Weak moisture, cold aloft, marginal surface temperatures and rapidly clearing high pressure."
+            },
+            {
+              "region": "kentucky",
+              "category": "timing",
+              "decision": "Separate cloud/mist today from Tuesday morning/afternoon weak-wave window.",
+              "reason": "Bailey, raw model timing and current LMK guidance agree on the wave but low point coverage."
+            },
+            {
+              "region": "upstate",
+              "category": "fog",
+              "decision": "Carry patchy fog near sunrise Tuesday with explicit time window and visibility chance.",
+              "reason": "Damp prior rain, near-saturated calm sheltered stations and official patchy-fog forecast."
+            },
+            {
+              "region": "upstate",
+              "category": "wind",
+              "decision": "Use local airport wind and exposed foothill gust range.",
+              "reason": "Clemson/Anderson calm or light vs GSP NW gusting over 25 mph and Tuesday raw blend 20–30 mph."
+            },
+            {
+              "region": "upstate",
+              "category": "hazards",
+              "decision": "Include frost/freeze and localized visibility reductions, dry weather.",
+              "reason": "Clear calm cooling and nearly unanimous dry model guidance."
+            },
+            {
+              "region": "upstate",
+              "category": "timing",
+              "decision": "Early Tuesday fog breaks after sunrise, gusts peak daytime, freeze nights.",
+              "reason": "Official hourly trends, raw profiles and dry high pressure support the timings."
+            }
+          ]
+        },
+        "intermediateUpdatePolicy": {
+          "evaluationCadenceHours": 6,
+          "temperatureDeviationF": 4,
+          "precipitationProbabilityChange": 0.25,
+          "timingShiftHours": 3,
+          "hazardProbabilityChange": 0.25,
+          "newOfficialAlert": true
+        },
+        "verification": {
+          "historyUrl": "forecast-history.json",
+          "officialOnly": true,
+          "upstateTempestExcluded": true,
+          "checkpoints": [
+            {
+              "hours": 24,
+              "due": "2026-12-29T14:08:35.000Z",
+              "status": "pending"
+            },
+            {
+              "hours": 48,
+              "due": "2026-12-30T14:08:35.000Z",
+              "status": "pending"
+            },
+            {
+              "hours": 72,
+              "due": "2026-12-31T14:08:35.000Z",
+              "status": "pending"
+            }
+          ]
+        }
+      },
+      "centralKentucky": {
+        "days": [
+          {
+            "date": "2026-12-28",
+            "highF": "41–45",
+            "lowF": "29–34",
+            "precipitation": "10% or less today; 15–20% late tonight toward Tuesday."
+          },
+          {
+            "date": "2026-12-29",
+            "highF": "37–41",
+            "lowF": "23–28",
+            "precipitation": "20–30% for a light rain or snow shower; measurable snow 5–10%."
+          },
+          {
+            "date": "2026-12-30",
+            "highF": "40–44",
+            "lowF": "24–28",
+            "precipitation": "5% or less."
+          }
+        ]
+      },
+      "upstateSouthCarolina": {
+        "days": [
+          {
+            "date": "2026-12-28",
+            "highF": "52–56",
+            "lowF": "29–34",
+            "precipitation": "5% or less."
+          },
+          {
+            "date": "2026-12-29",
+            "highF": "48–52",
+            "lowF": "28–33",
+            "precipitation": "5% or less."
+          },
+          {
+            "date": "2026-12-30",
+            "highF": "50–54",
+            "lowF": "27–32",
+            "precipitation": "5% or less."
+          }
+        ]
+      },
+      "verification": {
+        "24h": {
+          "due": "2026-12-29T14:08:35.000Z",
+          "status": "pending"
+        },
+        "48h": {
+          "due": "2026-12-30T14:08:35.000Z",
+          "status": "pending"
+        },
+        "72h": {
+          "due": "2026-12-31T14:08:35.000Z",
+          "status": "pending"
+        }
+      }
+    },
+    {
       "forecastId": "20261222T1454Z",
       "issuedAt": "2026-12-22T14:54:03.000Z",
       "validThrough": "2026-12-25T14:54:03.000Z",
