@@ -1411,6 +1411,17 @@ export function validateGuidance(summary) {
         }
       }
     }
+    // New proposed benchmarks must match the source-day period metadata.
+    // Older advisory summaries are still readable, but never invent windows.
+    if (sourceDay) for (const [metric, field] of [["high", "highF"], ["low", "lowF"]]) {
+      if (!Number.isFinite(benchmark[field])) continue;
+      const expected = sourceDay.verificationWindows?.[metric];
+      const actual = benchmark.validWindows?.[metric];
+      if (expected && (!actual || actual.start !== expected.start || actual.end !== expected.end
+        || Boolean(actual.endInclusive) !== Boolean(expected.endInclusive))) errors.push(`${path}.validWindows.${metric} must match the source-day window`);
+      if (actual && !expected) errors.push(`${path}.validWindows.${metric} has no captured source-day interval`);
+      if (sourceDay.verificationWindowExclusions?.[metric] && benchmark.verificationWindowExclusions?.[metric] !== sourceDay.verificationWindowExclusions[metric]) errors.push(`${path} must preserve the source-day ${metric} exclusion`);
+    }
     if (sourceModel && validIso(sourceModel.cycle)
       && (!validIso(benchmark.run) || Date.parse(benchmark.run) !== Date.parse(sourceModel.cycle))) {
       errors.push(`${path}.run must match the source model cycle`);

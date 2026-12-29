@@ -34,18 +34,26 @@ jobs:
             forecast-verifications.json \
             forecast-accuracy.json
 
+      - name: Audit observation coverage and benchmark source quality
+        run: |
+          node scripts/audit-verification.mjs forecast-history.json forecast.json forecast-verifications.json verification-audit.json
+
+      - name: Score declared model temperature intervals independently
+        run: |
+          node scripts/verify-exact-models.mjs forecast-history.json forecast.json verification-exact-models.json
+
       - name: Check the current legacy forecast
         run: node scripts/validate-forecast.mjs forecast.json forecast-accuracy.json --allow-legacy
 
       - name: Commit verification and accuracy updates
         run: |
-          if git diff --quiet -- forecast-history.json forecast-verifications.json forecast-accuracy.json; then
+          if git diff --quiet -- forecast-history.json forecast-verifications.json forecast-accuracy.json verification-audit.json verification-exact-models.json && test -z "$(git ls-files --others --exclude-standard -- verification-audit.json verification-exact-models.json)"; then
             echo "Verification data already current; nothing to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add forecast-history.json forecast-verifications.json forecast-accuracy.json
+          git add forecast-history.json forecast-verifications.json forecast-accuracy.json verification-audit.json verification-exact-models.json
           git commit -m "Update forecast accuracy verification"
           git push

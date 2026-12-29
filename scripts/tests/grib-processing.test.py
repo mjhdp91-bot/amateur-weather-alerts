@@ -992,6 +992,25 @@ class GribProcessingTests(unittest.TestCase):
         self.assertEqual(len(benchmarks), 1)
         self.assertNotIn("precipitationIn", benchmarks[0])
 
+    def test_exact_extrema_windows_captured_only_when_source_coverage_supports_them(self):
+        start = datetime(2026, 12, 29, 12, tzinfo=timezone.utc)
+        end = start + timedelta(hours=72)
+        rows = [{"validTime": (start + timedelta(hours=h)).isoformat().replace("+00:00", "Z"),
+                 "temperatureF": 40 + h % 6} for h in range(73)]
+        day = build_summary.group_days(
+            rows, {date(2026,12,29)}, ZoneInfo("America/New_York"),
+            forecast_window_start=start, forecast_window_end=end, model_cadence_hours=1,
+        )[0]
+        self.assertEqual(day["verificationWindows"]["high"], {"start":"2026-12-29T12:00:00Z","end":"2026-12-30T05:00:00Z","endInclusive":False})
+        self.assertEqual(day["verificationWindows"]["low"], {"start":"2026-12-29T23:00:00Z","end":"2026-12-30T13:00:00Z","endInclusive":True})
+        benchmark = build_summary.build_benchmarks([{"model":"gfs","cycle":"2026-12-29T06:00:00Z","stations":{"KDVK":{"days":[day]}}}],ZoneInfo("America/New_York"))[0]
+        self.assertEqual(benchmark["validWindows"], day["verificationWindows"])
+        sparse = [row for row in rows if row["validTime"] >= "2026-12-29T20:00:00Z"]
+        sparse_day = build_summary.group_days(sparse, {date(2026,12,29)},ZoneInfo("America/New_York"),
+            forecast_window_start=start,forecast_window_end=end,model_cadence_hours=1)[0]
+        self.assertNotIn("high", sparse_day["verificationWindows"])
+        self.assertIn("high", sparse_day["verificationWindowExclusions"])
+
     def test_benchmarks_use_canonical_forecast_model_names(self):
         day = {
             "date": "2026-10-23",
