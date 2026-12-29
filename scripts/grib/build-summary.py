@@ -985,6 +985,43 @@ def summarize_day(
                 timespec="minutes"
             ).replace("+00:00", "Z")
 
+    # Retain the actual interval used by this run, rather than deriving it
+    # from a date label during verification. Existing daily extrema calculations
+    # are unchanged. Capture a window only when model samples cover it.
+    verification_windows: dict[str, Any] = {}
+    verification_window_exclusions: dict[str, str] = {}
+    for metric, eligible, candidates, matched_items, accepted_items, period_start, period_end in (
+        ("high", high_eligible, high_candidates, base_items, accepted_explicit_high_items, high_interval_start, high_interval_end),
+        ("low", low_eligible, low_candidates, low_items, accepted_explicit_low_items, night_window_start, night_window_end),
+    ):
+        if not candidates or not eligible:
+            continue  # The corresponding benchmark value is omitted already.
+        if period_start is None or period_end is None or forecast_window_start is None or forecast_window_end is None:
+            verification_window_exclusions[metric] = "Actual issuance and source-period bounds are not available."
+            continue
+        start = max(period_start, forecast_window_start).astimezone(timezone.utc)
+        end = min(period_end, forecast_window_end).astimezone(timezone.utc)
+        # Daily high samples belong to the calendar day; following-night samples
+        # include 08:00. When forecast validity clips a high before midnight, the
+        # existing model selection includes its exact last instant.
+        end_inclusive = metric == "low" or end < period_end
+        covered = set()
+        for item in matched_items:
+            parsed = parse_time(str(item.get("validTime") or ""))
+            if parsed is None or parsed < start or parsed > end or (parsed == end and not end_inclusive):
+                continue
+            if _representative(item, "temperatureF") is not None or id(item) in accepted_items:
+                covered.add(parsed)
+        quality = _timestamp_eligibility(covered, start, end, model_cadence_hours)
+        if end <= start or end-start > timedelta(hours=24) or len(covered)<2 or not quality["eligible"]:
+            verification_window_exclusions[metric] = "Model field timestamps do not establish coverage of the exact extrema interval."
+            continue
+        verification_windows[metric] = {
+            "start": start.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
+            "end": end.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z"),
+            "endInclusive": end_inclusive,
+        }
+
     fog_times: list[str] = []
     wind_times: list[str] = []
     precipitation_times: list[str] = []
@@ -1054,6 +1091,8 @@ def summarize_day(
         "lowF": round_number(low, 1),
         "highFEligible": high_eligible,
         "lowFEligible": low_eligible,
+        "verificationWindows": verification_windows,
+        "verificationWindowExclusions": verification_window_exclusions,
         "fieldEligibility": {
             "highF": {
                 "eligible": high_eligible,
@@ -1701,6 +1740,20 @@ def build_benchmarks(
                     benchmark["highF"] = high
                 if isinstance(low, (int, float)):
                     benchmark["lowF"] = low
+                valid_windows = {}
+                exclusions = {}
+                for metric, field in (("high", "highF"), ("low", "lowF")):
+                    if field not in benchmark:
+                        continue
+                    captured = day.get("verificationWindows", {}).get(metric)
+                    if captured:
+                        valid_windows[metric] = dict(captured)
+                    else:
+                        exclusions[metric] = day.get("verificationWindowExclusions", {}).get(metric, "Exact model metric window was not captured by this guidance summary.")
+                if valid_windows:
+                    benchmark["validWindows"] = valid_windows
+                if exclusions:
+                    benchmark["verificationWindowExclusions"] = exclusions
                 if day.get("qpfComplete") is True and isinstance(day.get("qpfIn"), (int, float)):
                     benchmark["precipitationIn"] = day["qpfIn"]
                 benchmarks.append(benchmark)

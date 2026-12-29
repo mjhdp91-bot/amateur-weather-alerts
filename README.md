@@ -37,7 +37,8 @@ manually. It:
 4. stores the full checkpoint result in `forecast-verifications.json` and mirrors
    archived results into `forecast-history.json`; and
 5. rebuilds `forecast-accuracy.json`, the cumulative machine-readable accuracy
-   summary used when preparing the next forecast.
+   summary used when preparing the next forecast; and
+6. writes independent `verification-audit.json` and `verification-exact-models.json` quality and same-window comparison files. These do not change existing scores or weights.
 
 The summary reports temperature bias, mean absolute error, RMSE, range coverage
 and average range width by region, station, lead time and weather regime. It also
@@ -54,10 +55,7 @@ percentage; categories without objective evidence are omitted rather than counte
 as successes or failures. The summary also reports the category-balanced score by
 region and by 24-, 48- and 72-hour lead time.
 
-Scoring rules are versioned. When the scoring version changes, the daily workflow
-re-fetches official observations for previously verified checkpoints once, which
-prevents historical results from mixing incompatible definitions. NWS wind units
-are read from each observation's unit code before conversion.
+Scoring rules are versioned. Existing verified checkpoints are preserved as originally scored; the independent quality audit flags limitations without rewriting them. New checkpoints require adequate station timestamp coverage. NWS wind units are read from each observation's unit code before conversion.
 
 Bias corrections require at least four matching samples and an absolute mean bias
 of at least 1.5°F. Qualified corrections are shrunk by 25% and limited to ±4°F.
@@ -84,8 +82,7 @@ not a publishing bypass: a resulting candidate still uses approval-gated
 publication.
 
 If official observations are incomplete, the checkpoint is marked `deferred`
-with a reason and is retried on the next workflow run rather than being treated as
-verified.
+with all four separate station outcomes and is retried while data is within NWS live retention; older gaps are flagged as requiring a same-station archive. Missing data is never replaced by another station.
 
 ## Requirements for every new forecast
 
@@ -107,6 +104,30 @@ they include:
   decision for each region; and
 - `intermediateUpdatePolicy`, defining the observation and guidance changes that
   justify an interim candidate.
+
+### Exact verification windows for newly issued model benchmarks
+
+Effective December 29, 2026 at 13:10 UTC, every numerical station-model high, low
+or precipitation probability must declare the actual source-valid interval
+(`validWindows.high`, `validWindows.low`, `validWindows.precipitation`),
+or a specific `verificationWindowExclusions` reason for that metric. The strict
+forecast validator checks this contract; older issued forecasts remain unchanged.
+Capture the exact UTC start and end, issue/initialization, station and source
+locator at issuance. A temperature interval is half-open by default;
+set `endInclusive: true` only when the source aggregation includes its closing
+instant. A precipitation probability requires the actual interval and
+`precipitationEvent: "measurable-liquid-equivalent"` with probability 0–1.
+Do not guess missing bounds or combine day and night probabilities by taking
+their maximum as if it were a whole-period probability. If a metric is
+unscoreable, explain why; retain the model context, but do not score it.
+
+Consult the two independent verification output files alongside the existing
+accuracy feedback. Compare station, metric, lead and identical valid windows
+with adequate observations; old rolling-window model rankings are provisional.
+The independent exact scorer never changes weights. Preserve existing
+approval-gated forecast publication and operational blend decisions. See
+[verification quality](docs/verification-quality.md) for examples, coverage
+thresholds and historical archive checks.
 
 ### Supplemental forecast research
 

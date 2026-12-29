@@ -6,6 +6,7 @@ import {
   scoreModelBenchmarks,
   summarizeNwsObservations,
 } from "./lib/forecast-accuracy.mjs";
+import { QUALITY_RULES, stationEvidence, collectStationDiagnostics, windowOutsideLiveRetention } from "./lib/verification-quality.mjs";
 
 const positional = process.argv.slice(2).filter((value) => !value.startsWith("--"));
 const [historyPath = "forecast-history.json", currentPath = "forecast.json", ledgerPath = "forecast-verifications.json"] = positional;
@@ -104,23 +105,39 @@ async function verifyCheckpoint(forecast, checkpointHours, due) {
   const sources = [];
   const modelScores = [];
 
-  const stationRequests = Object.entries(REGION_CONFIG).flatMap(([regionKey, config]) =>
-    config.stations.map(async (station) => {
-      const url = new URL(`https://api.weather.gov/stations/${station}/observations`);
-      url.searchParams.set("start", start.toISOString());
-      url.searchParams.set("end", end.toISOString());
-      url.searchParams.set("limit", "500");
-      const payload = await fetchJson(url);
-      const summary = summarizeNwsObservations(payload.features ?? []);
-      if (summary.temperatureObservationCount < minimumTemperatureObservations) {
-        throw new Error(
-          `${station} supplied ${summary.temperatureObservationCount} temperature observations; ${minimumTemperatureObservations} required`,
-        );
-      }
-      return { regionKey, station, summary, source: url.toString() };
-    }),
-  );
-  const fetchedStations = await Promise.all(stationRequests);
+  const window = { start: start.toISOString(), end: end.toISOString() };
+  const stationPlan = Object.entries(REGION_CONFIG).flatMap(([regionKey, config]) =>
+    config.stations.map(station => ({regionKey, station})));
+  const stationIds = stationPlan.map(x=>x.station);
+  const regionByStation = Object.fromEntries(stationPlan.map(x=>[x.station,x.regionKey]));
+  const diagnosticError = (reason, diagnostics) => Object.assign(new Error(reason), {stationDiagnostics: diagnostics});
+  if (windowOutsideLiveRetention(window, now)) {
+    throw diagnosticError("Outside the NWS live observation retention window; same-station historical archive required, not a station outage.", stationIds.map(station=>({station,status:"outside-live-retention",source:"NWS live observations",window})));
+  }
+  const rules = {...QUALITY_RULES, minimumTemperatures: Math.max(QUALITY_RULES.minimumTemperatures, minimumTemperatureObservations)};
+  const fetchedStations = await collectStationDiagnostics(stationIds, async station => {
+    const url = new URL(`https://api.weather.gov/stations/${station}/observations`);
+    url.searchParams.set("start", window.start);
+    url.searchParams.set("end", window.end);
+    url.searchParams.set("limit", "500");
+    let payload;
+    try { payload = await fetchJson(url); }
+    catch(error) {return {regionKey:regionByStation[station],status:"request-error",source:url.toString(),reason:error.message};}
+    const features = (payload.features ?? []).filter(f=>{
+      const t=Date.parse(f.properties?.timestamp ?? f.timestamp);
+      return t>=start.getTime() && t<end.getTime();
+    });
+    const quality = stationEvidence(features, window, rules);
+    const summary = {...summarizeNwsObservations(features), quality};
+    const status = payload.pagination?.next ? "incomplete-pagination"
+      : quality.temperatureCoverage.status === "complete" ? "complete" : "incomplete-coverage";
+    return {regionKey:regionByStation[station],status,summary,source:url.toString(),
+      coverage:quality.temperatureCoverage};
+  });
+  const diagnostics = fetchedStations.map(({summary, ...item})=>item);
+  if (fetchedStations.some(x=>x.status!=="complete")) {
+    throw diagnosticError(diagnostics.map(x=>`${x.station}: ${x.status}${x.coverage ? ` (${x.coverage.count} temperatures)` : ""}`).join("; "), diagnostics);
+  }
 
   for (const [regionKey, config] of Object.entries(REGION_CONFIG)) {
     const stationObservations = Object.fromEntries(
@@ -151,6 +168,7 @@ async function verifyCheckpoint(forecast, checkpointHours, due) {
     regions,
     modelScores,
     sources,
+    stationDiagnostics: diagnostics,
   };
 }
 
@@ -188,11 +206,12 @@ let deferredCount = 0;
 for (const [forecastId, forecast] of forecasts) {
   const record = ledger.forecasts[forecastId];
   for (const [checkpointKey, checkpoint] of Object.entries(record.checkpoints)) {
-    if (checkpoint.status === "verified" && checkpoint.scoringVersion === SCORING_VERSION) continue;
+    if (checkpoint.status === "verified") continue; // Preserve issued historical scores; audit separately.
     const hours = Number(checkpointKey.replace("h", ""));
     const dueTime = Date.parse(checkpoint.due);
     if (!Number.isFinite(dueTime)) throw new Error(`${forecastId} ${checkpointKey} has an invalid due time`);
     if (now.getTime() < dueTime + graceMinutes * 60 * 1000) continue;
+    if (checkpoint.status==="deferred" && checkpoint.stationDiagnostics?.length && checkpoint.stationDiagnostics.every(s=>s.status==="outside-live-retention")) continue;
     try {
       record.checkpoints[checkpointKey] = await verifyCheckpoint(forecast, hours, checkpoint.due);
       verifiedCount += 1;
@@ -213,6 +232,7 @@ for (const [forecastId, forecast] of forecasts) {
           status: "deferred",
           lastAttemptAt: now.toISOString(),
           reason: error.message,
+          ...(error.stationDiagnostics ? {stationDiagnostics:error.stationDiagnostics} : {}),
         };
       deferredCount += 1;
       console.warn(`Deferred ${forecastId} ${checkpointKey}: ${error.message}`);
