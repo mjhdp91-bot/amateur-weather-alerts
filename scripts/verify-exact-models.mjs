@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { REGION_CONFIG } from "./lib/forecast-accuracy.mjs";
 import { benchmarkProvenance, explicitWindowMatches, windowOutsideLiveRetention, stationEvidence, exactTemperatureBenchmark, matchedModelComparisons, measurableLiquidOccurrence, matchedProbabilityComparisons } from "./lib/verification-quality.mjs";
+import { fetchNwsObservationWindow } from "./lib/nws-observation-window.mjs";
 const [historyPath="forecast-history.json",currentPath="forecast.json",outputPath="verification-exact-models.json"]=process.argv.slice(2).filter(x=>!x.startsWith("--"));
 const now=new Date(process.argv.find(x=>x.startsWith("--now="))?.slice(6)??Date.now());
 const fixturesPath=process.argv.find(x=>x.startsWith("--fixture="))?.slice(10);
@@ -42,13 +43,20 @@ for(const [key,{station,window}] of pending){
   const url=new URL(`https://api.weather.gov/stations/${station}/observations`);
   url.searchParams.set("start",window.start);url.searchParams.set("end",window.end);url.searchParams.set("limit","500");
   try{
-    let payload;
-    if(fixtures){if(!(key in fixtures))throw Error("fixture missing");payload=fixtures[key];}
-    else {const r=await fetch(url,{headers:{Accept:"application/geo+json, application/json","User-Agent":"amateur-weather-alerts verification workflow"},signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error("HTTP "+r.status);payload=await r.json();}
-    const quality=stationEvidence(payload.features??[],window);
-    const status=payload.pagination?.next?"incomplete-pagination":quality.temperatureCoverage.status;
-    const liquid=payload.pagination?.next?{observed:null,status:"incomplete-pagination"}:measurableLiquidOccurrence(payload.features??[],window);
-    observations[key]={station,window,status,source:fixtures?"test-fixture":url.toString(),checkedAt:now.toISOString(),quality,
+    const request=async page=>{
+      if(fixtures){
+        if(!(key in fixtures))throw Error("fixture missing");
+        if(page.href===url.href)return fixtures[key];
+        if(!(page.href in (fixtures[key].nextPages??{})))throw Error("next-page fixture missing");
+        return fixtures[key].nextPages[page.href];
+      }
+      const r=await fetch(page,{headers:{Accept:"application/geo+json, application/json","User-Agent":"amateur-weather-alerts verification workflow"},signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error("HTTP "+r.status);return r.json();
+    };
+    const payload=await fetchNwsObservationWindow(url,window,request);
+    const quality=stationEvidence(payload.features,window);
+    const status=payload.status!=="complete"?"incomplete-pagination":quality.temperatureCoverage.status;
+    const liquid=payload.status!=="complete"?{observed:null,status:"incomplete-pagination"}:measurableLiquidOccurrence(payload.features,window);
+    observations[key]={station,window,status,source:fixtures?"test-fixture":url.toString(),checkedAt:now.toISOString(),quality,pagination:{status:payload.status,pages:payload.pages,reason:payload.reason},
       liquidOccurrence:typeof liquid.observed==="boolean"?liquid:(typeof observations[key]?.liquidOccurrence?.observed==="boolean"?observations[key].liquidOccurrence:liquid)};
   }catch(e){observations[key]={...observations[key],station,window,status:"request-error",reason:e.message,source:url.toString(),checkedAt:now.toISOString()};}
 }
