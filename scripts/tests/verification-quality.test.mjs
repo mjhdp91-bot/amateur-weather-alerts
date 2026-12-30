@@ -95,6 +95,28 @@ test("prospective exact-model entry point scores shared valid interval using one
   assert.equal(Object.keys(result.observations).length,1);assert.equal(result.scoreRows.length,2);
   assert.equal(result.comparisons[0].matchedCases,1);assert.equal(result.comparisons[0].modelAStats.maeF,0);assert.equal(result.comparisons[0].modelBStats.maeF,2);
 });
+test("prospective exact-model entry point scores shared valid interval with a multi-page station response",()=>{
+  const d=mkdtempSync(join(tmpdir(),"verification-exact-test-"));
+  const w={start:at(6),end:at(18)};
+  const base={run:"2026-11-30T18:00:00Z",region:"kentucky",station:"KDVK",targetDate:"2026-12-01",leadTimeHours:24,validWindows:{high:w}};
+  const f={forecastId:"test",issuedAt:at(0),validThrough:at(72),modelBenchmarks:[
+    {...base,model:"GFS",highF:50,sourceUrl:"https://weather.cod.edu/wxdata/forecast/GFS/2026113018/MA/readout/GFSMA_sfc_temp_012.txt.gz"},
+    {...base,model:"RAP",highF:52,sourceUrl:"https://weather.cod.edu/wxdata/forecast/RAP/2026113018/MA/readout/RAPMA_sfc_temp_012.txt.gz"}]};
+  const files=["history","current","result","fixtures"].map(n=>join(d,n+".json"));
+  writeFileSync(files[0],JSON.stringify({issues:[]}));writeFileSync(files[1],JSON.stringify(f));
+  const next="https://api.weather.gov/stations/KDVK/observations?cursor=one";
+  const next2="https://api.weather.gov/stations/KDVK/observations?cursor=two";
+  const rows=Array.from({length:12},(_,i)=>feature(17-i,10));
+  writeFileSync(files[3],JSON.stringify({[`KDVK|${w.start}|${w.end}`]:{
+    features:rows.slice(0,6),pagination:{next},
+    nextPages:{[next]:{features:[...rows.slice(6),feature(5,80)],pagination:{next:next2}}}
+  }}));
+  execFileSync(process.execPath,["scripts/verify-exact-models.mjs",...files.slice(0,3),`--fixture=${files[3]}`,"--now=2026-12-02T01:30:00Z"],{cwd:new URL("../..",import.meta.url)});
+  const result=JSON.parse(readFileSync(files[2]));
+  assert.equal(Object.values(result.observations)[0].pagination.pages,2);
+  assert.equal(Object.keys(result.observations).length,1);assert.equal(result.scoreRows.length,2);
+  assert.equal(result.comparisons[0].matchedCases,1);assert.equal(result.comparisons[0].modelAStats.maeF,0);assert.equal(result.comparisons[0].modelBStats.maeF,2);
+});
 test("verifier entry point preserves verified checkpoint and diagnoses all expired station requests",()=>{
   const d=mkdtempSync(join(tmpdir(),"verify-retention-test-")),files=["history","current","ledger"].map(n=>join(d,n+".json"));
   const forecast={forecastId:"old",issuedAt:at(0),validThrough:at(72),verification:{checkpoints:[{hours:24,due:at(24)},{hours:48,due:at(48)}]}};

@@ -8,6 +8,8 @@ import {
 } from "./lib/forecast-accuracy.mjs";
 import { QUALITY_RULES, stationEvidence, collectStationDiagnostics, windowOutsideLiveRetention } from "./lib/verification-quality.mjs";
 
+import { fetchNwsObservationWindow } from "./lib/nws-observation-window.mjs";
+
 const positional = process.argv.slice(2).filter((value) => !value.startsWith("--"));
 const [historyPath = "forecast-history.json", currentPath = "forecast.json", ledgerPath = "forecast-verifications.json"] = positional;
 const nowArgument = process.argv.find((value) => value.startsWith("--now="))?.slice(6);
@@ -41,6 +43,7 @@ async function fetchJson(url, attempts = 3) {
           Accept: "application/geo+json, application/json",
           "User-Agent": "amateur-weather-alerts verification workflow (github.com/mjhdp91-bot/amateur-weather-alerts)",
         },
+        signal: AbortSignal.timeout(30000),
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return await response.json();
@@ -121,7 +124,7 @@ async function verifyCheckpoint(forecast, checkpointHours, due) {
     url.searchParams.set("end", window.end);
     url.searchParams.set("limit", "500");
     let payload;
-    try { payload = await fetchJson(url); }
+    try { payload = await fetchNwsObservationWindow(url,window,fetchJson); }
     catch(error) {return {regionKey:regionByStation[station],status:"request-error",source:url.toString(),reason:error.message};}
     const features = (payload.features ?? []).filter(f=>{
       const t=Date.parse(f.properties?.timestamp ?? f.timestamp);
@@ -129,10 +132,10 @@ async function verifyCheckpoint(forecast, checkpointHours, due) {
     });
     const quality = stationEvidence(features, window, rules);
     const summary = {...summarizeNwsObservations(features), quality};
-    const status = payload.pagination?.next ? "incomplete-pagination"
+    const status = payload.status !== "complete" ? "incomplete-pagination"
       : quality.temperatureCoverage.status === "complete" ? "complete" : "incomplete-coverage";
     return {regionKey:regionByStation[station],status,summary,source:url.toString(),
-      coverage:quality.temperatureCoverage};
+      coverage:quality.temperatureCoverage,pagination:{status:payload.status,pages:payload.pages,reason:payload.reason}};
   });
   const diagnostics = fetchedStations.map(({summary, ...item})=>item);
   if (fetchedStations.some(x=>x.status!=="complete")) {
