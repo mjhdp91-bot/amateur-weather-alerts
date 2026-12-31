@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30T20:46:12.270Z",
-  "ledgerGeneratedAt": "2026-12-30T20:46:05.611Z",
+  "asOf": "2026-12-31T20:55:23.699Z",
+  "ledgerGeneratedAt": "2026-12-31T20:55:12.338Z",
   "readOnly": true,
   "methodology": {
     "originalScores": "Original forecast and ledger files retained; no weights or forecasts changed.",
@@ -13,7 +13,7 @@
   },
   "checkpointStatuses": {
     "verified": 225,
-    "deferred": 12,
+    "deferred": 15,
     "pending": 6
   },
   "stationCoverage": {
@@ -892,6 +892,106 @@
       ]
     },
     {
+      "forecastId": "20261228T1408Z",
+      "checkpoint": "72h",
+      "window": {
+        "start": "2026-12-30T14:08:35.000Z",
+        "end": "2026-12-31T14:08:35.000Z"
+      },
+      "reason": "KDVK: complete (61 temperatures); KLEX: incomplete-coverage (97 temperatures); KCEU: incomplete-coverage (89 temperatures); KLQK: complete (61 temperatures)",
+      "diagnosis": "not-confirmed",
+      "stationDiagnostics": [
+        {
+          "station": "KDVK",
+          "regionKey": "kentucky",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KDVK/observations?start=2026-12-30T14%3A08%3A35.000Z&end=2026-12-31T14%3A08%3A35.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 61,
+            "first": "2026-12-30T14:10:00.000Z",
+            "last": "2026-12-31T13:50:00.000Z",
+            "firstGapMinutes": 1.42,
+            "lastGapMinutes": 18.58,
+            "maximumInteriorGapMinutes": 120,
+            "reasons": []
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLEX",
+          "regionKey": "kentucky",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KLEX/observations?start=2026-12-30T14%3A08%3A35.000Z&end=2026-12-31T14%3A08%3A35.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 97,
+            "first": "2026-12-30T14:09:00.000Z",
+            "last": "2026-12-31T14:00:00.000Z",
+            "firstGapMinutes": 0.42,
+            "lastGapMinutes": 8.58,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KCEU",
+          "regionKey": "upstate",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KCEU/observations?start=2026-12-30T14%3A08%3A35.000Z&end=2026-12-31T14%3A08%3A35.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 89,
+            "first": "2026-12-30T14:25:00.000Z",
+            "last": "2026-12-31T13:54:00.000Z",
+            "firstGapMinutes": 16.42,
+            "lastGapMinutes": 14.58,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLQK",
+          "regionKey": "upstate",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KLQK/observations?start=2026-12-30T14%3A08%3A35.000Z&end=2026-12-31T14%3A08%3A35.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 61,
+            "first": "2026-12-30T14:15:00.000Z",
+            "last": "2026-12-31T13:55:00.000Z",
+            "firstGapMinutes": 6.42,
+            "lastGapMinutes": 13.58,
+            "maximumInteriorGapMinutes": 80,
+            "reasons": []
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        }
+      ]
+    },
+    {
       "forecastId": "20261229T1119Z",
       "checkpoint": "24h",
       "window": {
@@ -982,6 +1082,206 @@
             "reasons": [
               "interior-gap-or-unknown"
             ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        }
+      ]
+    },
+    {
+      "forecastId": "20261229T1119Z",
+      "checkpoint": "48h",
+      "window": {
+        "start": "2026-12-30T11:19:44.000Z",
+        "end": "2026-12-31T11:19:44.000Z"
+      },
+      "reason": "KDVK: complete (60 temperatures); KLEX: incomplete-coverage (102 temperatures); KCEU: incomplete-coverage (93 temperatures); KLQK: complete (59 temperatures)",
+      "diagnosis": "not-confirmed",
+      "stationDiagnostics": [
+        {
+          "station": "KDVK",
+          "regionKey": "kentucky",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KDVK/observations?start=2026-12-30T11%3A19%3A44.000Z&end=2026-12-31T11%3A19%3A44.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 60,
+            "first": "2026-12-30T11:30:00.000Z",
+            "last": "2026-12-31T11:10:00.000Z",
+            "firstGapMinutes": 10.27,
+            "lastGapMinutes": 9.73,
+            "maximumInteriorGapMinutes": 120,
+            "reasons": []
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLEX",
+          "regionKey": "kentucky",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KLEX/observations?start=2026-12-30T11%3A19%3A44.000Z&end=2026-12-31T11%3A19%3A44.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 102,
+            "first": "2026-12-30T11:24:00.000Z",
+            "last": "2026-12-31T11:10:00.000Z",
+            "firstGapMinutes": 4.27,
+            "lastGapMinutes": 9.73,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KCEU",
+          "regionKey": "upstate",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KCEU/observations?start=2026-12-30T11%3A19%3A44.000Z&end=2026-12-31T11%3A19%3A44.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 93,
+            "first": "2026-12-30T11:25:00.000Z",
+            "last": "2026-12-31T11:10:00.000Z",
+            "firstGapMinutes": 5.27,
+            "lastGapMinutes": 9.73,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLQK",
+          "regionKey": "upstate",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KLQK/observations?start=2026-12-30T11%3A19%3A44.000Z&end=2026-12-31T11%3A19%3A44.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 59,
+            "first": "2026-12-30T11:35:00.000Z",
+            "last": "2026-12-31T11:15:00.000Z",
+            "firstGapMinutes": 15.27,
+            "lastGapMinutes": 4.73,
+            "maximumInteriorGapMinutes": 80,
+            "reasons": []
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        }
+      ]
+    },
+    {
+      "forecastId": "20261230T1128Z",
+      "checkpoint": "24h",
+      "window": {
+        "start": "2026-12-30T11:28:00.000Z",
+        "end": "2026-12-31T11:28:00.000Z"
+      },
+      "reason": "KDVK: complete (60 temperatures); KLEX: incomplete-coverage (102 temperatures); KCEU: incomplete-coverage (93 temperatures); KLQK: complete (59 temperatures)",
+      "diagnosis": "not-confirmed",
+      "stationDiagnostics": [
+        {
+          "station": "KDVK",
+          "regionKey": "kentucky",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KDVK/observations?start=2026-12-30T11%3A28%3A00.000Z&end=2026-12-31T11%3A28%3A00.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 60,
+            "first": "2026-12-30T11:30:00.000Z",
+            "last": "2026-12-31T11:10:00.000Z",
+            "firstGapMinutes": 2,
+            "lastGapMinutes": 18,
+            "maximumInteriorGapMinutes": 120,
+            "reasons": []
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLEX",
+          "regionKey": "kentucky",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KLEX/observations?start=2026-12-30T11%3A28%3A00.000Z&end=2026-12-31T11%3A28%3A00.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 102,
+            "first": "2026-12-30T12:10:00.000Z",
+            "last": "2026-12-31T11:25:00.000Z",
+            "firstGapMinutes": 42,
+            "lastGapMinutes": 3,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KCEU",
+          "regionKey": "upstate",
+          "status": "incomplete-coverage",
+          "source": "https://api.weather.gov/stations/KCEU/observations?start=2026-12-30T11%3A28%3A00.000Z&end=2026-12-31T11%3A28%3A00.000Z&limit=500",
+          "coverage": {
+            "status": "incomplete",
+            "count": 93,
+            "first": "2026-12-30T11:30:00.000Z",
+            "last": "2026-12-31T11:25:00.000Z",
+            "firstGapMinutes": 2,
+            "lastGapMinutes": 3,
+            "maximumInteriorGapMinutes": 135,
+            "reasons": [
+              "interior-gap-or-unknown"
+            ]
+          },
+          "pagination": {
+            "status": "complete",
+            "pages": 2,
+            "reason": "descending-cursor-past-start"
+          }
+        },
+        {
+          "station": "KLQK",
+          "regionKey": "upstate",
+          "status": "complete",
+          "source": "https://api.weather.gov/stations/KLQK/observations?start=2026-12-30T11%3A28%3A00.000Z&end=2026-12-31T11%3A28%3A00.000Z&limit=500",
+          "coverage": {
+            "status": "complete",
+            "count": 59,
+            "first": "2026-12-30T11:35:00.000Z",
+            "last": "2026-12-31T11:15:00.000Z",
+            "firstGapMinutes": 7,
+            "lastGapMinutes": 13,
+            "maximumInteriorGapMinutes": 80,
+            "reasons": []
           },
           "pagination": {
             "status": "complete",
